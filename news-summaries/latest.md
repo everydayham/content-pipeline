@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## November 27, 2026
+## November 28, 2026
 
 *Auto-generated from 6 sources*
 
@@ -9,9 +9,9 @@
 
 - **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-50)** (ARRL)
 - **[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)** (QRZ Forums)
+- **[Remembering Uncle Tom’s Corner](https://swling.com/blog/2026/11/remembering-uncle-toms-corner/)** (SWLing Post)
 - **[Ham Radio Holiday Gift Guide 2026 Part 4–Shortwave Radios, GMRS Radios, Hand Crank Charger & More](https://www.onallbands.com/ham-radio-holiday-gift-guide-2026-part-4-shortwave-radios-gmrs-radios-hand-crank-charger-more/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
-- **[Weekly Report: November 26, 2026](https://etherham.com/weekly-report-november-26-2026/)** (EtherHam)
 
 ---
 
@@ -40,13 +40,32 @@
 
 **[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)**
 
-**[Crowdfunding for ham radio-inspired short film](https://forums.qrz.com/index.php?threads/crowdfunding-for-ham-radio-inspired-short-film.873239/)**
+**[A35TV - Tonga](https://forums.qrz.com/index.php?threads/a35tv-tonga.1004089/)**
 
-**[Icom shows all new IC-7110 that replaces IC-7100!](https://forums.qrz.com/index.php?threads/icom-shows-all-new-ic-7110-that-replaces-ic-7100.1002143/)**
+**[TO9W, Saint Martin Island](https://forums.qrz.com/index.php?threads/to9w-saint-martin-island.863671/)**
 
-**[Santa Claus Returns to Amateur Radio for 21st Annual Santa Net](https://forums.qrz.com/index.php?threads/santa-claus-returns-to-amateur-radio-for-21st-annual-santa-net.1010403/)**
+**[Trials & Errors #88 (10/27/26) - 15,000 Petitions to a [Deaf] FCC!](https://forums.qrz.com/index.php?threads/trials-errors-88-10-27-26-15-000-petitions-to-a-deaf-fcc.1007889/)**
 
-**[3Y6BUA – Troll Station, Antarctica](https://forums.qrz.com/index.php?threads/3y6bua-%E2%80%93-troll-station-antarctica.1010017/)**
+**[Look up count deletian](https://forums.qrz.com/index.php?threads/look-up-count-deletian.1010977/)**
+
+---
+
+### SWLing Post
+
+**[Remembering Uncle Tom’s Corner](https://swling.com/blog/2026/11/remembering-uncle-toms-corner/)**
+> by Dan Greenall Back in the days long before the Internet, cellphones, and e-mail, the SWL had to rely on the (sometimes dated) information found in club bulletins, over-the-air broadcasts, and related hobby publications, such as Popular Electronics, Electronics Illustrated, and Popular...
+
+**[Video: A First Look at the New Malahit DSP4s](https://swling.com/blog/2026/11/video-a-first-look-at-the-new-malahit-dsp4s/)**
+> The team at Malahit (Elecevolve) sent me a note this week letting me know the new Malahit DSP4s have launched. They’ve put together a video introduction comparing it with the previous DSP2, covering what’s new. I haven’t picked one up myself, but if you’ve been curious about the Malahit line,...
+
+**[December 2026 Schedule Updates: From the Isle of Music & Uncle Bill’s Melting Pot](https://swling.com/blog/2026/11/december-2026-schedule-updates-from-the-isle-of-music-uncle-bills-melting-pot/)**
+> Many thanks to SWLing Post contributor, Bill Tilford, who shares the following update: Happy Holidays! From the Isle of Music, December 2026 This month, we’ll end the year with a lively Cuban dance party. Friday, December 11, 1600-1700 UTC, 3955 and 6070 kHz Uncle Bill’s Melting Pot will do a...
+
+**[RFE/RL Returns to Shortwave with Educational Programming for Afghan Girls](https://swling.com/blog/2026/11/rfe-rl-returns-to-shortwave-with-educational-programming-for-afghan-girls/)**
+> Many thanks to SWLing Post contributors David Iurescia and Paul Jamet for sharing the following: RFE/RL has returned to shortwave broadcasting in Afghanistan, with new educational programming aimed at girls excluded from school by the Taliban. The new broadcasts from Radio Azadi, RFE/RL’s Afghan...
+
+**[Happy Thanksgiving!](https://swling.com/blog/2026/11/happy-thanksgiving-4/)**
+> Here in the States, we’re celebrating Thanksgiving tomorrow. It’s my favorite holiday because it’s all about giving thanks and spending time with friends, family, and eating some amazing food. It’s also a holiday that reminds me of one of the things I love most about this hobby of ours: no matter...
 
 ---
 
@@ -113,4 +132,4 @@
 
 ---
 
-*Generated: 2026-11-27 19:49 UTC*
+*Generated: 2026-11-28 18:42 UTC*

@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## November 28, 2026
+## November 29, 2026
 
 *Auto-generated from 6 sources*
 
@@ -8,7 +8,7 @@
 ## 📻 Quick Highlights
 
 - **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-50)** (ARRL)
-- **[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)** (QRZ Forums)
+- **[W1AW/5 Americas 250 TX](https://forums.qrz.com/index.php?threads/w1aw-5-americas-250-tx.1011057/)** (QRZ Forums)
 - **[Remembering Uncle Tom’s Corner](https://swling.com/blog/2026/11/remembering-uncle-toms-corner/)** (SWLing Post)
 - **[Ham Radio Holiday Gift Guide 2026 Part 4–Shortwave Radios, GMRS Radios, Hand Crank Charger & More](https://www.onallbands.com/ham-radio-holiday-gift-guide-2026-part-4-shortwave-radios-gmrs-radios-hand-crank-charger-more/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
@@ -38,15 +38,15 @@
 
 ### QRZ Forums
 
-**[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)**
+**[W1AW/5 Americas 250 TX](https://forums.qrz.com/index.php?threads/w1aw-5-americas-250-tx.1011057/)**
 
-**[A35TV - Tonga](https://forums.qrz.com/index.php?threads/a35tv-tonga.1004089/)**
+**[Live Satellite Communication Demo at HamFest India 2026 by AMSAT-INDIA on 29 November 2026](https://forums.qrz.com/index.php?threads/live-satellite-communication-demo-at-hamfest-india-2026-by-amsat-india-on-29-november-2026.1010049/)**
 
-**[TO9W, Saint Martin Island](https://forums.qrz.com/index.php?threads/to9w-saint-martin-island.863671/)**
+**[My wonderful visit to the F6KQV Radio Club in Strasbourg, (Alsace) France](https://forums.qrz.com/index.php?threads/my-wonderful-visit-to-the-f6kqv-radio-club-in-strasbourg-alsace-france.996037/)**
 
-**[Trials & Errors #88 (10/27/26) - 15,000 Petitions to a [Deaf] FCC!](https://forums.qrz.com/index.php?threads/trials-errors-88-10-27-26-15-000-petitions-to-a-deaf-fcc.1007889/)**
+**[Is there anyone in customer support or has it been abandoned?](https://forums.qrz.com/index.php?threads/is-there-anyone-in-customer-support-or-has-it-been-abandoned.1011016/)**
 
-**[Look up count deletian](https://forums.qrz.com/index.php?threads/look-up-count-deletian.1010977/)**
+**[H49A Solomon Islands DXpedition](https://forums.qrz.com/index.php?threads/h49a-solomon-islands-dxpedition.998261/)**
 
 ---
 
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated: 2026-11-28 18:42 UTC*
+*Generated: 2026-11-29 19:02 UTC*

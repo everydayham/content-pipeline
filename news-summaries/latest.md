@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## November 29, 2026
+## November 30, 2026
 
 *Auto-generated from 6 sources*
 
@@ -8,9 +8,9 @@
 ## 📻 Quick Highlights
 
 - **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-50)** (ARRL)
-- **[W1AW/5 Americas 250 TX](https://forums.qrz.com/index.php?threads/w1aw-5-americas-250-tx.1011057/)** (QRZ Forums)
-- **[Remembering Uncle Tom’s Corner](https://swling.com/blog/2026/11/remembering-uncle-toms-corner/)** (SWLing Post)
-- **[Ham Radio Holiday Gift Guide 2026 Part 4–Shortwave Radios, GMRS Radios, Hand Crank Charger & More](https://www.onallbands.com/ham-radio-holiday-gift-guide-2026-part-4-shortwave-radios-gmrs-radios-hand-crank-charger-more/)** (OnAllBands)
+- **[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)** (QRZ Forums)
+- **[Radio Free Europe / Radio Liberty recording](https://swling.com/blog/2026/11/radio-free-europe-radio-liberty-recording/)** (SWLing Post)
+- **[New Vendor Spotlight for November 2026—Grazioli Antenne](https://www.onallbands.com/new-vendor-spotlight-for-november-2026-grazioli-antenne/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
 
 ---
@@ -38,19 +38,22 @@
 
 ### QRZ Forums
 
-**[W1AW/5 Americas 250 TX](https://forums.qrz.com/index.php?threads/w1aw-5-americas-250-tx.1011057/)**
+**[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)**
+
+**[Crowdfunding for ham radio-inspired short film](https://forums.qrz.com/index.php?threads/crowdfunding-for-ham-radio-inspired-short-film.873239/)**
+
+**[How do I quote?](https://forums.qrz.com/index.php?threads/how-do-i-quote.972065/)**
 
 **[Live Satellite Communication Demo at HamFest India 2026 by AMSAT-INDIA on 29 November 2026](https://forums.qrz.com/index.php?threads/live-satellite-communication-demo-at-hamfest-india-2026-by-amsat-india-on-29-november-2026.1010049/)**
 
-**[My wonderful visit to the F6KQV Radio Club in Strasbourg, (Alsace) France](https://forums.qrz.com/index.php?threads/my-wonderful-visit-to-the-f6kqv-radio-club-in-strasbourg-alsace-france.996037/)**
-
-**[Is there anyone in customer support or has it been abandoned?](https://forums.qrz.com/index.php?threads/is-there-anyone-in-customer-support-or-has-it-been-abandoned.1011016/)**
-
-**[H49A Solomon Islands DXpedition](https://forums.qrz.com/index.php?threads/h49a-solomon-islands-dxpedition.998261/)**
+**[Nelson Bonilla Arce, KP4AJK has Pass Away. Today SK](https://forums.qrz.com/index.php?threads/nelson-bonilla-arce-kp4ajk-has-pass-away-today-sk.1011142/)**
 
 ---
 
 ### SWLing Post
+
+**[Radio Free Europe / Radio Liberty recording](https://swling.com/blog/2026/11/radio-free-europe-radio-liberty-recording/)**
+> Many thanks to SWLing Post contributor Dan Greenall, who writes: Hi Thomas Regarding the recent post about Radio Free Europe / Radio Liberty returning to shortwave with educational programming for Afghan girls, I discovered a broadcast beginning at 1330 UTC on 7510 and 9350 kHz. They run a series...
 
 **[Remembering Uncle Tom’s Corner](https://swling.com/blog/2026/11/remembering-uncle-toms-corner/)**
 > by Dan Greenall Back in the days long before the Internet, cellphones, and e-mail, the SWL had to rely on the (sometimes dated) information found in club bulletins, over-the-air broadcasts, and related hobby publications, such as Popular Electronics, Electronics Illustrated, and Popular...
@@ -64,12 +67,12 @@
 **[RFE/RL Returns to Shortwave with Educational Programming for Afghan Girls](https://swling.com/blog/2026/11/rfe-rl-returns-to-shortwave-with-educational-programming-for-afghan-girls/)**
 > Many thanks to SWLing Post contributors David Iurescia and Paul Jamet for sharing the following: RFE/RL has returned to shortwave broadcasting in Afghanistan, with new educational programming aimed at girls excluded from school by the Taliban. The new broadcasts from Radio Azadi, RFE/RL’s Afghan...
 
-**[Happy Thanksgiving!](https://swling.com/blog/2026/11/happy-thanksgiving-4/)**
-> Here in the States, we’re celebrating Thanksgiving tomorrow. It’s my favorite holiday because it’s all about giving thanks and spending time with friends, family, and eating some amazing food. It’s also a holiday that reminds me of one of the things I love most about this hobby of ours: no matter...
-
 ---
 
 ### OnAllBands
+
+**[New Vendor Spotlight for November 2026—Grazioli Antenne](https://www.onallbands.com/new-vendor-spotlight-for-november-2026-grazioli-antenne/)**
+> DX Engineering never rests, even as we approach the end of a very busy year. OnAllBands is excited to announce more of the products that have been added to DX […] The post New Vendor Spotlight for November 2026—Grazioli Antenne appeared first on OnAllBands.
 
 **[Ham Radio Holiday Gift Guide 2026 Part 4–Shortwave Radios, GMRS Radios, Hand Crank Charger & More](https://www.onallbands.com/ham-radio-holiday-gift-guide-2026-part-4-shortwave-radios-gmrs-radios-hand-crank-charger-more/)**
 > If you’re looking for practical, safety-minded gifts for the holidays, DX Engineering has many great options sure to please your family and friends, whether they’re amateur radio enthusiasts or not. […] The post Ham Radio Holiday Gift Guide 2026 Part 4–Shortwave Radios, GMRS Radios, Hand Crank...
@@ -82,9 +85,6 @@
 
 **[Make It a Ham Radio Black Friday with a POTA Rove](https://www.onallbands.com/make-it-a-ham-radio-black-friday-with-a-pota-rove/)**
 > There was a time when my Black Friday preparations involved studying advertisements with my in-laws, making lists, and standing in line outside stores before the sun came up, just to […] The post Make It a Ham Radio Black Friday with a POTA Rove appeared first on OnAllBands.
-
-**[New Manufacturer Spotlight: SSB Low-Noise Preamplifiers & Much More from SSB Electronic](https://www.onallbands.com/new-manufacturer-spotlight-ssb-low-noise-preamplifiers-much-more-from-ssb-electronic/)**
-> Visit DXEngineering.com and you’ll find all the familiar names of stalwarts from the ham radio world, including Alinco, Begali, Icom, Kenwood, Vibroplex,Yaesu, and many others. Spend some additional time on […] The post New Manufacturer Spotlight: SSB Low-Noise Preamplifiers & Much More from SSB...
 
 ---
 
@@ -109,6 +109,9 @@
 
 ### EtherHam
 
+**[ASL3 Comes to the Arduino UNO Q](https://etherham.com/asl3-comes-to-the-arduino-uno-q/)**
+> When I first built an AllStar node on the Arduino UNO Q, ASL3 wouldn't run on it, so I settled for Ampersand-ASL. Now it runs: AllStarLink 3, Allmon3, the Web UI and AllScan, all installed from AllStarLink's own repository. Here's how the build went, the surprises along the way, and how I locked...
+
 **[Weekly Report: November 26, 2026](https://etherham.com/weekly-report-november-26-2026/)**
 > The FCC just cleared SpaceX for a million more satellites. Here's what that could mean for ham satellites, plus a Windows lock-screen hole that BitLocker won't stop. Then the Short Stack: old gear finding new jobs, SDRs shrinking into pockets and browser tabs, and a busy week for mesh and off-grid...
 
@@ -121,9 +124,6 @@
 **[Weekly Report: November 19, 2026](https://etherham.com/weekly-report-november-19-2026/)**
 > Old, forgotten boxes were the week’s weak spot, from malware-laden Android TV boxes to a ransomed NAS, while MeshCore kept growing, the 16GB Raspberry Pi 5 hit $385, and Luxembourg’s longwave masts came down. Plus band conditions, digital radio news, and the Groups.io digest. Source
 
-**[Previously Owned: Checking a Used Windows Laptop From eBay](https://etherham.com/previously-owned-checking-a-used-windows-laptop-from-ebay/)**
-> My spare Surface died, so I bought a used ThinkPad X1 Carbon on eBay. Before trusting it, I checked the battery, the BIOS, the screen and for leftover company locks, then reset it from the cloud. Here’s the checklist I used. Source
-
 ---
 
 ## 💡 Potential Episode Topics
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated: 2026-11-29 19:02 UTC*
+*Generated: 2026-11-30 23:56 UTC*

@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-23T23:07:48.679262",
+  "updated": "2026-12-01T00:43:45.025463",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "hgLYWyVNNvCyvrY5QIEX-yHAeHg",
+    "etag": "1hC9QVPkZjwyzCtGebqzrUAbHqQ",
     "id": "UCK3ct4iOm2HqnOiv8sgMHxA",
     "snippet": {
       "title": "Everyday Ham",
@@ -33,16 +33,88 @@
       "country": "US"
     },
     "statistics": {
-      "viewCount": "359638",
-      "subscriberCount": "2690",
+      "viewCount": "375337",
+      "subscriberCount": "2740",
       "hiddenSubscriberCount": false,
-      "videoCount": "185"
+      "videoCount": "186"
     }
   },
   "videos": [
     {
       "kind": "youtube#video",
-      "etag": "G46kVNpEsrovxBZqE3Pu25p1MF8",
+      "etag": "r0f9dKCrlt80amXV4CwLXdXX3t0",
+      "id": "zPF5xul_Tyc",
+      "snippet": {
+        "publishedAt": "2026-11-28T02:53:04Z",
+        "channelId": "UCK3ct4iOm2HqnOiv8sgMHxA",
+        "title": "Ham Radio Holiday Gift Guide 2026: Kenwood TH-D75, Yaesu FTX-1, RigExpert MATCH and More",
+        "description": "Our 2026 ham radio holiday gift guide: nine picks from stocking stuffers to dream rigs, including the Kenwood TH-D75A at $549.95, the Yaesu FTX-1 Field at $899.95, the Xiegu G90 at $399 and the RigExpert MATCH analyzer bundle. Every link is below.\nPrices were checked the day we recorded (Black Friday). Deals move fast, so check your cart before you buy.\n\nRory (W8KNX), James (K8JKU) and Jim (N8JRD) got together in person to shop for the ham in your life, or for yourself. Rory keeps it practical, James builds a full portable kit, and Jim swings for the fences with the Cadillac of HTs, two Xiegu HF rigs (including the X6100 on open-source R1CBU-based firmware) and three Yaesu deals. Stick around for the rig Jim says a new General or Extra will never outgrow.\n\nChapters:\n00:00 Holiday gift guide intro\n01:33 Rory: RigExpert MATCH with RFE license\n04:08 Rory: DXE crimp kit and Powerwerx PowerpoleBag\n06:32 Rory: DX Engineering coax and house brand sale\n08:34 Rory: Explorer MBP-30 POTA backpack\n10:53 James: SignalStuff and HamStudy\n13:05 James: Spooltenna ULTRA\n14:59 James: Explorer POTA20 carbon fiber mast\n16:51 James: Xiegu G90\n18:31 Jim: Kenwood TH-D75A\n21:05 Jim: Xiegu G7250\n22:36 Jim: Xiegu X6100 with GPA100 or XPA125B\n24:46 Jim: Yaesu FTX-1 Field, FT-710 Field and FTDX10\n27:56 Gift cards and wrap-up\n\nRory's picks (W8KNX)\nRigExpert MATCH analyzer, $279.95 at GigaParts: https://www.gigaparts.com/rigexpert-match-upgradable-antenna-and-cable-analyzer-0-1-70mhz.html\nRFE license for the MATCH, $60 when bundled (normally $150): https://www.gigaparts.com/rigexpert-rfe-license-for-match-antenna-analyzer.html\nDXE Ultra-Grip 2 crimp tool kit, $199.99: https://www.dxengineering.com/part/dx-engineering/dxe-ut-kit-crmp2/2838158\nPowerwerx PowerpoleBag, $79.95 at HRO: https://www.hamradio.com/detail.cfm?pid=H0-013964\nDX Engineering house brand coax, about 20% off: https://www.dxengineering.com/search/hot-deals/yes/brand/dx-engineering\nExplorer MBP-30 backpack, $69.95 at GigaParts (set a stock alert): https://www.gigaparts.com/explorer-mbp-30-modular-backpack-system-starter-pack.html\n\nJames's picks (K8JKU)\nSignalStuff Black Friday sale, including the new General Class HamBook: https://signalstuff.com/2026/11/2026-black-friday-sale-live-general-hambook/\nHamStudy (free, supported by SignalStuff): https://hamstudy.org\nSpooltenna ULTRA 40-10m EFHW (Stealth is back too): https://www.spooltenna.com/collections/all\nExplorer POTA20 20 ft carbon fiber mast, $79.95 at GigaParts: https://www.gigaparts.com/explorer-pota20-portable-handheld-20-ft-telescopic-carbon-fiber-mast.html\nXiegu G90, $399 at Radioddity with the CE-19, or about $20 more for Jim's bundle with case, stand and HF08 antenna: https://www.radioddity.com/products/xiegu-g90-hf-transceiver?ref=EVERYDAYHAM\n\nJim's picks (N8JRD)\nKenwood TH-D75A, $549.95 at HRO: https://www.hamradio.com/detail.cfm?pid=H0-018622\nXiegu G7250, $999 at Radioddity: https://www.radioddity.com/products/xiegu-g7250?ref=EVERYDAYHAM\nXiegu X6100 bundle, $510 at Radioddity: https://www.radioddity.com/pages/bfcm?ref=EVERYDAYHAM\nXiegu GPA100 amplifier: https://www.radioddity.com/products/xiegu-gpa100?ref=EVERYDAYHAM\nYaesu FTX-1 Field, $899.95 at HRO: https://www.hamradio.com/detail.cfm?pid=71-004797\nYaesu FT-710 Field, $849.95 at HRO: https://www.hamradio.com/detail.cfm?pid=H0-018101\nYaesu FTDX10, $1,249.95 at HRO: https://www.hamradio.com/detail.cfm?pid=H0-017366\nYaesu prices combine the manufacturer coupon (through Dec 31) with an extra HRO discount that ends Nov 30.\n\nSeen a better deal? Drop it in the comments.\n\nDon't miss a single episode! Follow the Everyday Ham Podcast on your favorite podcast platform (Apple Podcasts, Spotify, Overcast, and more) and be sure to subscribe to our YouTube channel.\n\nWebsite (Discord and merch): https://www.everydayham.com/\nInstagram: https://www.instagram.com/everydayhampodcast/\n\nShop our gear picks on the Everyday Ham Amazon Storefront:\nhttps://www.amazon.com/shop/everydayham\n\nSave $15 at Radioddity with code EVERYDAYHAM:\nhttps://www.radioddity.com/?ref=EVERYDAYHAM\n\nSave 5% on Redodo LiFePO4 batteries:\nhttps://www.redodopower.com/?ref=pktxjsfd\n\nThe links above are affiliate links. Everyday Ham may earn a commission at no extra cost to you. As an Amazon Associate, Everyday Ham earns from qualifying purchases.\n\n#hamradio #amateurradio #giftguide",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/zPF5xul_Tyc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/zPF5xul_Tyc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/zPF5xul_Tyc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/zPF5xul_Tyc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/zPF5xul_Tyc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Everyday Ham",
+        "tags": [
+          "ham radio gift guide",
+          "ham radio gifts",
+          "ham radio holiday gift guide 2026",
+          "ham radio Black Friday 2026",
+          "Kenwood TH-D75",
+          "Yaesu FTX-1",
+          "Yaesu FTDX10",
+          "Yaesu FT-710",
+          "Xiegu G90",
+          "Xiegu X6100",
+          "Xiegu G7250",
+          "RigExpert MATCH",
+          "Spooltenna",
+          "Explorer POTA20",
+          "POTA gear",
+          "amateur radio",
+          "ham radio"
+        ],
+        "categoryId": "28",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Ham Radio Holiday Gift Guide 2026: Kenwood TH-D75, Yaesu FTX-1, RigExpert MATCH and More",
+          "description": "Our 2026 ham radio holiday gift guide: nine picks from stocking stuffers to dream rigs, including the Kenwood TH-D75A at $549.95, the Yaesu FTX-1 Field at $899.95, the Xiegu G90 at $399 and the RigExpert MATCH analyzer bundle. Every link is below.\nPrices were checked the day we recorded (Black Friday). Deals move fast, so check your cart before you buy.\n\nRory (W8KNX), James (K8JKU) and Jim (N8JRD) got together in person to shop for the ham in your life, or for yourself. Rory keeps it practical, James builds a full portable kit, and Jim swings for the fences with the Cadillac of HTs, two Xiegu HF rigs (including the X6100 on open-source R1CBU-based firmware) and three Yaesu deals. Stick around for the rig Jim says a new General or Extra will never outgrow.\n\nChapters:\n00:00 Holiday gift guide intro\n01:33 Rory: RigExpert MATCH with RFE license\n04:08 Rory: DXE crimp kit and Powerwerx PowerpoleBag\n06:32 Rory: DX Engineering coax and house brand sale\n08:34 Rory: Explorer MBP-30 POTA backpack\n10:53 James: SignalStuff and HamStudy\n13:05 James: Spooltenna ULTRA\n14:59 James: Explorer POTA20 carbon fiber mast\n16:51 James: Xiegu G90\n18:31 Jim: Kenwood TH-D75A\n21:05 Jim: Xiegu G7250\n22:36 Jim: Xiegu X6100 with GPA100 or XPA125B\n24:46 Jim: Yaesu FTX-1 Field, FT-710 Field and FTDX10\n27:56 Gift cards and wrap-up\n\nRory's picks (W8KNX)\nRigExpert MATCH analyzer, $279.95 at GigaParts: https://www.gigaparts.com/rigexpert-match-upgradable-antenna-and-cable-analyzer-0-1-70mhz.html\nRFE license for the MATCH, $60 when bundled (normally $150): https://www.gigaparts.com/rigexpert-rfe-license-for-match-antenna-analyzer.html\nDXE Ultra-Grip 2 crimp tool kit, $199.99: https://www.dxengineering.com/part/dx-engineering/dxe-ut-kit-crmp2/2838158\nPowerwerx PowerpoleBag, $79.95 at HRO: https://www.hamradio.com/detail.cfm?pid=H0-013964\nDX Engineering house brand coax, about 20% off: https://www.dxengineering.com/search/hot-deals/yes/brand/dx-engineering\nExplorer MBP-30 backpack, $69.95 at GigaParts (set a stock alert): https://www.gigaparts.com/explorer-mbp-30-modular-backpack-system-starter-pack.html\n\nJames's picks (K8JKU)\nSignalStuff Black Friday sale, including the new General Class HamBook: https://signalstuff.com/2026/11/2026-black-friday-sale-live-general-hambook/\nHamStudy (free, supported by SignalStuff): https://hamstudy.org\nSpooltenna ULTRA 40-10m EFHW (Stealth is back too): https://www.spooltenna.com/collections/all\nExplorer POTA20 20 ft carbon fiber mast, $79.95 at GigaParts: https://www.gigaparts.com/explorer-pota20-portable-handheld-20-ft-telescopic-carbon-fiber-mast.html\nXiegu G90, $399 at Radioddity with the CE-19, or about $20 more for Jim's bundle with case, stand and HF08 antenna: https://www.radioddity.com/products/xiegu-g90-hf-transceiver?ref=EVERYDAYHAM\n\nJim's picks (N8JRD)\nKenwood TH-D75A, $549.95 at HRO: https://www.hamradio.com/detail.cfm?pid=H0-018622\nXiegu G7250, $999 at Radioddity: https://www.radioddity.com/products/xiegu-g7250?ref=EVERYDAYHAM\nXiegu X6100 bundle, $510 at Radioddity: https://www.radioddity.com/pages/bfcm?ref=EVERYDAYHAM\nXiegu GPA100 amplifier: https://www.radioddity.com/products/xiegu-gpa100?ref=EVERYDAYHAM\nYaesu FTX-1 Field, $899.95 at HRO: https://www.hamradio.com/detail.cfm?pid=71-004797\nYaesu FT-710 Field, $849.95 at HRO: https://www.hamradio.com/detail.cfm?pid=H0-018101\nYaesu FTDX10, $1,249.95 at HRO: https://www.hamradio.com/detail.cfm?pid=H0-017366\nYaesu prices combine the manufacturer coupon (through Dec 31) with an extra HRO discount that ends Nov 30.\n\nSeen a better deal? Drop it in the comments.\n\nDon't miss a single episode! Follow the Everyday Ham Podcast on your favorite podcast platform (Apple Podcasts, Spotify, Overcast, and more) and be sure to subscribe to our YouTube channel.\n\nWebsite (Discord and merch): https://www.everydayham.com/\nInstagram: https://www.instagram.com/everydayhampodcast/\n\nShop our gear picks on the Everyday Ham Amazon Storefront:\nhttps://www.amazon.com/shop/everydayham\n\nSave $15 at Radioddity with code EVERYDAYHAM:\nhttps://www.radioddity.com/?ref=EVERYDAYHAM\n\nSave 5% on Redodo LiFePO4 batteries:\nhttps://www.redodopower.com/?ref=pktxjsfd\n\nThe links above are affiliate links. Everyday Ham may earn a commission at no extra cost to you. As an Amazon Associate, Everyday Ham earns from qualifying purchases.\n\n#hamradio #amateurradio #giftguide"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "statistics": {
+        "viewCount": "2117",
+        "likeCount": "55",
+        "favoriteCount": "0",
+        "commentCount": "6"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "OMBg8eCkqH9eThDG6eb0cy96Lfs",
       "id": "ZDMf0apdTXw",
       "snippet": {
         "publishedAt": "2026-11-20T21:19:26Z",
@@ -106,15 +178,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "12895",
-        "likeCount": "174",
+        "viewCount": "17513",
+        "likeCount": "210",
         "favoriteCount": "0",
-        "commentCount": "20"
+        "commentCount": "24"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "mmvq6gExrYmmjqACH6wpDlPJaXA",
+      "etag": "_eV-sCn8avI5Mk7volGF675zYeI",
       "id": "-YIabHNhRkg",
       "snippet": {
         "publishedAt": "2026-11-20T20:25:53Z",
@@ -177,15 +249,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "5410",
-        "likeCount": "169",
+        "viewCount": "7840",
+        "likeCount": "194",
         "favoriteCount": "0",
-        "commentCount": "51"
+        "commentCount": "62"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "IjpwAqCr5JpejCdr9JdvL2PDoas",
+      "etag": "2e_Lmz5enA9drBZno2bvkO6m5sI",
       "id": "Q282efZmVu8",
       "snippet": {
         "publishedAt": "2026-11-19T13:47:44Z",
@@ -249,15 +321,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "529",
-        "likeCount": "21",
+        "viewCount": "599",
+        "likeCount": "22",
         "favoriteCount": "0",
         "commentCount": "3"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "14K3vMTOerDZzJDCtbjFoqYtA7I",
+      "etag": "hj8QUKNUqMpUDATtkJC1naNM1zk",
       "id": "bdy9Dgqr4Uw",
       "snippet": {
         "publishedAt": "2026-11-13T04:25:13Z",
@@ -320,15 +392,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "3595",
-        "likeCount": "60",
+        "viewCount": "3824",
+        "likeCount": "63",
         "favoriteCount": "0",
         "commentCount": "9"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "PcxuWXBubRHLth_37ql5lrwrCK8",
+      "etag": "Be5t5vJ4HAI-UGvHpolzxdq6QE4",
       "id": "kuN7OPls0W0",
       "snippet": {
         "publishedAt": "2026-11-08T17:32:50Z",
@@ -392,15 +464,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "14116",
-        "likeCount": "165",
+        "viewCount": "14793",
+        "likeCount": "169",
         "favoriteCount": "0",
         "commentCount": "50"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "MbQnPaofRznomc5KbjlNif2ApE0",
+      "etag": "C-0zFL6AeJ4rtVaz_8mdRBDe_bM",
       "id": "9WqorzgaswA",
       "snippet": {
         "publishedAt": "2026-11-06T21:40:18Z",
@@ -444,15 +516,15 @@
         }
       },
       "statistics": {
-        "viewCount": "1424",
-        "likeCount": "12",
+        "viewCount": "1482",
+        "likeCount": "14",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "2"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "F8bzAiv_UcsDRborg6q7tCCmnpY",
+      "etag": "T2P8RC2EUy5bvKO7k-5agULKcZM",
       "id": "dekVm9EdtI0",
       "snippet": {
         "publishedAt": "2026-11-06T21:33:29Z",
@@ -496,7 +568,7 @@
         }
       },
       "statistics": {
-        "viewCount": "113",
+        "viewCount": "116",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -504,7 +576,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Ti-EL_m4LqC1ItwuJw7MbnJC-VM",
+      "etag": "bdvHHS0X0DqmV20sAJZEa3RBTMo",
       "id": "JV4nTSKaWgY",
       "snippet": {
         "publishedAt": "2026-11-06T21:05:02Z",
@@ -568,15 +640,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "4544",
-        "likeCount": "91",
+        "viewCount": "4871",
+        "likeCount": "93",
         "favoriteCount": "0",
-        "commentCount": "17"
+        "commentCount": "20"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "pnELbTplFCO8kp1jf-X_4prI2ps",
+      "etag": "oMS_Dpgr9RMsq4ys0qgJClImxb8",
       "id": "DJPUu0-SY4M",
       "snippet": {
         "publishedAt": "2026-11-05T14:19:56Z",
@@ -645,7 +717,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "489",
+        "viewCount": "538",
         "likeCount": "17",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -653,7 +725,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "5Z7YJEK4OHLSqQAeyFFsI_UwiJ0",
+      "etag": "rDxDM5kCoeDstkcVc4cnky7Ln8s",
       "id": "o3IvIljMYcA",
       "snippet": {
         "publishedAt": "2026-11-05T06:08:50Z",
@@ -717,7 +789,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "4883",
+        "viewCount": "5011",
         "likeCount": "101",
         "favoriteCount": "0",
         "commentCount": "31"
@@ -725,7 +797,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "MpgjcDHQFLv0GUpX3rWuDyflxhw",
+      "etag": "Yhwn8x7Kl2AU7JDJhmBMxlqmUhA",
       "id": "N8rCFULRFzM",
       "snippet": {
         "publishedAt": "2026-10-31T15:09:30Z",
@@ -775,15 +847,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1352",
-        "likeCount": "22",
+        "viewCount": "1508",
+        "likeCount": "24",
         "favoriteCount": "0",
         "commentCount": "4"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "bbijb8GoakH3ZMnTPlvo1kZreok",
+      "etag": "4577DBzquUwJuktqFrcf7dsfUj4",
       "id": "FWXNeRnL6io",
       "snippet": {
         "publishedAt": "2026-10-22T12:00:00Z",
@@ -851,7 +923,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "661",
+        "viewCount": "670",
         "likeCount": "18",
         "favoriteCount": "0",
         "commentCount": "3"
@@ -859,7 +931,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "3XaefAgQ8hW52kQW0s5EQQrGmAs",
+      "etag": "XEkeY2-7kPOyCRXxHGPtrIniwsQ",
       "id": "DaEXp29dhIk",
       "snippet": {
         "publishedAt": "2026-10-13T14:07:46Z",
@@ -922,7 +994,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "298",
+        "viewCount": "300",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -930,7 +1002,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "vzlepF78nN3u04I_ajIA55g9pyE",
+      "etag": "QdjOuLb5wi4ET_0iwY3BeiLB14g",
       "id": "OlH42F5vAHw",
       "snippet": {
         "publishedAt": "2026-10-12T19:23:17Z",
@@ -974,7 +1046,7 @@
         }
       },
       "statistics": {
-        "viewCount": "246",
+        "viewCount": "255",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -982,7 +1054,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "5Q-H6EfhdnWGztnTiRNx2NlLGpE",
+      "etag": "5RQiBWTvkjh9QSavV_RpXDy169o",
       "id": "MhjirNwRR7A",
       "snippet": {
         "publishedAt": "2026-10-08T11:45:37Z",
@@ -1046,7 +1118,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1333",
+        "viewCount": "1360",
         "likeCount": "39",
         "favoriteCount": "0",
         "commentCount": "9"
@@ -1054,7 +1126,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "3rNV6P2-vzezbCVVTFXQs1LBx_U",
+      "etag": "qOfIGVn0li1939jy4EAD8_RgYcE",
       "id": "h8PsigNNfuk",
       "snippet": {
         "publishedAt": "2026-10-06T12:00:09Z",
@@ -1118,15 +1190,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1158",
-        "likeCount": "30",
+        "viewCount": "1168",
+        "likeCount": "31",
         "favoriteCount": "0",
         "commentCount": "10"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "YmU4p_6aCcsjVDbe0bCwFsxyljg",
+      "etag": "iQyDSMvjyhA02eTveiRLuf6PeBA",
       "id": "jn6-BdDVQzI",
       "snippet": {
         "publishedAt": "2026-10-01T12:00:04Z",
@@ -1189,7 +1261,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2707",
+        "viewCount": "2714",
         "likeCount": "58",
         "favoriteCount": "0",
         "commentCount": "15"
@@ -1197,7 +1269,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "VpaTInvzXAMHVsbTwgBkmDR0pZY",
+      "etag": "q5RkncwNFgsajt1evjljIoo3Erc",
       "id": "cEPpW0aW-W8",
       "snippet": {
         "publishedAt": "2026-09-25T16:59:07Z",
@@ -1242,7 +1314,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1615",
+        "viewCount": "1631",
         "likeCount": "12",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1250,7 +1322,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "hAvCI3vf7zGt0BJ0Uoc7eOwElqw",
+      "etag": "1jE8npyPGHb3xSn4dvbPn-1ohmM",
       "id": "LwICFz2gx1w",
       "snippet": {
         "publishedAt": "2026-09-25T12:00:12Z",
@@ -1313,15 +1385,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "4013",
-        "likeCount": "64",
+        "viewCount": "4058",
+        "likeCount": "65",
         "favoriteCount": "0",
         "commentCount": "9"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "vO71vViYp20tJQ6pLe_eXzOQD9E",
+      "etag": "jsVPamyqHIwPM_qcp11t5oQ3Ccc",
       "id": "9Wk6JWDHHN4",
       "snippet": {
         "publishedAt": "2026-09-10T11:00:02Z",
@@ -1385,7 +1457,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1936",
+        "viewCount": "1981",
         "likeCount": "31",
         "favoriteCount": "0",
         "commentCount": "11"
@@ -1393,7 +1465,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "p2I_uiqknZBLG8uYZrvcXw4rj6E",
+      "etag": "4aMQrCa78T1tjBxj30QomSZwQEU",
       "id": "nDdjONljAqQ",
       "snippet": {
         "publishedAt": "2026-09-05T09:04:34Z",
@@ -1437,7 +1509,7 @@
         }
       },
       "statistics": {
-        "viewCount": "105",
+        "viewCount": "107",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -1445,7 +1517,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "s2KH6lrKXJHapHFbwKHH7LZr18g",
+      "etag": "pxKZ_inorBBi3KB4_NXzaPI_00E",
       "id": "KRdY1-WOgkY",
       "snippet": {
         "publishedAt": "2026-09-04T01:53:50Z",
@@ -1489,7 +1561,7 @@
         }
       },
       "statistics": {
-        "viewCount": "300",
+        "viewCount": "305",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1497,7 +1569,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "vk1oOB3_Fhmi-ozpiWTsp5GJvao",
+      "etag": "0gj-bZM6Dv4eXk0T-iAgg4LiowA",
       "id": "FakqdX9c1ac",
       "snippet": {
         "publishedAt": "2026-09-03T12:00:37Z",
@@ -1562,15 +1634,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "665",
-        "likeCount": "26",
+        "viewCount": "688",
+        "likeCount": "27",
         "favoriteCount": "0",
         "commentCount": "6"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "iLmGBlUzTZR6I495MoJtvI3jGGw",
+      "etag": "dHHeJ02Jke3HwgKCaiV-j0TXBXs",
       "id": "N9i7XudEuyw",
       "snippet": {
         "publishedAt": "2026-08-31T09:01:52Z",
@@ -1621,7 +1693,7 @@
         }
       },
       "statistics": {
-        "viewCount": "647",
+        "viewCount": "715",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1629,7 +1701,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "EOeX7SafEx_Po34QY9POJxIlpRg",
+      "etag": "lUUcUPCUJBr9mdbQ1LQ6bcSRLrM",
       "id": "wJ9ApHXBlWE",
       "snippet": {
         "publishedAt": "2026-08-30T01:43:12Z",
@@ -1686,7 +1758,7 @@
         "defaultAudioLanguage": "en"
       },
       "statistics": {
-        "viewCount": "494",
+        "viewCount": "506",
         "likeCount": "11",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1694,7 +1766,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "iwXGwu40HrjdcmfnbLdJoZKjodk",
+      "etag": "GsFFhQlpFZezoz7ugQNu3Gg83HU",
       "id": "FGMP-r6Kwq0",
       "snippet": {
         "publishedAt": "2026-08-29T15:00:11Z",
@@ -1757,7 +1829,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "4521",
+        "viewCount": "4539",
         "likeCount": "45",
         "favoriteCount": "0",
         "commentCount": "16"
@@ -1765,7 +1837,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "MkH0yGuu5VqvVFjq9UJnGwGfrTo",
+      "etag": "jwwNyfAlH-nByon2PQJVKzL9PfU",
       "id": "6bfpd7tNemg",
       "snippet": {
         "publishedAt": "2026-08-27T11:18:31Z",
@@ -1833,7 +1905,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1373",
+        "viewCount": "1394",
         "likeCount": "44",
         "favoriteCount": "0",
         "commentCount": "11"
@@ -1841,7 +1913,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "XYZWkKCibhFFRaoTb2Qui7KbKSU",
+      "etag": "jLWx8GJZuLGa8O11QNxfM-3J__0",
       "id": "bi5ceZWvSfg",
       "snippet": {
         "publishedAt": "2026-08-18T15:56:48Z",
@@ -1894,7 +1966,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1337",
+        "viewCount": "1347",
         "likeCount": "17",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1902,7 +1974,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "pq1cWxS-saGm2CK4K0gaUsfbEyk",
+      "etag": "UGzrdlw8G4SJ3S8gOaSgxGsh7FA",
       "id": "nYPSyZzZcDY",
       "snippet": {
         "publishedAt": "2026-08-15T18:28:54Z",
@@ -1964,7 +2036,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "965",
+        "viewCount": "969",
         "likeCount": "40",
         "favoriteCount": "0",
         "commentCount": "13"
@@ -1972,7 +2044,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Qh3MxCOUdpgfuAPYMM9HqDsq4lo",
+      "etag": "-JVqqUDtF9Yxslg-3UzuwMAJ7s4",
       "id": "LEmN65zuSK0",
       "snippet": {
         "publishedAt": "2026-08-14T12:00:12Z",
@@ -2036,7 +2108,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "200",
+        "viewCount": "203",
         "likeCount": "12",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -2044,7 +2116,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "fS_3-xYeUnd-zicBM3OzDSVGOr0",
+      "etag": "clwHhk33nQdcniiBxOf4B_OWQrA",
       "id": "R1YDR0cqRN8",
       "snippet": {
         "publishedAt": "2026-08-10T12:00:21Z",
@@ -2108,7 +2180,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "379",
+        "viewCount": "397",
         "likeCount": "12",
         "favoriteCount": "0",
         "commentCount": "6"
@@ -2116,7 +2188,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Oie7tXjoxQFZMc9h_Ir9HQER2fQ",
+      "etag": "7VqHoSJ1ca7DoBLAE2VOEYXRis4",
       "id": "jEMEbgEv1zM",
       "snippet": {
         "publishedAt": "2026-08-08T09:00:16Z",
@@ -2160,7 +2232,7 @@
         }
       },
       "statistics": {
-        "viewCount": "1374",
+        "viewCount": "1377",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -2168,7 +2240,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "xuhhnZHoePEIQ2ap-Cacd7gpvzU",
+      "etag": "ffAway64TBSIEAJ6r5oSYJ3iyao",
       "id": "VcbRTsjRx28",
       "snippet": {
         "publishedAt": "2026-08-06T12:30:59Z",
@@ -2212,7 +2284,7 @@
         }
       },
       "statistics": {
-        "viewCount": "948",
+        "viewCount": "949",
         "likeCount": "9",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2292,7 +2364,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "jyamDEFuelP3pVyVPXM2Bg95MJg",
+      "etag": "4W7GVdDHTqOA6FYcsYPlhPxptxA",
       "id": "L87ANHho5vQ",
       "snippet": {
         "publishedAt": "2026-07-28T12:15:22Z",
@@ -2336,7 +2408,7 @@
         }
       },
       "statistics": {
-        "viewCount": "216",
+        "viewCount": "226",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2344,7 +2416,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "4jaoxr9YP0Cmx8CPPzz4bkbkAiM",
+      "etag": "fM-gG1e5OAUMwGqVA-9bM7xrkFQ",
       "id": "JivWdc2BbIs",
       "snippet": {
         "publishedAt": "2026-07-28T12:00:32Z",
@@ -2412,15 +2484,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2388",
-        "likeCount": "112",
+        "viewCount": "2430",
+        "likeCount": "114",
         "favoriteCount": "0",
-        "commentCount": "16"
+        "commentCount": "18"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "e1k1M1e9LDop-lIvh44SUCKC4FA",
+      "etag": "FuY8Np3BbNNH4356t2TTjggGSVg",
       "id": "SgptaI9RCHE",
       "snippet": {
         "publishedAt": "2026-07-23T12:00:09Z",
@@ -2488,7 +2560,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "389",
+        "viewCount": "393",
         "likeCount": "31",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -2496,7 +2568,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Gneebp9p9_dkJBpfPZzyqdGHpJw",
+      "etag": "tz11DiZTLELj3BWb6thO1QmKnAA",
       "id": "r08dZat4bOU",
       "snippet": {
         "publishedAt": "2026-07-21T22:52:09Z",
@@ -2564,7 +2636,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "5519",
+        "viewCount": "5557",
         "likeCount": "171",
         "favoriteCount": "0",
         "commentCount": "50"
@@ -2572,7 +2644,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "G66MkKd1KvfddLi7VT6JydDz0o8",
+      "etag": "Blq7326K4FUNHci6pqNKOUYmkMI",
       "id": "G9nW8S4y2Xs",
       "snippet": {
         "publishedAt": "2026-07-21T12:00:05Z",
@@ -2634,7 +2706,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "695",
+        "viewCount": "711",
         "likeCount": "29",
         "favoriteCount": "0",
         "commentCount": "8"
@@ -2642,7 +2714,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "IjiwMYy7Q9zhyTpQi4jCEF9RTBg",
+      "etag": "SYvL9mTliyxpL99fCN3Y4QPW820",
       "id": "mdOTgixDm6o",
       "snippet": {
         "publishedAt": "2026-07-17T12:00:19Z",
@@ -2711,7 +2783,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "847",
+        "viewCount": "860",
         "likeCount": "32",
         "favoriteCount": "0",
         "commentCount": "7"
@@ -2719,7 +2791,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "3Cpd_NdNZQRU1EL9cI-eObec09o",
+      "etag": "fKtgmUvhY3DtFX4yd8xetFkKZvI",
       "id": "qqV5zexJB64",
       "snippet": {
         "publishedAt": "2026-07-16T19:06:16Z",
@@ -2782,7 +2854,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "170",
+        "viewCount": "177",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -3004,7 +3076,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "OVjyKmJnJK4iX0JbWVSKM6C-hQI",
+      "etag": "Tl7xvAP7WAqwjuJKZObfne5KDeg",
       "id": "hcXOOwiPnr0",
       "snippet": {
         "publishedAt": "2026-07-03T18:47:29Z",
@@ -3076,7 +3148,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1038",
+        "viewCount": "1042",
         "likeCount": "61",
         "favoriteCount": "0",
         "commentCount": "11"
@@ -3084,7 +3156,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "XJxsgk2XYs6wNJD19s9m_-fmzKE",
+      "etag": "zXmD9Q8rpbGy7CGKmqfQ5lhmXfM",
       "id": "0oo2I7vziac",
       "snippet": {
         "publishedAt": "2026-07-02T22:36:43Z",
@@ -3153,8 +3225,8 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1102",
-        "likeCount": "62",
+        "viewCount": "1109",
+        "likeCount": "63",
         "favoriteCount": "0",
         "commentCount": "14"
       }
@@ -3238,7 +3310,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "HQ6eN9BrCLUTbeT8AwgrXC69H6g",
+      "etag": "2-5peKcZelyqyPR5xLO190nwz38",
       "id": "xKMKYlSsglY",
       "snippet": {
         "publishedAt": "2026-06-11T12:54:34Z",
@@ -3306,7 +3378,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "461",
+        "viewCount": "462",
         "likeCount": "32",
         "favoriteCount": "0",
         "commentCount": "17"
@@ -3314,7 +3386,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "_9eeniGwBYijQc7ttqiXb8jXwkY",
+      "etag": "lI4acnrUKsUPjx2FmiZCPhDEBFc",
       "id": "UtSuCqs9p74",
       "snippet": {
         "publishedAt": "2026-06-04T13:00:14Z",
@@ -3383,86 +3455,10 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2066",
-        "likeCount": "60",
+        "viewCount": "2180",
+        "likeCount": "62",
         "favoriteCount": "0",
         "commentCount": "10"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "wRyjjPPwnNT5bpjCVQrU6ww7ubs",
-      "id": "D83ErArGu6I",
-      "snippet": {
-        "publishedAt": "2026-05-28T12:50:03Z",
-        "channelId": "UCK3ct4iOm2HqnOiv8sgMHxA",
-        "title": "Starlink Mounted Diamond X300 Antenna Roof Installation",
-        "description": "Recently, the N8SL 70cm Fusion repeater was relocated to Jim (N8JRD)'s QTH.   To support the new machine in its temporary home, he needed to install a new antenna to dedicate to the 70cm UHF output frequency.   \n\nCome along as Jim installs the Diamond X300A Dual-Band 10ft vertical antenna on a a non-penetrating roof mounted platform.    Saving extra holes in the roof, and tidying up the installation with a few tricks along the way!\n\nProducts in this video:\n-Diamond X300A Antenna - https://www.dxengineering.com/parts/dmn-x300a\n-Commdeck Satellite Mount - https://www.amazon.com/Commdeck-Satellite-Dish-Mounting-System/dp/B000AA9ERU\n-Generic Starlink Non-Penetrating Roof Mount - https://www.amazon.com/dp/B0DCJBV1ZT\n-Bolton Technical LMR400 Cable - https://www.amazon.com/Bolton400-Coaxial-Cable-PL-259-Connectors/dp/B0GFGT3VJW\n-Lots of ZipTies\n\n\ud83c\udf99\ufe0f Listen to us as an Audio Podcast!\nAvailable on Apple Podcasts, Spotify, Google Podcasts, and more!\nAll links at: https://www.everydayham.com/\n\n\ud83d\udcf1 CONNECT WITH US:\nWebsite: https://www.everydayham.com/\nDiscord: https://discord.gg/4qvEUNPugy\nInstagram: https://www.instagram.com/everydayhampodcast/\nFacebook: https://www.facebook.com/groups/1655637925129442\n\n#AmateurRadio  #HamRadio #diy #antenna #diamond #x300a",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/D83ErArGu6I/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/D83ErArGu6I/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/D83ErArGu6I/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/D83ErArGu6I/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/D83ErArGu6I/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "uhd": {
-            "url": "https://i.ytimg.com/vi/D83ErArGu6I/uhddefault.jpg",
-            "width": 3840,
-            "height": 2160
-          }
-        },
-        "channelTitle": "Everyday Ham",
-        "tags": [
-          "ham radio",
-          "amateur radio",
-          "everyday ham",
-          "ham radio podcast",
-          "k8jku",
-          "n8jrd",
-          "w8knx",
-          "amateur radio beginners",
-          "pota",
-          "parks on the air",
-          "ham radio community",
-          "ham radio tips",
-          "radio operators",
-          "HF",
-          "VHF",
-          "UHF"
-        ],
-        "categoryId": "28",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "Starlink Mounted Diamond X300 Antenna Roof Installation",
-          "description": "Recently, the N8SL 70cm Fusion repeater was relocated to Jim (N8JRD)'s QTH.   To support the new machine in its temporary home, he needed to install a new antenna to dedicate to the 70cm UHF output frequency.   \n\nCome along as Jim installs the Diamond X300A Dual-Band 10ft vertical antenna on a a non-penetrating roof mounted platform.    Saving extra holes in the roof, and tidying up the installation with a few tricks along the way!\n\nProducts in this video:\n-Diamond X300A Antenna - https://www.dxengineering.com/parts/dmn-x300a\n-Commdeck Satellite Mount - https://www.amazon.com/Commdeck-Satellite-Dish-Mounting-System/dp/B000AA9ERU\n-Generic Starlink Non-Penetrating Roof Mount - https://www.amazon.com/dp/B0DCJBV1ZT\n-Bolton Technical LMR400 Cable - https://www.amazon.com/Bolton400-Coaxial-Cable-PL-259-Connectors/dp/B0GFGT3VJW\n-Lots of ZipTies\n\n\ud83c\udf99\ufe0f Listen to us as an Audio Podcast!\nAvailable on Apple Podcasts, Spotify, Google Podcasts, and more!\nAll links at: https://www.everydayham.com/\n\n\ud83d\udcf1 CONNECT WITH US:\nWebsite: https://www.everydayham.com/\nDiscord: https://discord.gg/4qvEUNPugy\nInstagram: https://www.instagram.com/everydayhampodcast/\nFacebook: https://www.facebook.com/groups/1655637925129442\n\n#AmateurRadio  #HamRadio #diy #antenna #diamond #x300a"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "statistics": {
-        "viewCount": "1014",
-        "likeCount": "56",
-        "favoriteCount": "0",
-        "commentCount": "12"
       }
     }
   ]

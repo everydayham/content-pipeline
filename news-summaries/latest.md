@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## November 30, 2026
+## December 02, 2026
 
 *Auto-generated from 6 sources*
 
@@ -8,9 +8,9 @@
 ## 📻 Quick Highlights
 
 - **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-50)** (ARRL)
-- **[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)** (QRZ Forums)
-- **[Radio Free Europe / Radio Liberty recording](https://swling.com/blog/2026/11/radio-free-europe-radio-liberty-recording/)** (SWLing Post)
-- **[New Vendor Spotlight for November 2026—Grazioli Antenne](https://www.onallbands.com/new-vendor-spotlight-for-november-2026-grazioli-antenne/)** (OnAllBands)
+- **[VU4DX – Andaman Islands](https://forums.qrz.com/index.php?threads/vu4dx-%E2%80%93-andaman-islands.1010169/)** (QRZ Forums)
+- **[Dan seeks an alternative to the long out-of-print Passport to World Band Radio](https://swling.com/blog/2026/12/dan-seeks-an-alternative-to-the-long-out-of-print-passport-to-world-band-radio/)** (SWLing Post)
+- **[HamSCI Meteor Scatter QSO Party December 13-15, 2026—Call for Operators and Monitors](https://www.onallbands.com/hamsci-meteor-scatter-qso-party-december-13-15-2026-call-for-operators-and-monitors/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
 
 ---
@@ -38,19 +38,25 @@
 
 ### QRZ Forums
 
-**[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)**
+**[VU4DX – Andaman Islands](https://forums.qrz.com/index.php?threads/vu4dx-%E2%80%93-andaman-islands.1010169/)**
 
-**[Crowdfunding for ham radio-inspired short film](https://forums.qrz.com/index.php?threads/crowdfunding-for-ham-radio-inspired-short-film.873239/)**
+**[VU4DX Andaman y Nicobar Is.](https://forums.qrz.com/index.php?threads/vu4dx-andaman-y-nicobar-is.1010167/)**
 
-**[How do I quote?](https://forums.qrz.com/index.php?threads/how-do-i-quote.972065/)**
+**[Calling all IU alums! (And anyone else interested in celebrating a potential Hoosiers championship)](https://forums.qrz.com/index.php?threads/calling-all-iu-alums-and-anyone-else-interested-in-celebrating-a-potential-hoosiers-championship.978025/)**
 
-**[Live Satellite Communication Demo at HamFest India 2026 by AMSAT-INDIA on 29 November 2026](https://forums.qrz.com/index.php?threads/live-satellite-communication-demo-at-hamfest-india-2026-by-amsat-india-on-29-november-2026.1010049/)**
+**[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)**
 
-**[Nelson Bonilla Arce, KP4AJK has Pass Away. Today SK](https://forums.qrz.com/index.php?threads/nelson-bonilla-arce-kp4ajk-has-pass-away-today-sk.1011142/)**
+**[QRZ's AMERICA 250 AWARD FRIENDLY REMINDER](https://forums.qrz.com/index.php?threads/qrzs-america-250-award-friendly-reminder.1011177/)**
 
 ---
 
 ### SWLing Post
+
+**[Dan seeks an alternative to the long out-of-print Passport to World Band Radio](https://swling.com/blog/2026/12/dan-seeks-an-alternative-to-the-long-out-of-print-passport-to-world-band-radio/)**
+> Many thanks to SWling Post contributor Dan, who writes: Hi Thomas! I was one of those SWL fans who eagerly made my way to the local bookstore in my mall about this time each year back in the ’80s and ’90s, and happily handed over some cash to get the latest edition of Passport to […]
+
+**[Supermarkets, Prog Rock and a trip to Maine](https://swling.com/blog/2026/12/supermarkets-prog-rock-and-a-trip-to-maine/)**
+> We at Imaginary Stations are welcoming December with a variety of broadcasts leading up to WARM in a couple of weeks which will feature holiday and seasonal music. On Wednesday 2nd December at 0300 hrs UTC on 9395 kHz via WRMI we have an encore broadcast of KMRT to kick off the shopping season!...
 
 **[Radio Free Europe / Radio Liberty recording](https://swling.com/blog/2026/11/radio-free-europe-radio-liberty-recording/)**
 > Many thanks to SWLing Post contributor Dan Greenall, who writes: Hi Thomas Regarding the recent post about Radio Free Europe / Radio Liberty returning to shortwave with educational programming for Afghan girls, I discovered a broadcast beginning at 1330 UTC on 7510 and 9350 kHz. They run a series...
@@ -61,15 +67,12 @@
 **[Video: A First Look at the New Malahit DSP4s](https://swling.com/blog/2026/11/video-a-first-look-at-the-new-malahit-dsp4s/)**
 > The team at Malahit (Elecevolve) sent me a note this week letting me know the new Malahit DSP4s have launched. They’ve put together a video introduction comparing it with the previous DSP2, covering what’s new. I haven’t picked one up myself, but if you’ve been curious about the Malahit line,...
 
-**[December 2026 Schedule Updates: From the Isle of Music & Uncle Bill’s Melting Pot](https://swling.com/blog/2026/11/december-2026-schedule-updates-from-the-isle-of-music-uncle-bills-melting-pot/)**
-> Many thanks to SWLing Post contributor, Bill Tilford, who shares the following update: Happy Holidays! From the Isle of Music, December 2026 This month, we’ll end the year with a lively Cuban dance party. Friday, December 11, 1600-1700 UTC, 3955 and 6070 kHz Uncle Bill’s Melting Pot will do a...
-
-**[RFE/RL Returns to Shortwave with Educational Programming for Afghan Girls](https://swling.com/blog/2026/11/rfe-rl-returns-to-shortwave-with-educational-programming-for-afghan-girls/)**
-> Many thanks to SWLing Post contributors David Iurescia and Paul Jamet for sharing the following: RFE/RL has returned to shortwave broadcasting in Afghanistan, with new educational programming aimed at girls excluded from school by the Taliban. The new broadcasts from Radio Azadi, RFE/RL’s Afghan...
-
 ---
 
 ### OnAllBands
+
+**[HamSCI Meteor Scatter QSO Party December 13-15, 2026—Call for Operators and Monitors](https://www.onallbands.com/hamsci-meteor-scatter-qso-party-december-13-15-2026-call-for-operators-and-monitors/)**
+> The Ham Radio Science Citizen Investigation (HamSCI) is again preparing for a series of upcoming meteor scatter (MS) experiments. Operating will take place during the Geminids meteor showers on Dec.13-15 […] The post HamSCI Meteor Scatter QSO Party December 13-15, 2026—Call for Operators and...
 
 **[New Vendor Spotlight for November 2026—Grazioli Antenne](https://www.onallbands.com/new-vendor-spotlight-for-november-2026-grazioli-antenne/)**
 > DX Engineering never rests, even as we approach the end of a very busy year. OnAllBands is excited to announce more of the products that have been added to DX […] The post New Vendor Spotlight for November 2026—Grazioli Antenne appeared first on OnAllBands.
@@ -82,9 +85,6 @@
 
 **[Ham Radio Tech: Poor Man’s Ham Satellite—A Linear Transponder on a High-Altitude Balloon](https://www.onallbands.com/ham-radio-tech-poor-mans-ham-satellite-a-linear-transponder-on-a-high-altitude-balloon/)**
 > High-altitude ballooning (HAB) has long provided amateur radio experimenters with an accessible platform for testing airborne repeaters, long-range telemetry systems, and experimental communications payloads. Through successive flight campaigns, the Iowa […] The post Ham Radio Tech: Poor Man’s Ham...
-
-**[Make It a Ham Radio Black Friday with a POTA Rove](https://www.onallbands.com/make-it-a-ham-radio-black-friday-with-a-pota-rove/)**
-> There was a time when my Black Friday preparations involved studying advertisements with my in-laws, making lists, and standing in line outside stores before the sun came up, just to […] The post Make It a Ham Radio Black Friday with a POTA Rove appeared first on OnAllBands.
 
 ---
 
@@ -109,6 +109,9 @@
 
 ### EtherHam
 
+**[Recipe: Check Your AllStarLink 3 Node’s Health With One Command](https://etherham.com/recipe-check-your-allstarlink-3-nodes-health-with-one-command/)**
+> A free script checks your AllStarLink 3 node in about a minute and tells you, in plain language, what needs attention, with the exact command for each fix. If you say yes, it can also install the updates for you. Source
+
 **[ASL3 Comes to the Arduino UNO Q](https://etherham.com/asl3-comes-to-the-arduino-uno-q/)**
 > When I first built an AllStar node on the Arduino UNO Q, ASL3 wouldn't run on it, so I settled for Ampersand-ASL. Now it runs: AllStarLink 3, Allmon3, the Web UI and AllScan, all installed from AllStarLink's own repository. Here's how the build went, the surprises along the way, and how I locked...
 
@@ -121,9 +124,6 @@
 **[Linux: One Command — top](https://etherham.com/linux-one-command-top/)**
 > top answers one question: is my node busy, idle, or in trouble? Here's how to read its five summary lines and the process list, using a quiet node and a busy one during a live net. Source
 
-**[Weekly Report: November 19, 2026](https://etherham.com/weekly-report-november-19-2026/)**
-> Old, forgotten boxes were the week’s weak spot, from malware-laden Android TV boxes to a ransomed NAS, while MeshCore kept growing, the 16GB Raspberry Pi 5 hit $385, and Luxembourg’s longwave masts came down. Plus band conditions, digital radio news, and the Groups.io digest. Source
-
 ---
 
 ## 💡 Potential Episode Topics
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated: 2026-11-30 23:56 UTC*
+*Generated: 2026-12-02 08:33 UTC*

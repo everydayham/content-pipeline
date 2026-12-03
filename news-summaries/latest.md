@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 02, 2026
+## December 03, 2026
 
 *Auto-generated from 6 sources*
 
@@ -8,9 +8,9 @@
 ## 📻 Quick Highlights
 
 - **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-50)** (ARRL)
-- **[VU4DX – Andaman Islands](https://forums.qrz.com/index.php?threads/vu4dx-%E2%80%93-andaman-islands.1010169/)** (QRZ Forums)
-- **[Dan seeks an alternative to the long out-of-print Passport to World Band Radio](https://swling.com/blog/2026/12/dan-seeks-an-alternative-to-the-long-out-of-print-passport-to-world-band-radio/)** (SWLing Post)
-- **[HamSCI Meteor Scatter QSO Party December 13-15, 2026—Call for Operators and Monitors](https://www.onallbands.com/hamsci-meteor-scatter-qso-party-december-13-15-2026-call-for-operators-and-monitors/)** (OnAllBands)
+- **[W1RF Michael Coulter reported Silent Key August 19, 2026](https://forums.qrz.com/index.php?threads/w1rf-michael-coulter-reported-silent-key-august-19-2026.1011315/)** (QRZ Forums)
+- **[Radio Waves: A DXer’s Guide to CRI Language Service IDs, 53 Years of Albanian on Radio Bulgaria, Tune the Bands of Yesteryear via a Virtual Receiver, and “Who Abandoned Whom?”](https://swling.com/blog/2026/12/radio-waves-a-dxers-guide-to-cri-language-service-ids-53-years-of-albanian-on-radio-bulgaria-tune-the-bands-of-yesteryear-via-a-virtual-receiver-and-who-abandoned-whom/)** (SWLing Post)
+- **[Ham Radio Holiday Gift Guide 2026 Part 5–DX Engineering Logo Hats & Shirts](https://www.onallbands.com/ham-radio-holiday-gift-guide-2026-part-5-dx-engineering-logo-hats-shirts/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
 
 ---
@@ -38,19 +38,25 @@
 
 ### QRZ Forums
 
-**[VU4DX – Andaman Islands](https://forums.qrz.com/index.php?threads/vu4dx-%E2%80%93-andaman-islands.1010169/)**
+**[W1RF Michael Coulter reported Silent Key August 19, 2026](https://forums.qrz.com/index.php?threads/w1rf-michael-coulter-reported-silent-key-august-19-2026.1011315/)**
 
-**[VU4DX Andaman y Nicobar Is.](https://forums.qrz.com/index.php?threads/vu4dx-andaman-y-nicobar-is.1010167/)**
-
-**[Calling all IU alums! (And anyone else interested in celebrating a potential Hoosiers championship)](https://forums.qrz.com/index.php?threads/calling-all-iu-alums-and-anyone-else-interested-in-celebrating-a-potential-hoosiers-championship.978025/)**
+**[10M Contest on 12-DEC-26?](https://forums.qrz.com/index.php?threads/10m-contest-on-12-dec-26.1011305/)**
 
 **[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)**
 
-**[QRZ's AMERICA 250 AWARD FRIENDLY REMINDER](https://forums.qrz.com/index.php?threads/qrzs-america-250-award-friendly-reminder.1011177/)**
+**[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)**
+
+**[“THE NEW DXER’S HANDBOOK” © by K7UA FREE book in PDF !!!](https://forums.qrz.com/index.php?threads/%E2%80%9Cthe-new-dxer%E2%80%99s-handbook%E2%80%9D-%C2%A9-by-k7ua-free-book-in-pdf.1011112/)**
 
 ---
 
 ### SWLing Post
+
+**[Radio Waves: A DXer’s Guide to CRI Language Service IDs, 53 Years of Albanian on Radio Bulgaria, Tune the Bands of Yesteryear via a Virtual Receiver, and “Who Abandoned Whom?”](https://swling.com/blog/2026/12/radio-waves-a-dxers-guide-to-cri-language-service-ids-53-years-of-albanian-on-radio-bulgaria-tune-the-bands-of-yesteryear-via-a-virtual-receiver-and-who-abandoned-whom/)**
+> Radio Waves: Stories Making Waves in the World of Radio Welcome to the SWLing Post’s Radio Waves, a collection of links to interesting stories making waves in the world of radio. Enjoy! Many thanks to SWLing Post contributors Tony Pavick, David Iurescia, and Bill Martin for the following tips: Tony...
+
+**[Carlos’ Illustrated Radio Listening Report and Recording of the VOA and VOK (December 2, 2026)](https://swling.com/blog/2026/12/carlos-illustrated-radio-listening-report-and-recording-of-the-voa-and-vok-december-2-2026/)**
+> Many thanks to SWLing Post contributor and noted political cartoonist Carlos Latuff, who shares the following illustrated radio listening report. Carlos notes: Listening to the Voice of America in the 21st century is, in effect, a return to the past—especially when the station broadcasts in Korean...
 
 **[Dan seeks an alternative to the long out-of-print Passport to World Band Radio](https://swling.com/blog/2026/12/dan-seeks-an-alternative-to-the-long-out-of-print-passport-to-world-band-radio/)**
 > Many thanks to SWling Post contributor Dan, who writes: Hi Thomas! I was one of those SWL fans who eagerly made my way to the local bookstore in my mall about this time each year back in the ’80s and ’90s, and happily handed over some cash to get the latest edition of Passport to […]
@@ -61,15 +67,12 @@
 **[Radio Free Europe / Radio Liberty recording](https://swling.com/blog/2026/11/radio-free-europe-radio-liberty-recording/)**
 > Many thanks to SWLing Post contributor Dan Greenall, who writes: Hi Thomas Regarding the recent post about Radio Free Europe / Radio Liberty returning to shortwave with educational programming for Afghan girls, I discovered a broadcast beginning at 1330 UTC on 7510 and 9350 kHz. They run a series...
 
-**[Remembering Uncle Tom’s Corner](https://swling.com/blog/2026/11/remembering-uncle-toms-corner/)**
-> by Dan Greenall Back in the days long before the Internet, cellphones, and e-mail, the SWL had to rely on the (sometimes dated) information found in club bulletins, over-the-air broadcasts, and related hobby publications, such as Popular Electronics, Electronics Illustrated, and Popular...
-
-**[Video: A First Look at the New Malahit DSP4s](https://swling.com/blog/2026/11/video-a-first-look-at-the-new-malahit-dsp4s/)**
-> The team at Malahit (Elecevolve) sent me a note this week letting me know the new Malahit DSP4s have launched. They’ve put together a video introduction comparing it with the previous DSP2, covering what’s new. I haven’t picked one up myself, but if you’ve been curious about the Malahit line,...
-
 ---
 
 ### OnAllBands
+
+**[Ham Radio Holiday Gift Guide 2026 Part 5–DX Engineering Logo Hats & Shirts](https://www.onallbands.com/ham-radio-holiday-gift-guide-2026-part-5-dx-engineering-logo-hats-shirts/)**
+> For more than 26 years, the DX Engineering logo has been traversing the globe, making appearances on hats, shirts, and banners everywhere—from rarely activated islands to local hamfests. *** This […] The post Ham Radio Holiday Gift Guide 2026 Part 5–DX Engineering Logo Hats & Shirts appeared first...
 
 **[HamSCI Meteor Scatter QSO Party December 13-15, 2026—Call for Operators and Monitors](https://www.onallbands.com/hamsci-meteor-scatter-qso-party-december-13-15-2026-call-for-operators-and-monitors/)**
 > The Ham Radio Science Citizen Investigation (HamSCI) is again preparing for a series of upcoming meteor scatter (MS) experiments. Operating will take place during the Geminids meteor showers on Dec.13-15 […] The post HamSCI Meteor Scatter QSO Party December 13-15, 2026—Call for Operators and...
@@ -82,9 +85,6 @@
 
 **[How to Get Comfortable with CW & Morse Code, Part 1](https://www.onallbands.com/how-to-get-comfortable-with-cw-morse-code-part-1/)**
 > One of the most exciting ham radio events of 2026 is coming up in a few days: the CQ World Wide DX CW Contest (Nov. 28-29). This is a great […] The post How to Get Comfortable with CW & Morse Code, Part 1 appeared first on OnAllBands.
-
-**[Ham Radio Tech: Poor Man’s Ham Satellite—A Linear Transponder on a High-Altitude Balloon](https://www.onallbands.com/ham-radio-tech-poor-mans-ham-satellite-a-linear-transponder-on-a-high-altitude-balloon/)**
-> High-altitude ballooning (HAB) has long provided amateur radio experimenters with an accessible platform for testing airborne repeaters, long-range telemetry systems, and experimental communications payloads. Through successive flight campaigns, the Iowa […] The post Ham Radio Tech: Poor Man’s Ham...
 
 ---
 
@@ -109,6 +109,9 @@
 
 ### EtherHam
 
+**[Linux: One Command — last](https://etherham.com/linux-one-command-last/)**
+> last shows who logged in to your node, from where, and when it rebooted. Debian 13 removed it, so here's what to use instead: wtmpdb, lastlog2, and the system journal. Source
+
 **[Recipe: Check Your AllStarLink 3 Node’s Health With One Command](https://etherham.com/recipe-check-your-allstarlink-3-nodes-health-with-one-command/)**
 > A free script checks your AllStarLink 3 node in about a minute and tells you, in plain language, what needs attention, with the exact command for each fix. If you say yes, it can also install the updates for you. Source
 
@@ -121,9 +124,6 @@
 **[From Chromebook to AllStar Node: Debian 13 on a $75 Lenovo 100e](https://etherham.com/chromebook-to-allstar-node-on-lenovo-100e/)**
 > I paid $89 for a refurbished Lenovo 100e Chromebook that Google no longer updates, replaced its firmware, installed Debian 13, and turned it into a quiet AllStar node with its own battery backup. Here's how the conversion went, including the battery connector that looks hinged but isn't, a firmware...
 
-**[Linux: One Command — top](https://etherham.com/linux-one-command-top/)**
-> top answers one question: is my node busy, idle, or in trouble? Here's how to read its five summary lines and the process list, using a quiet node and a busy one during a live net. Source
-
 ---
 
 ## 💡 Potential Episode Topics
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated: 2026-12-02 08:33 UTC*
+*Generated: 2026-12-03 13:09 UTC*

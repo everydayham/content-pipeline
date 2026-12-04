@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 03, 2026
+## December 04, 2026
 
 *Auto-generated from 6 sources*
 
@@ -7,10 +7,10 @@
 
 ## 📻 Quick Highlights
 
-- **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-50)** (ARRL)
-- **[W1RF Michael Coulter reported Silent Key August 19, 2026](https://forums.qrz.com/index.php?threads/w1rf-michael-coulter-reported-silent-key-august-19-2026.1011315/)** (QRZ Forums)
+- **[New Book from ARRL! VOACAP: Unlocking the Ionosphere](http://www.arrl.org/news/view/new-book-from-arrl-voacap-unlocking-the-ionosphere)** (ARRL)
+- **[10M Contest on 12-DEC-26?](https://forums.qrz.com/index.php?threads/10m-contest-on-12-dec-26.1011305/)** (QRZ Forums)
 - **[Radio Waves: A DXer’s Guide to CRI Language Service IDs, 53 Years of Albanian on Radio Bulgaria, Tune the Bands of Yesteryear via a Virtual Receiver, and “Who Abandoned Whom?”](https://swling.com/blog/2026/12/radio-waves-a-dxers-guide-to-cri-language-service-ids-53-years-of-albanian-on-radio-bulgaria-tune-the-bands-of-yesteryear-via-a-virtual-receiver-and-who-abandoned-whom/)** (SWLing Post)
-- **[Ham Radio Holiday Gift Guide 2026 Part 5–DX Engineering Logo Hats & Shirts](https://www.onallbands.com/ham-radio-holiday-gift-guide-2026-part-5-dx-engineering-logo-hats-shirts/)** (OnAllBands)
+- **[Legendary DXer Bob Locher, W9KNI, Presents Tales from a Serial Sniper Part 5: Working Iran with 12 Watts](https://www.onallbands.com/legendary-dxer-bob-locher-w9kni-presents-tales-from-a-serial-sniper-part-5-working-iran-with-12-watts/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
 
 ---
@@ -19,6 +19,12 @@
 
 ### ARRL
 
+**[New Book from ARRL! VOACAP: Unlocking the Ionosphere](http://www.arrl.org/news/view/new-book-from-arrl-voacap-unlocking-the-ionosphere)**
+> Turn HF propagation predictions into practical operating strategies.Is the band open? When is the best time to make a contact? Which band offers the best chance of success? VOACAP: Unlocking the Ionosphere shows you how to answer these questions using VOACAP Online, a powerful HF propagation tool...
+
+**[150+ College Scholarships from the Amateur Radio Community](http://www.arrl.org/news/view/150-college-scholarships-from-the-amateur-radio-community)**
+> Students who hold an amateur (ham) radio license have until December 21, 2026, to apply for the ARRL Foundation’s 2027 Scholarship Program. More than 150 scholarships, ranging from $500 to $25,000, are available to eligible students pursuing higher education.In 2026, the ARRL Foundation awarded 163...
+
 **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-50)**
 > Solar activity reached moderate levels this week, according toNOAA’s Space Weather Prediction Center (SWPC), but is expected toreturn to low levels in the coming days. There were two M-classflares from Region 4578 on November 17, but that region is rotatingoff the visible disk. Region 4572...
 
@@ -26,27 +32,21 @@
 > ARRL The National Association for Amateur Radio® announces the results of the 2026 ARRL Division elections.In the Delta Division, incumbent Director David Norris, K5UZ (861 votes), of Redfield, Arkansas, was declared the winner, defeating David Thomas, KM4NYI (669 votes).In the Great Lakes...
 
 **[Radio Club of Honduras Requests Protection for Emergency Frequencies](http://www.arrl.org/news/view/radio-club-of-honduras-requests-protection-for-emergency-frequencies)**
-> Heavy rains are causing significant flooding along the Caribbean coast of Honduras, and the Radio Club of Honduras is asking that certain frequencies be kept clear for emergency communications. International Amateur Radio Union Region 2 Emergency Communications Coordinator Carlos Alberto Santamaría...
-
-**[Doreen Bogdan-Martin, KD2JTX, Re-elected ITU Secretary-General](http://www.arrl.org/news/view/doreen-bogdan-martin-kd2jtx-re-elected-itu-secretary-general)**
-> Longtime telecommunications regulator and radio amateur Doreen Bogdan-Martin, KD2JTX, has been re-elected to a second 4-year term as Secretary-General of the International Telecommunication Union (ITU), the United Nations agency for digital technologies and international coordination of the radio...
-
-**[2026 Veterans Day - Amateur Radio Events. ARRL Closed Nov. 11](http://www.arrl.org/news/view/2026-veterans-day-amateur-radio-events-arrl-closed-nov-11)**
-> Many amateur radio clubs and organizations are planning on-air commemorations and special events for Veterans Day 2026. Visit the ARRL Special Events Stations database, and contact the following stations on-the-air:In Tampa, Florida, the American Victory Amateur Radio Club will be operating W4V,...
+> Updated: Honduras Releases Frequencies from Flooding EmergencyThe frequencies have since been returned to normal amateur use, with thanks from the Honduran amateur radio community.Updated Friday, November 20, 2026Claudio Rodríguez, HR2CRD, Emergency Coordinator for the Radio Club of Honduras...
 
 ---
 
 ### QRZ Forums
 
-**[W1RF Michael Coulter reported Silent Key August 19, 2026](https://forums.qrz.com/index.php?threads/w1rf-michael-coulter-reported-silent-key-august-19-2026.1011315/)**
-
 **[10M Contest on 12-DEC-26?](https://forums.qrz.com/index.php?threads/10m-contest-on-12-dec-26.1011305/)**
 
-**[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)**
+**[VP8DPD – Falkland Islands](https://forums.qrz.com/index.php?threads/vp8dpd-%E2%80%93-falkland-islands.1011459/)**
 
-**[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)**
+**[V26JJ - Antigua](https://forums.qrz.com/index.php?threads/v26jj-antigua.997498/)**
 
-**[“THE NEW DXER’S HANDBOOK” © by K7UA FREE book in PDF !!!](https://forums.qrz.com/index.php?threads/%E2%80%9Cthe-new-dxer%E2%80%99s-handbook%E2%80%9D-%C2%A9-by-k7ua-free-book-in-pdf.1011112/)**
+**[Application fee for amateur and other personal radio licenses to increase to $45](https://forums.qrz.com/index.php?threads/application-fee-for-amateur-and-other-personal-radio-licenses-to-increase-to-45.1011391/)**
+
+**[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)**
 
 ---
 
@@ -71,6 +71,12 @@
 
 ### OnAllBands
 
+**[Legendary DXer Bob Locher, W9KNI, Presents Tales from a Serial Sniper Part 5: Working Iran with 12 Watts](https://www.onallbands.com/legendary-dxer-bob-locher-w9kni-presents-tales-from-a-serial-sniper-part-5-working-iran-with-12-watts/)**
+> OnAllBands is thrilled to feature articles from noted author and amateur radio DXing legend Bob Locher, W9KNI. Today, Bob remembers using his Elecraft K2 to reach Iran on 20 meters […] The post Legendary DXer Bob Locher, W9KNI, Presents Tales from a Serial Sniper Part 5: Working Iran with 12 Watts...
+
+**[How to Get Comfortable with CW & Morse Code, Part 2](https://www.onallbands.com/how-to-get-comfortable-with-cw-morse-code-part-2/)**
+> In Part 1 of this story, I focused on Instant Character Recognition (ICR) with a brief mention of online training options. In this part, I’ll address how to choose an […] The post How to Get Comfortable with CW & Morse Code, Part 2 appeared first on OnAllBands.
+
 **[Ham Radio Holiday Gift Guide 2026 Part 5–DX Engineering Logo Hats & Shirts](https://www.onallbands.com/ham-radio-holiday-gift-guide-2026-part-5-dx-engineering-logo-hats-shirts/)**
 > For more than 26 years, the DX Engineering logo has been traversing the globe, making appearances on hats, shirts, and banners everywhere—from rarely activated islands to local hamfests. *** This […] The post Ham Radio Holiday Gift Guide 2026 Part 5–DX Engineering Logo Hats & Shirts appeared first...
 
@@ -79,12 +85,6 @@
 
 **[New Vendor Spotlight for November 2026—Grazioli Antenne](https://www.onallbands.com/new-vendor-spotlight-for-november-2026-grazioli-antenne/)**
 > DX Engineering never rests, even as we approach the end of a very busy year. OnAllBands is excited to announce more of the products that have been added to DX […] The post New Vendor Spotlight for November 2026—Grazioli Antenne appeared first on OnAllBands.
-
-**[Ham Radio Holiday Gift Guide 2026 Part 4–Shortwave Radios, GMRS Radios, Hand Crank Charger & More](https://www.onallbands.com/ham-radio-holiday-gift-guide-2026-part-4-shortwave-radios-gmrs-radios-hand-crank-charger-more/)**
-> If you’re looking for practical, safety-minded gifts for the holidays, DX Engineering has many great options sure to please your family and friends, whether they’re amateur radio enthusiasts or not. […] The post Ham Radio Holiday Gift Guide 2026 Part 4–Shortwave Radios, GMRS Radios, Hand Crank...
-
-**[How to Get Comfortable with CW & Morse Code, Part 1](https://www.onallbands.com/how-to-get-comfortable-with-cw-morse-code-part-1/)**
-> One of the most exciting ham radio events of 2026 is coming up in a few days: the CQ World Wide DX CW Contest (Nov. 28-29). This is a great […] The post How to Get Comfortable with CW & Morse Code, Part 1 appeared first on OnAllBands.
 
 ---
 
@@ -109,6 +109,9 @@
 
 ### EtherHam
 
+**[Weekly Report: December 3, 2026](https://etherham.com/weekly-report-december-3-2026/)**
+> The FCC just cleared SpaceX for a million more satellites. Here's what that could mean for ham satellites, plus a Windows lock-screen hole that BitLocker won't stop. Then the Short Stack: old gear finding new jobs, SDRs shrinking into pockets and browser tabs, and a busy week for mesh and off-grid...
+
 **[Linux: One Command — last](https://etherham.com/linux-one-command-last/)**
 > last shows who logged in to your node, from where, and when it rebooted. Debian 13 removed it, so here's what to use instead: wtmpdb, lastlog2, and the system journal. Source
 
@@ -121,9 +124,6 @@
 **[Weekly Report: November 26, 2026](https://etherham.com/weekly-report-november-26-2026/)**
 > The FCC just cleared SpaceX for a million more satellites. Here's what that could mean for ham satellites, plus a Windows lock-screen hole that BitLocker won't stop. Then the Short Stack: old gear finding new jobs, SDRs shrinking into pockets and browser tabs, and a busy week for mesh and off-grid...
 
-**[From Chromebook to AllStar Node: Debian 13 on a $75 Lenovo 100e](https://etherham.com/chromebook-to-allstar-node-on-lenovo-100e/)**
-> I paid $89 for a refurbished Lenovo 100e Chromebook that Google no longer updates, replaced its firmware, installed Debian 13, and turned it into a quiet AllStar node with its own battery backup. Here's how the conversion went, including the battery connector that looks hinged but isn't, a firmware...
-
 ---
 
 ## 💡 Potential Episode Topics
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated: 2026-12-03 13:09 UTC*
+*Generated: 2026-12-04 19:38 UTC*

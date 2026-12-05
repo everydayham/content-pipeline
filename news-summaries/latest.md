@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 04, 2026
+## December 05, 2026
 
 *Auto-generated from 6 sources*
 
@@ -7,9 +7,9 @@
 
 ## 📻 Quick Highlights
 
-- **[New Book from ARRL! VOACAP: Unlocking the Ionosphere](http://www.arrl.org/news/view/new-book-from-arrl-voacap-unlocking-the-ionosphere)** (ARRL)
-- **[10M Contest on 12-DEC-26?](https://forums.qrz.com/index.php?threads/10m-contest-on-12-dec-26.1011305/)** (QRZ Forums)
-- **[Radio Waves: A DXer’s Guide to CRI Language Service IDs, 53 Years of Albanian on Radio Bulgaria, Tune the Bands of Yesteryear via a Virtual Receiver, and “Who Abandoned Whom?”](https://swling.com/blog/2026/12/radio-waves-a-dxers-guide-to-cri-language-service-ids-53-years-of-albanian-on-radio-bulgaria-tune-the-bands-of-yesteryear-via-a-virtual-receiver-and-who-abandoned-whom/)** (SWLing Post)
+- **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-51)** (ARRL)
+- **[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)** (QRZ Forums)
+- **[Carlos’ Illustrated Radio Listening Report and Recording of the Voice of America (December 4, 2026)](https://swling.com/blog/2026/12/carlos-illustrated-radio-listening-report-and-recording-of-the-voice-of-america-december-4-2026/)** (SWLing Post)
 - **[Legendary DXer Bob Locher, W9KNI, Presents Tales from a Serial Sniper Part 5: Working Iran with 12 Watts](https://www.onallbands.com/legendary-dxer-bob-locher-w9kni-presents-tales-from-a-serial-sniper-part-5-working-iran-with-12-watts/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
 
@@ -18,6 +18,12 @@
 ## 📰 Full News by Source
 
 ### ARRL
+
+**[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-51)**
+> Solar activity has been low this week and is expected to remain thatway in the coming days, but some good DX remains possible, even(occasionally) on the higher HF bands. NOAA’s Space Weather PredictionCenter (SWPC) reports that two new active sunspot regions werenumbered in recent days, 4586 and...
+
+**[FCC Increases Amateur Application Fees for Inflation](http://www.arrl.org/news/view/fcc-increases-amateur-application-fees-for-inflation)**
+> The FCC released an Order on December 3 adjusting application fees based upon inflation, including those applicable to Amateur applications, as required by Congress. Application fees for a new or renewed amateur license or a vanity call sign will be adjusted from $35 to $45. Administrative updates,...
 
 **[New Book from ARRL! VOACAP: Unlocking the Ionosphere](http://www.arrl.org/news/view/new-book-from-arrl-voacap-unlocking-the-ionosphere)**
 > Turn HF propagation predictions into practical operating strategies.Is the band open? When is the best time to make a contact? Which band offers the best chance of success? VOACAP: Unlocking the Ionosphere shows you how to answer these questions using VOACAP Online, a powerful HF propagation tool...
@@ -28,29 +34,26 @@
 **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-50)**
 > Solar activity reached moderate levels this week, according toNOAA’s Space Weather Prediction Center (SWPC), but is expected toreturn to low levels in the coming days. There were two M-classflares from Region 4578 on November 17, but that region is rotatingoff the visible disk. Region 4572...
 
-**[2026 ARRL Board of Directors Election Results](http://www.arrl.org/news/view/2026-arrl-board-of-directors-election-results)**
-> ARRL The National Association for Amateur Radio® announces the results of the 2026 ARRL Division elections.In the Delta Division, incumbent Director David Norris, K5UZ (861 votes), of Redfield, Arkansas, was declared the winner, defeating David Thomas, KM4NYI (669 votes).In the Great Lakes...
-
-**[Radio Club of Honduras Requests Protection for Emergency Frequencies](http://www.arrl.org/news/view/radio-club-of-honduras-requests-protection-for-emergency-frequencies)**
-> Updated: Honduras Releases Frequencies from Flooding EmergencyThe frequencies have since been returned to normal amateur use, with thanks from the Honduran amateur radio community.Updated Friday, November 20, 2026Claudio Rodríguez, HR2CRD, Emergency Coordinator for the Radio Club of Honduras...
-
 ---
 
 ### QRZ Forums
 
-**[10M Contest on 12-DEC-26?](https://forums.qrz.com/index.php?threads/10m-contest-on-12-dec-26.1011305/)**
+**[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)**
 
-**[VP8DPD – Falkland Islands](https://forums.qrz.com/index.php?threads/vp8dpd-%E2%80%93-falkland-islands.1011459/)**
+**[HAM radio the 150 most wanted DXCC entities in 2026](https://forums.qrz.com/index.php?threads/ham-radio-the-150-most-wanted-dxcc-entities-in-2026.1011519/)**
 
-**[V26JJ - Antigua](https://forums.qrz.com/index.php?threads/v26jj-antigua.997498/)**
+**[Something's behind the door... HRG Blue Book™ opens December 15](https://forums.qrz.com/index.php?threads/somethings-behind-the-door-hrg-blue-book%E2%84%A2-opens-december-15.1010813/)**
 
-**[Application fee for amateur and other personal radio licenses to increase to $45](https://forums.qrz.com/index.php?threads/application-fee-for-amateur-and-other-personal-radio-licenses-to-increase-to-45.1011391/)**
+**[Call sign change](https://forums.qrz.com/index.php?threads/call-sign-change.1011501/)**
 
-**[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)**
+**[I0SUB Piergiulio SK](https://forums.qrz.com/index.php?threads/i0sub-piergiulio-sk.1011437/)**
 
 ---
 
 ### SWLing Post
+
+**[Carlos’ Illustrated Radio Listening Report and Recording of the Voice of America (December 4, 2026)](https://swling.com/blog/2026/12/carlos-illustrated-radio-listening-report-and-recording-of-the-voice-of-america-december-4-2026/)**
+> Many thanks to SWLing Post contributor and noted political cartoonist Carlos Latuff, who shares the following illustrated radio listening report. Carlos notes: Voice of America: Korean war is not over! Click here to view on YouTube.
 
 **[Radio Waves: A DXer’s Guide to CRI Language Service IDs, 53 Years of Albanian on Radio Bulgaria, Tune the Bands of Yesteryear via a Virtual Receiver, and “Who Abandoned Whom?”](https://swling.com/blog/2026/12/radio-waves-a-dxers-guide-to-cri-language-service-ids-53-years-of-albanian-on-radio-bulgaria-tune-the-bands-of-yesteryear-via-a-virtual-receiver-and-who-abandoned-whom/)**
 > Radio Waves: Stories Making Waves in the World of Radio Welcome to the SWLing Post’s Radio Waves, a collection of links to interesting stories making waves in the world of radio. Enjoy! Many thanks to SWLing Post contributors Tony Pavick, David Iurescia, and Bill Martin for the following tips: Tony...
@@ -63,9 +66,6 @@
 
 **[Supermarkets, Prog Rock and a trip to Maine](https://swling.com/blog/2026/12/supermarkets-prog-rock-and-a-trip-to-maine/)**
 > We at Imaginary Stations are welcoming December with a variety of broadcasts leading up to WARM in a couple of weeks which will feature holiday and seasonal music. On Wednesday 2nd December at 0300 hrs UTC on 9395 kHz via WRMI we have an encore broadcast of KMRT to kick off the shopping season!...
-
-**[Radio Free Europe / Radio Liberty recording](https://swling.com/blog/2026/11/radio-free-europe-radio-liberty-recording/)**
-> Many thanks to SWLing Post contributor Dan Greenall, who writes: Hi Thomas Regarding the recent post about Radio Free Europe / Radio Liberty returning to shortwave with educational programming for Afghan girls, I discovered a broadcast beginning at 1330 UTC on 7510 and 9350 kHz. They run a series...
 
 ---
 
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated: 2026-12-04 19:38 UTC*
+*Generated: 2026-12-05 19:08 UTC*

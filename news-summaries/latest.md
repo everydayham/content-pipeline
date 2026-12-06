@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 05, 2026
+## December 06, 2026
 
 *Auto-generated from 6 sources*
 
@@ -8,8 +8,8 @@
 ## 📻 Quick Highlights
 
 - **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-51)** (ARRL)
-- **[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)** (QRZ Forums)
-- **[Carlos’ Illustrated Radio Listening Report and Recording of the Voice of America (December 4, 2026)](https://swling.com/blog/2026/12/carlos-illustrated-radio-listening-report-and-recording-of-the-voice-of-america-december-4-2026/)** (SWLing Post)
+- **[Pearl Harbor Remembrance Special Crossband Event aboard the Battleship IOWA (12/5-6-7/26)](https://forums.qrz.com/index.php?threads/pearl-harbor-remembrance-special-crossband-event-aboard-the-battleship-iowa-12-5-6-7-26.1007596/)** (QRZ Forums)
+- **[Help ID This Catch: Myanmar Radio from Porto Alegre?](https://swling.com/blog/2026/12/help-id-this-catch-myanmar-radio-from-porto-alegre/)** (SWLing Post)
 - **[Legendary DXer Bob Locher, W9KNI, Presents Tales from a Serial Sniper Part 5: Working Iran with 12 Watts](https://www.onallbands.com/legendary-dxer-bob-locher-w9kni-presents-tales-from-a-serial-sniper-part-5-working-iran-with-12-watts/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
 
@@ -38,19 +38,25 @@
 
 ### QRZ Forums
 
-**[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)**
+**[Pearl Harbor Remembrance Special Crossband Event aboard the Battleship IOWA (12/5-6-7/26)](https://forums.qrz.com/index.php?threads/pearl-harbor-remembrance-special-crossband-event-aboard-the-battleship-iowa-12-5-6-7-26.1007596/)**
 
-**[HAM radio the 150 most wanted DXCC entities in 2026](https://forums.qrz.com/index.php?threads/ham-radio-the-150-most-wanted-dxcc-entities-in-2026.1011519/)**
+**[Application fee for amateur and other personal radio licenses to increase to $45](https://forums.qrz.com/index.php?threads/application-fee-for-amateur-and-other-personal-radio-licenses-to-increase-to-45.1011391/)**
 
-**[Something's behind the door... HRG Blue Book™ opens December 15](https://forums.qrz.com/index.php?threads/somethings-behind-the-door-hrg-blue-book%E2%84%A2-opens-december-15.1010813/)**
+**[OX7AM, Groenlandia](https://forums.qrz.com/index.php?threads/ox7am-groenlandia.796891/)**
 
-**[Call sign change](https://forums.qrz.com/index.php?threads/call-sign-change.1011501/)**
+**[Speaking Out After Their WRTC 2026 Disqualification](https://forums.qrz.com/index.php?threads/speaking-out-after-their-wrtc-2026-disqualification.1004350/)**
 
-**[I0SUB Piergiulio SK](https://forums.qrz.com/index.php?threads/i0sub-piergiulio-sk.1011437/)**
+**[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)**
 
 ---
 
 ### SWLing Post
+
+**[Help ID This Catch: Myanmar Radio from Porto Alegre?](https://swling.com/blog/2026/12/help-id-this-catch-myanmar-radio-from-porto-alegre/)**
+> Many thanks to SWLing Post contributor Carlos Latuff, who writes: I recently acquired a Qodosen DX-286 receiver. I won’t go into detail regarding its quality, as this has already been covered extensively by radio enthusiasts worldwide. However, I can attest to its superior sensitivity. This...
+
+**[Curious Mark Visits WWV and WWVB](https://swling.com/blog/2026/12/curious-mark-visits-wwv-and-wwvb/)**
+> Many thanks to SWling Post contributor Eric McFadden, who shares this recent video where Curious Mark (YouTube) explores WWV and WWVB in Fort Collins, Colorado: Click here to view on YouTube.
 
 **[Carlos’ Illustrated Radio Listening Report and Recording of the Voice of America (December 4, 2026)](https://swling.com/blog/2026/12/carlos-illustrated-radio-listening-report-and-recording-of-the-voice-of-america-december-4-2026/)**
 > Many thanks to SWLing Post contributor and noted political cartoonist Carlos Latuff, who shares the following illustrated radio listening report. Carlos notes: Voice of America: Korean war is not over! Click here to view on YouTube.
@@ -60,12 +66,6 @@
 
 **[Carlos’ Illustrated Radio Listening Report and Recording of the VOA and VOK (December 2, 2026)](https://swling.com/blog/2026/12/carlos-illustrated-radio-listening-report-and-recording-of-the-voa-and-vok-december-2-2026/)**
 > Many thanks to SWLing Post contributor and noted political cartoonist Carlos Latuff, who shares the following illustrated radio listening report. Carlos notes: Listening to the Voice of America in the 21st century is, in effect, a return to the past—especially when the station broadcasts in Korean...
-
-**[Dan seeks an alternative to the long out-of-print Passport to World Band Radio](https://swling.com/blog/2026/12/dan-seeks-an-alternative-to-the-long-out-of-print-passport-to-world-band-radio/)**
-> Many thanks to SWling Post contributor Dan, who writes: Hi Thomas! I was one of those SWL fans who eagerly made my way to the local bookstore in my mall about this time each year back in the ’80s and ’90s, and happily handed over some cash to get the latest edition of Passport to […]
-
-**[Supermarkets, Prog Rock and a trip to Maine](https://swling.com/blog/2026/12/supermarkets-prog-rock-and-a-trip-to-maine/)**
-> We at Imaginary Stations are welcoming December with a variety of broadcasts leading up to WARM in a couple of weeks which will feature holiday and seasonal music. On Wednesday 2nd December at 0300 hrs UTC on 9395 kHz via WRMI we have an encore broadcast of KMRT to kick off the shopping season!...
 
 ---
 
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated: 2026-12-05 19:08 UTC*
+*Generated: 2026-12-06 19:05 UTC*

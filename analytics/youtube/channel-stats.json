@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-01T00:43:45.025463",
+  "updated": "2026-12-08T01:00:58.488163",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "1hC9QVPkZjwyzCtGebqzrUAbHqQ",
+    "etag": "FXvIecK3KpFr3Ap4lTBg_H4MxCI",
     "id": "UCK3ct4iOm2HqnOiv8sgMHxA",
     "snippet": {
       "title": "Everyday Ham",
@@ -33,16 +33,165 @@
       "country": "US"
     },
     "statistics": {
-      "viewCount": "375337",
-      "subscriberCount": "2740",
+      "viewCount": "385547",
+      "subscriberCount": "2770",
       "hiddenSubscriberCount": false,
-      "videoCount": "186"
+      "videoCount": "188"
     }
   },
   "videos": [
     {
       "kind": "youtube#video",
-      "etag": "r0f9dKCrlt80amXV4CwLXdXX3t0",
+      "etag": "SpVAyJkdhOcDiuyz-iwvNqpnHiQ",
+      "id": "nyqE_aN9RJI",
+      "snippet": {
+        "publishedAt": "2026-12-03T16:11:51Z",
+        "channelId": "UCK3ct4iOm2HqnOiv8sgMHxA",
+        "title": "HUGE G7250 Firmware Update: FT8 Native on Device  (Plus RTTY, SSTV, and More!)",
+        "description": "Xiegu and Radioddity dropped a bombshell this morning: a first look at the next big G7250 firmware update, with FT8, RTTY, PSK31 and SSTV running right on the radio's screen. No computer needed.\nFirmware details here: https://www.radioddity.com/blogs/all/xiegu-g7250-firmware-preview?ref=EVERYDAYHAM\n\n\"You asked for it, and it's almost here.\" That's how the email opened, and Xiegu is aiming to release the update before Christmas, pending final testing.\n\nJim (N8JRD) has had the G7250 in his shack for just over a month, and he goes through the screenshots Radioddity and Xiegu shared. The FT8 screen is laid out a lot like WSJT-X, with decodes, received messages and a waterfall, and you work it with touchscreen buttons for CQ, grid and report. RTTY and PSK31 each get their own keyboard-mode screen, and SSTV gets transmit, receive and gallery panes that appear to pull images from the TF card. If you've used the community open firmware on the X6100 and X6200, the dedicated app screens will look familiar.\n\nJim also says what he's still waiting to find out, like which SSTV modes will be supported and whether you can customize images on the radio. He also explains why this update changes how he feels about recommending the G7250.\n\nGear in this video:\n- Xiegu G7250 100W HF Transceiver ($999 at time of posting): https://www.radioddity.com/products/xiegu-g7250?ref=EVERYDAYHAM\n- Our G7250 unboxing: https://www.youtube.com/watch?v=o3IvIljMYcA\n\nHave a G7250? Tell us in the comments what you want Xiegu to add next.\n\nDon't miss a single episode! Follow the Everyday Ham Podcast on your favorite podcast platform (Apple Podcasts, Spotify, Overcast, and more) and be sure to subscribe to our YouTube channel.\n\nWebsite: https://www.everydayham.com/\nInstagram: https://www.instagram.com/everydayhampodcast/\n\nShop our gear picks on the Everyday Ham Amazon Storefront:\nhttps://www.amazon.com/shop/everydayham\n\nSave $15 at Radioddity with code EVERYDAYHAM:\nhttps://www.radioddity.com/?ref=EVERYDAYHAM\n\nSave 5% on Redodo LiFePO4 batteries:\nhttps://www.redodopower.com/?ref=pktxjsfd\n\nThe links above are affiliate links. Everyday Ham may earn a commission at no extra cost to you. As an Amazon Associate, Everyday Ham earns from qualifying purchases.\n\n#G7250 #FT8 #hamradio",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/nyqE_aN9RJI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/nyqE_aN9RJI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/nyqE_aN9RJI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/nyqE_aN9RJI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/nyqE_aN9RJI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Everyday Ham",
+        "tags": [
+          "Xiegu G7250",
+          "Xiegu G7250 firmware",
+          "G7250 firmware update",
+          "Xiegu G7250 FT8",
+          "standalone FT8",
+          "FT8 without computer",
+          "Xiegu G7250 SSTV",
+          "Xiegu G7250 digital modes",
+          "Xiegu firmware update",
+          "RTTY",
+          "PSK31",
+          "SSTV ham radio",
+          "digital modes ham radio",
+          "Xiegu X6100",
+          "Radioddity",
+          "ham radio news",
+          "amateur radio"
+        ],
+        "categoryId": "28",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "HUGE G7250 Firmware Update: FT8 Native on Device  (Plus RTTY, SSTV, and More!)",
+          "description": "Xiegu and Radioddity dropped a bombshell this morning: a first look at the next big G7250 firmware update, with FT8, RTTY, PSK31 and SSTV running right on the radio's screen. No computer needed.\nFirmware details here: https://www.radioddity.com/blogs/all/xiegu-g7250-firmware-preview?ref=EVERYDAYHAM\n\n\"You asked for it, and it's almost here.\" That's how the email opened, and Xiegu is aiming to release the update before Christmas, pending final testing.\n\nJim (N8JRD) has had the G7250 in his shack for just over a month, and he goes through the screenshots Radioddity and Xiegu shared. The FT8 screen is laid out a lot like WSJT-X, with decodes, received messages and a waterfall, and you work it with touchscreen buttons for CQ, grid and report. RTTY and PSK31 each get their own keyboard-mode screen, and SSTV gets transmit, receive and gallery panes that appear to pull images from the TF card. If you've used the community open firmware on the X6100 and X6200, the dedicated app screens will look familiar.\n\nJim also says what he's still waiting to find out, like which SSTV modes will be supported and whether you can customize images on the radio. He also explains why this update changes how he feels about recommending the G7250.\n\nGear in this video:\n- Xiegu G7250 100W HF Transceiver ($999 at time of posting): https://www.radioddity.com/products/xiegu-g7250?ref=EVERYDAYHAM\n- Our G7250 unboxing: https://www.youtube.com/watch?v=o3IvIljMYcA\n\nHave a G7250? Tell us in the comments what you want Xiegu to add next.\n\nDon't miss a single episode! Follow the Everyday Ham Podcast on your favorite podcast platform (Apple Podcasts, Spotify, Overcast, and more) and be sure to subscribe to our YouTube channel.\n\nWebsite: https://www.everydayham.com/\nInstagram: https://www.instagram.com/everydayhampodcast/\n\nShop our gear picks on the Everyday Ham Amazon Storefront:\nhttps://www.amazon.com/shop/everydayham\n\nSave $15 at Radioddity with code EVERYDAYHAM:\nhttps://www.radioddity.com/?ref=EVERYDAYHAM\n\nSave 5% on Redodo LiFePO4 batteries:\nhttps://www.redodopower.com/?ref=pktxjsfd\n\nThe links above are affiliate links. Everyday Ham may earn a commission at no extra cost to you. As an Amazon Associate, Everyday Ham earns from qualifying purchases.\n\n#G7250 #FT8 #hamradio"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "statistics": {
+        "viewCount": "2179",
+        "likeCount": "59",
+        "favoriteCount": "0",
+        "commentCount": "18"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "kBe8BUG-xzAuFZl1TT3P7Ytw1VE",
+      "id": "810NZu3qTNA",
+      "snippet": {
+        "publishedAt": "2026-12-03T14:52:07Z",
+        "channelId": "UCK3ct4iOm2HqnOiv8sgMHxA",
+        "title": "2027 Ham Radio Predictions: Will Yaesu Launch a New Radio? Icom, Xiegu and Custom Firmware",
+        "description": "Our 2027 ham radio predictions: Yaesu, Icom, Xiegu, Meshtastic, radio prices and the rise of AI-built custom firmware.\nFirst we grade our 2026 calls, then all three hosts vote yes or no on what's coming next.\n\nIn Episode 24, James K8JKU, Jim N8JRD and Rory W8KNX look back at the Icom ID-5200A and the long wait for the Kenwood TM-D750A, then go on the record for 2027: a new Yaesu radio and System Fusion 3, budget HF rigs like the Xiegu G7250, Icom after the IC-7110, the HOA antenna bill, and whether prices settle down. Each host brings a wildcard, and we close with the firmware frontier: modded radios, vibe coding and whether the big three will ever open up.\n\n00:00 Welcome to Episode 24 and season three news\n01:08 Round the shack: Rory's CQ World Wide CW weekend\n02:59 Worked All States Triple Play plaque and the 1976 Michigan plate\n05:52 Jim: moving the club holiday party to the South Lyon Theater\n10:46 Shout-outs: a first POTA activation and the 12 Days of QRZ\n14:36 James: building a Pebble HF kit and a future Technician\n17:42 2027 predictions begin: grading 2026\n18:56 Hit: the Icom ID-5200A makes a splash\n19:40 Miss: the Kenwood TM-D750A finally ships\n21:54 Misses: Yaesu handheld, FTX-1 Mark II and IC-705 Mark II\n22:38 James's IC-7110 pre-order and the X-026 story\n24:14 Will Yaesu launch a major radio in 2027?\n29:09 Can budget brands like Xiegu close the gap on HF?\n33:38 Can Icom pull off the magic again?\n38:20 Meshtastic, MeshCore and large mesh networks\n43:55 Will the HOA antenna bill become law?\n45:33 Will radio prices stabilize in 2027?\n48:48 Jim's wildcard: System Fusion 3\n50:11 Rory's wildcard: Ham2K PoLo for contesting\n53:33 James's wildcard: Extra class upgrades?\n54:57 The firmware frontier: AI and custom radio firmware\n56:49 Will a budget brand sell mod-friendly firmware?\n59:30 Will a vibe-coded feature go mainstream?\n1:01:05 Will the big three offer an official API or SDK?\n1:03:19 Will the FCC or ARRL warn against modified firmware?\n1:06:31 Final tally and 73\n\nGear and links mentioned:\nHam2K PoLo: https://polo.ham2k.com/\nPebble HF kit: https://pebblehf.com\nMeshtastic: https://meshtastic.org\nOpenX6X00 firmware for the Xiegu X6100 and X6200: https://openx6x00.org\nSQ9PD FTX-1 Mod for the Yaesu FTX-1: https://ftx-1-mod.sq9pd.pl\nCQ World Wide DX Contest: https://cqww.com\nAmateur Radio Emergency Preparedness Act (H.R. 1094 / S. 459): https://www.congress.gov/bill/119th-congress/senate-bill/459/text\nARRL HOA legislation page: https://www.arrl.org/HOA\nXiegu G7250 at Radioddity (code EVERYDAYHAM): https://www.radioddity.com/?ref=EVERYDAYHAM\n\nDon't miss a single episode! Follow the Everyday Ham Podcast on your favorite podcast platform (Apple Podcasts, Spotify, Overcast, and more) and be sure to subscribe to our YouTube channel.\n\nWebsite: https://www.everydayham.com/\nInstagram: https://www.instagram.com/everydayhampodcast/\n\nShop our gear picks on the Everyday Ham Amazon Storefront:\nhttps://www.amazon.com/shop/everydayham\n\nSave $15 at Radioddity with code EVERYDAYHAM:\nhttps://www.radioddity.com/?ref=EVERYDAYHAM\n\nSave 5% on Redodo LiFePO4 batteries:\nhttps://www.redodopower.com/?ref=pktxjsfd\n\nThe links above are affiliate links. Everyday Ham may earn a commission at no extra cost to you. As an Amazon Associate, Everyday Ham earns from qualifying purchases.\n\n#hamradio #amateurradio #Meshtastic",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/810NZu3qTNA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/810NZu3qTNA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/810NZu3qTNA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/810NZu3qTNA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/810NZu3qTNA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "uhd": {
+            "url": "https://i.ytimg.com/vi/810NZu3qTNA/uhddefault.jpg",
+            "width": 3840,
+            "height": 2160
+          }
+        },
+        "channelTitle": "Everyday Ham",
+        "tags": [
+          "ham radio predictions 2027",
+          "2027 ham radio predictions",
+          "Yaesu System Fusion 3",
+          "Yaesu DR-3X",
+          "Icom IC-7110",
+          "Icom ID-5200A",
+          "Kenwood TM-D750A",
+          "Xiegu G7250",
+          "budget ham radio",
+          "Meshtastic",
+          "MeshCore",
+          "custom radio firmware",
+          "OpenX6X00",
+          "Ham2K PoLo",
+          "Amateur Radio Emergency Preparedness Act",
+          "ham radio podcast",
+          "Everyday Ham"
+        ],
+        "categoryId": "28",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "2027 Ham Radio Predictions: Will Yaesu Launch a New Radio? Icom, Xiegu and Custom Firmware",
+          "description": "Our 2027 ham radio predictions: Yaesu, Icom, Xiegu, Meshtastic, radio prices and the rise of AI-built custom firmware.\nFirst we grade our 2026 calls, then all three hosts vote yes or no on what's coming next.\n\nIn Episode 24, James K8JKU, Jim N8JRD and Rory W8KNX look back at the Icom ID-5200A and the long wait for the Kenwood TM-D750A, then go on the record for 2027: a new Yaesu radio and System Fusion 3, budget HF rigs like the Xiegu G7250, Icom after the IC-7110, the HOA antenna bill, and whether prices settle down. Each host brings a wildcard, and we close with the firmware frontier: modded radios, vibe coding and whether the big three will ever open up.\n\n00:00 Welcome to Episode 24 and season three news\n01:08 Round the shack: Rory's CQ World Wide CW weekend\n02:59 Worked All States Triple Play plaque and the 1976 Michigan plate\n05:52 Jim: moving the club holiday party to the South Lyon Theater\n10:46 Shout-outs: a first POTA activation and the 12 Days of QRZ\n14:36 James: building a Pebble HF kit and a future Technician\n17:42 2027 predictions begin: grading 2026\n18:56 Hit: the Icom ID-5200A makes a splash\n19:40 Miss: the Kenwood TM-D750A finally ships\n21:54 Misses: Yaesu handheld, FTX-1 Mark II and IC-705 Mark II\n22:38 James's IC-7110 pre-order and the X-026 story\n24:14 Will Yaesu launch a major radio in 2027?\n29:09 Can budget brands like Xiegu close the gap on HF?\n33:38 Can Icom pull off the magic again?\n38:20 Meshtastic, MeshCore and large mesh networks\n43:55 Will the HOA antenna bill become law?\n45:33 Will radio prices stabilize in 2027?\n48:48 Jim's wildcard: System Fusion 3\n50:11 Rory's wildcard: Ham2K PoLo for contesting\n53:33 James's wildcard: Extra class upgrades?\n54:57 The firmware frontier: AI and custom radio firmware\n56:49 Will a budget brand sell mod-friendly firmware?\n59:30 Will a vibe-coded feature go mainstream?\n1:01:05 Will the big three offer an official API or SDK?\n1:03:19 Will the FCC or ARRL warn against modified firmware?\n1:06:31 Final tally and 73\n\nGear and links mentioned:\nHam2K PoLo: https://polo.ham2k.com/\nPebble HF kit: https://pebblehf.com\nMeshtastic: https://meshtastic.org\nOpenX6X00 firmware for the Xiegu X6100 and X6200: https://openx6x00.org\nSQ9PD FTX-1 Mod for the Yaesu FTX-1: https://ftx-1-mod.sq9pd.pl\nCQ World Wide DX Contest: https://cqww.com\nAmateur Radio Emergency Preparedness Act (H.R. 1094 / S. 459): https://www.congress.gov/bill/119th-congress/senate-bill/459/text\nARRL HOA legislation page: https://www.arrl.org/HOA\nXiegu G7250 at Radioddity (code EVERYDAYHAM): https://www.radioddity.com/?ref=EVERYDAYHAM\n\nDon't miss a single episode! Follow the Everyday Ham Podcast on your favorite podcast platform (Apple Podcasts, Spotify, Overcast, and more) and be sure to subscribe to our YouTube channel.\n\nWebsite: https://www.everydayham.com/\nInstagram: https://www.instagram.com/everydayhampodcast/\n\nShop our gear picks on the Everyday Ham Amazon Storefront:\nhttps://www.amazon.com/shop/everydayham\n\nSave $15 at Radioddity with code EVERYDAYHAM:\nhttps://www.radioddity.com/?ref=EVERYDAYHAM\n\nSave 5% on Redodo LiFePO4 batteries:\nhttps://www.redodopower.com/?ref=pktxjsfd\n\nThe links above are affiliate links. Everyday Ham may earn a commission at no extra cost to you. As an Amazon Associate, Everyday Ham earns from qualifying purchases.\n\n#hamradio #amateurradio #Meshtastic"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "statistics": {
+        "viewCount": "1870",
+        "likeCount": "31",
+        "favoriteCount": "0",
+        "commentCount": "6"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "a3Fw1GGSVtUyFf5JTYqjLZrimNo",
       "id": "zPF5xul_Tyc",
       "snippet": {
         "publishedAt": "2026-11-28T02:53:04Z",
@@ -106,15 +255,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2117",
-        "likeCount": "55",
+        "viewCount": "2406",
+        "likeCount": "58",
         "favoriteCount": "0",
         "commentCount": "6"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "OMBg8eCkqH9eThDG6eb0cy96Lfs",
+      "etag": "TIpT0NMR27CXt2yNwKr-2FShAdI",
       "id": "ZDMf0apdTXw",
       "snippet": {
         "publishedAt": "2026-11-20T21:19:26Z",
@@ -178,15 +327,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "17513",
-        "likeCount": "210",
+        "viewCount": "17932",
+        "likeCount": "211",
         "favoriteCount": "0",
         "commentCount": "24"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "_eV-sCn8avI5Mk7volGF675zYeI",
+      "etag": "EC7j-nN7svvpinRDr4p3d3Qyl4A",
       "id": "-YIabHNhRkg",
       "snippet": {
         "publishedAt": "2026-11-20T20:25:53Z",
@@ -249,15 +398,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "7840",
-        "likeCount": "194",
+        "viewCount": "8592",
+        "likeCount": "196",
         "favoriteCount": "0",
-        "commentCount": "62"
+        "commentCount": "63"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "2e_Lmz5enA9drBZno2bvkO6m5sI",
+      "etag": "UCvI8mUKuiEtGiHIXls5I5iSlyk",
       "id": "Q282efZmVu8",
       "snippet": {
         "publishedAt": "2026-11-19T13:47:44Z",
@@ -321,7 +470,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "599",
+        "viewCount": "622",
         "likeCount": "22",
         "favoriteCount": "0",
         "commentCount": "3"
@@ -329,7 +478,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "hj8QUKNUqMpUDATtkJC1naNM1zk",
+      "etag": "OMLcg6pT-7VynYTL7C9aYYOyGBo",
       "id": "bdy9Dgqr4Uw",
       "snippet": {
         "publishedAt": "2026-11-13T04:25:13Z",
@@ -392,15 +541,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "3824",
-        "likeCount": "63",
+        "viewCount": "4159",
+        "likeCount": "65",
         "favoriteCount": "0",
         "commentCount": "9"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "Be5t5vJ4HAI-UGvHpolzxdq6QE4",
+      "etag": "eMZxf2U6k0iN3aqG1hVkYHJUCP0",
       "id": "kuN7OPls0W0",
       "snippet": {
         "publishedAt": "2026-11-08T17:32:50Z",
@@ -464,7 +613,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "14793",
+        "viewCount": "15215",
         "likeCount": "169",
         "favoriteCount": "0",
         "commentCount": "50"
@@ -472,7 +621,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "C-0zFL6AeJ4rtVaz_8mdRBDe_bM",
+      "etag": "IdoB3obP5tQ32ZyEzwF-WzNpask",
       "id": "9WqorzgaswA",
       "snippet": {
         "publishedAt": "2026-11-06T21:40:18Z",
@@ -516,15 +665,15 @@
         }
       },
       "statistics": {
-        "viewCount": "1482",
-        "likeCount": "14",
+        "viewCount": "1639",
+        "likeCount": "15",
         "favoriteCount": "0",
         "commentCount": "2"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "T2P8RC2EUy5bvKO7k-5agULKcZM",
+      "etag": "6VBrHpJtvJXwFpp9TcyuTLsa3ps",
       "id": "dekVm9EdtI0",
       "snippet": {
         "publishedAt": "2026-11-06T21:33:29Z",
@@ -576,7 +725,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "bdvHHS0X0DqmV20sAJZEa3RBTMo",
+      "etag": "aIf2CxcdDncIoTSqbW88jYimwbg",
       "id": "JV4nTSKaWgY",
       "snippet": {
         "publishedAt": "2026-11-06T21:05:02Z",
@@ -640,15 +789,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "4871",
-        "likeCount": "93",
+        "viewCount": "5217",
+        "likeCount": "98",
         "favoriteCount": "0",
         "commentCount": "20"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "oMS_Dpgr9RMsq4ys0qgJClImxb8",
+      "etag": "vGKL3WaQCcTFxKlycoWb84NVzGs",
       "id": "DJPUu0-SY4M",
       "snippet": {
         "publishedAt": "2026-11-05T14:19:56Z",
@@ -717,7 +866,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "538",
+        "viewCount": "577",
         "likeCount": "17",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -725,7 +874,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "rDxDM5kCoeDstkcVc4cnky7Ln8s",
+      "etag": "8B6w2mmw8LXU3xYwy1rU6rYHWeY",
       "id": "o3IvIljMYcA",
       "snippet": {
         "publishedAt": "2026-11-05T06:08:50Z",
@@ -789,15 +938,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "5011",
-        "likeCount": "101",
+        "viewCount": "5082",
+        "likeCount": "102",
         "favoriteCount": "0",
         "commentCount": "31"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "Yhwn8x7Kl2AU7JDJhmBMxlqmUhA",
+      "etag": "Pv2ZfYUgDyLiMneneAIaPsozC98",
       "id": "N8rCFULRFzM",
       "snippet": {
         "publishedAt": "2026-10-31T15:09:30Z",
@@ -847,7 +996,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1508",
+        "viewCount": "1603",
         "likeCount": "24",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -855,7 +1004,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "4577DBzquUwJuktqFrcf7dsfUj4",
+      "etag": "P4gkMzr4MOqDfW_YUDLujsbTEyg",
       "id": "FWXNeRnL6io",
       "snippet": {
         "publishedAt": "2026-10-22T12:00:00Z",
@@ -923,7 +1072,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "670",
+        "viewCount": "685",
         "likeCount": "18",
         "favoriteCount": "0",
         "commentCount": "3"
@@ -931,7 +1080,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "XEkeY2-7kPOyCRXxHGPtrIniwsQ",
+      "etag": "YXavc_kwMnJf5RZCgK-B78dzL9U",
       "id": "DaEXp29dhIk",
       "snippet": {
         "publishedAt": "2026-10-13T14:07:46Z",
@@ -994,7 +1143,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "300",
+        "viewCount": "303",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1002,7 +1151,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "QdjOuLb5wi4ET_0iwY3BeiLB14g",
+      "etag": "H6Z2zeHkbzfC69NA6XBCLjVxNck",
       "id": "OlH42F5vAHw",
       "snippet": {
         "publishedAt": "2026-10-12T19:23:17Z",
@@ -1046,7 +1195,7 @@
         }
       },
       "statistics": {
-        "viewCount": "255",
+        "viewCount": "260",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1054,7 +1203,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "5RQiBWTvkjh9QSavV_RpXDy169o",
+      "etag": "o4ePDNZfQvrPVXKF7gR0jcF4EYE",
       "id": "MhjirNwRR7A",
       "snippet": {
         "publishedAt": "2026-10-08T11:45:37Z",
@@ -1118,15 +1267,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1360",
-        "likeCount": "39",
+        "viewCount": "1382",
+        "likeCount": "40",
         "favoriteCount": "0",
         "commentCount": "9"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "qOfIGVn0li1939jy4EAD8_RgYcE",
+      "etag": "Hk2rDWLALzBOX9vTU2tTT0duhxk",
       "id": "h8PsigNNfuk",
       "snippet": {
         "publishedAt": "2026-10-06T12:00:09Z",
@@ -1190,7 +1339,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1168",
+        "viewCount": "1174",
         "likeCount": "31",
         "favoriteCount": "0",
         "commentCount": "10"
@@ -1198,7 +1347,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "iQyDSMvjyhA02eTveiRLuf6PeBA",
+      "etag": "K2HOD7APK6qcdTnk9_Bk_jmOLfo",
       "id": "jn6-BdDVQzI",
       "snippet": {
         "publishedAt": "2026-10-01T12:00:04Z",
@@ -1261,7 +1410,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2714",
+        "viewCount": "2716",
         "likeCount": "58",
         "favoriteCount": "0",
         "commentCount": "15"
@@ -1269,7 +1418,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "q5RkncwNFgsajt1evjljIoo3Erc",
+      "etag": "oiQ0fZAG_NEBysbPu5mRk4YeS8M",
       "id": "cEPpW0aW-W8",
       "snippet": {
         "publishedAt": "2026-09-25T16:59:07Z",
@@ -1314,7 +1463,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1631",
+        "viewCount": "1645",
         "likeCount": "12",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1322,7 +1471,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "1jE8npyPGHb3xSn4dvbPn-1ohmM",
+      "etag": "_Akh56TPAUSEtNOP-t8X7KBH08Y",
       "id": "LwICFz2gx1w",
       "snippet": {
         "publishedAt": "2026-09-25T12:00:12Z",
@@ -1385,15 +1534,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "4058",
-        "likeCount": "65",
+        "viewCount": "4104",
+        "likeCount": "66",
         "favoriteCount": "0",
-        "commentCount": "9"
+        "commentCount": "11"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "jsVPamyqHIwPM_qcp11t5oQ3Ccc",
+      "etag": "VViyY7JU-CmV5gc_29V7Tmnwe8I",
       "id": "9Wk6JWDHHN4",
       "snippet": {
         "publishedAt": "2026-09-10T11:00:02Z",
@@ -1457,8 +1606,8 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1981",
-        "likeCount": "31",
+        "viewCount": "2013",
+        "likeCount": "33",
         "favoriteCount": "0",
         "commentCount": "11"
       }
@@ -1517,7 +1666,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "pxKZ_inorBBi3KB4_NXzaPI_00E",
+      "etag": "EZ-58Tkw7-VmXyqlE2wtgcdU--k",
       "id": "KRdY1-WOgkY",
       "snippet": {
         "publishedAt": "2026-09-04T01:53:50Z",
@@ -1569,7 +1718,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "0gj-bZM6Dv4eXk0T-iAgg4LiowA",
+      "etag": "aNMsG3cwH28zVd_EhSTEY1ONC8A",
       "id": "FakqdX9c1ac",
       "snippet": {
         "publishedAt": "2026-09-03T12:00:37Z",
@@ -1634,7 +1783,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "688",
+        "viewCount": "700",
         "likeCount": "27",
         "favoriteCount": "0",
         "commentCount": "6"
@@ -1642,7 +1791,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "dHHeJ02Jke3HwgKCaiV-j0TXBXs",
+      "etag": "7YHkrxverVN1iLW77pvUr4Z3KKM",
       "id": "N9i7XudEuyw",
       "snippet": {
         "publishedAt": "2026-08-31T09:01:52Z",
@@ -1693,7 +1842,7 @@
         }
       },
       "statistics": {
-        "viewCount": "715",
+        "viewCount": "781",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1701,7 +1850,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "lUUcUPCUJBr9mdbQ1LQ6bcSRLrM",
+      "etag": "N2_APD6zBopZ-GwRBUE98mC9BFU",
       "id": "wJ9ApHXBlWE",
       "snippet": {
         "publishedAt": "2026-08-30T01:43:12Z",
@@ -1758,7 +1907,7 @@
         "defaultAudioLanguage": "en"
       },
       "statistics": {
-        "viewCount": "506",
+        "viewCount": "512",
         "likeCount": "11",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1766,7 +1915,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "GsFFhQlpFZezoz7ugQNu3Gg83HU",
+      "etag": "k_iU80T8qBeegNzlKI-jM2FOefk",
       "id": "FGMP-r6Kwq0",
       "snippet": {
         "publishedAt": "2026-08-29T15:00:11Z",
@@ -1829,7 +1978,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "4539",
+        "viewCount": "4550",
         "likeCount": "45",
         "favoriteCount": "0",
         "commentCount": "16"
@@ -1837,7 +1986,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "jwwNyfAlH-nByon2PQJVKzL9PfU",
+      "etag": "ldM5Av6K25w9RTggsP3U4cDzP6I",
       "id": "6bfpd7tNemg",
       "snippet": {
         "publishedAt": "2026-08-27T11:18:31Z",
@@ -1905,15 +2054,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1394",
-        "likeCount": "44",
+        "viewCount": "1417",
+        "likeCount": "45",
         "favoriteCount": "0",
         "commentCount": "11"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "jLWx8GJZuLGa8O11QNxfM-3J__0",
+      "etag": "LjXz8lrH7d6QmlnY9wXPKlbAL7Y",
       "id": "bi5ceZWvSfg",
       "snippet": {
         "publishedAt": "2026-08-18T15:56:48Z",
@@ -1966,7 +2115,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1347",
+        "viewCount": "1359",
         "likeCount": "17",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1974,7 +2123,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "UGzrdlw8G4SJ3S8gOaSgxGsh7FA",
+      "etag": "fd4zZhP2eU3b_LabNwATbQPN_qI",
       "id": "nYPSyZzZcDY",
       "snippet": {
         "publishedAt": "2026-08-15T18:28:54Z",
@@ -2036,7 +2185,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "969",
+        "viewCount": "977",
         "likeCount": "40",
         "favoriteCount": "0",
         "commentCount": "13"
@@ -2044,7 +2193,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "-JVqqUDtF9Yxslg-3UzuwMAJ7s4",
+      "etag": "91uyS1Yaa8byMtMPi2nGQeuYdLc",
       "id": "LEmN65zuSK0",
       "snippet": {
         "publishedAt": "2026-08-14T12:00:12Z",
@@ -2108,7 +2257,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "203",
+        "viewCount": "215",
         "likeCount": "12",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -2116,7 +2265,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "clwHhk33nQdcniiBxOf4B_OWQrA",
+      "etag": "wIblKVMgTdTouRsPih2lfSoQFLk",
       "id": "R1YDR0cqRN8",
       "snippet": {
         "publishedAt": "2026-08-10T12:00:21Z",
@@ -2180,7 +2329,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "397",
+        "viewCount": "430",
         "likeCount": "12",
         "favoriteCount": "0",
         "commentCount": "6"
@@ -2188,7 +2337,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "7VqHoSJ1ca7DoBLAE2VOEYXRis4",
+      "etag": "wey6KqgqtpE8hD44xasZavClkPU",
       "id": "jEMEbgEv1zM",
       "snippet": {
         "publishedAt": "2026-08-08T09:00:16Z",
@@ -2232,7 +2381,7 @@
         }
       },
       "statistics": {
-        "viewCount": "1377",
+        "viewCount": "1379",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -2292,7 +2441,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "DMVrJ_jKtDExJNzcHtMd6Yya6F8",
+      "etag": "jY5qtvmbTIBWD2n_n6BynCo1gyk",
       "id": "HhhoVukJI3s",
       "snippet": {
         "publishedAt": "2026-08-06T12:00:31Z",
@@ -2356,7 +2505,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "318",
+        "viewCount": "322",
         "likeCount": "19",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -2364,7 +2513,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "4W7GVdDHTqOA6FYcsYPlhPxptxA",
+      "etag": "yjEqiPm-pXuzZl8LXIxI1CXr-JQ",
       "id": "L87ANHho5vQ",
       "snippet": {
         "publishedAt": "2026-07-28T12:15:22Z",
@@ -2408,7 +2557,7 @@
         }
       },
       "statistics": {
-        "viewCount": "226",
+        "viewCount": "233",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2416,7 +2565,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "fM-gG1e5OAUMwGqVA-9bM7xrkFQ",
+      "etag": "GdM_s41Eep5CHdPm_q1ysTK3sQ0",
       "id": "JivWdc2BbIs",
       "snippet": {
         "publishedAt": "2026-07-28T12:00:32Z",
@@ -2484,15 +2633,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2430",
-        "likeCount": "114",
+        "viewCount": "2480",
+        "likeCount": "115",
         "favoriteCount": "0",
         "commentCount": "18"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "FuY8Np3BbNNH4356t2TTjggGSVg",
+      "etag": "6h8k1eOc_CmGhsIpzCuvp0Fh6Fk",
       "id": "SgptaI9RCHE",
       "snippet": {
         "publishedAt": "2026-07-23T12:00:09Z",
@@ -2560,7 +2709,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "393",
+        "viewCount": "394",
         "likeCount": "31",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -2568,7 +2717,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "tz11DiZTLELj3BWb6thO1QmKnAA",
+      "etag": "dg5BgSKgDcTfdlmXOcti1k2Rpgg",
       "id": "r08dZat4bOU",
       "snippet": {
         "publishedAt": "2026-07-21T22:52:09Z",
@@ -2636,15 +2785,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "5557",
+        "viewCount": "5579",
         "likeCount": "171",
         "favoriteCount": "0",
-        "commentCount": "50"
+        "commentCount": "49"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "Blq7326K4FUNHci6pqNKOUYmkMI",
+      "etag": "pXz4yTdDTOtu4iJmYQaz3utKbQ8",
       "id": "G9nW8S4y2Xs",
       "snippet": {
         "publishedAt": "2026-07-21T12:00:05Z",
@@ -2706,7 +2855,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "711",
+        "viewCount": "718",
         "likeCount": "29",
         "favoriteCount": "0",
         "commentCount": "8"
@@ -2714,7 +2863,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "SYvL9mTliyxpL99fCN3Y4QPW820",
+      "etag": "gjzv71zuWTHdNGnilZcGiKTMtGk",
       "id": "mdOTgixDm6o",
       "snippet": {
         "publishedAt": "2026-07-17T12:00:19Z",
@@ -2783,15 +2932,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "860",
-        "likeCount": "32",
+        "viewCount": "876",
+        "likeCount": "33",
         "favoriteCount": "0",
         "commentCount": "7"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "fKtgmUvhY3DtFX4yd8xetFkKZvI",
+      "etag": "gSmjq0srtke4JqoWQDjevJeT_o8",
       "id": "qqV5zexJB64",
       "snippet": {
         "publishedAt": "2026-07-16T19:06:16Z",
@@ -2854,7 +3003,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "177",
+        "viewCount": "180",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2862,7 +3011,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "jinCsovo6mtklYxFhIZP84ydyKg",
+      "etag": "arHXbg1G7kyAjp8ZidoLTt7LilQ",
       "id": "hu1R7Exlf3w",
       "snippet": {
         "publishedAt": "2026-07-14T12:00:02Z",
@@ -2924,7 +3073,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "124",
+        "viewCount": "126",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -2932,7 +3081,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "m5p_MVbz8hKELqeZkv1WzqFaOUE",
+      "etag": "pQ8bhXHzlHv6qW2O9oXmeFSNFj8",
       "id": "m5aILG8IEd0",
       "snippet": {
         "publishedAt": "2026-07-09T12:00:38Z",
@@ -2996,7 +3145,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "314",
+        "viewCount": "321",
         "likeCount": "20",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -3004,7 +3153,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Obk_JMYnOz5ad7yug_J7IUuJNGs",
+      "etag": "STmbJfdjW0yXIXR38kXKqV0_YNQ",
       "id": "ldjar8aKMPM",
       "snippet": {
         "publishedAt": "2026-07-04T19:04:00Z",
@@ -3068,7 +3217,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "349",
+        "viewCount": "350",
         "likeCount": "32",
         "favoriteCount": "0",
         "commentCount": "5"
@@ -3076,7 +3225,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Tl7xvAP7WAqwjuJKZObfne5KDeg",
+      "etag": "_A1lvC32zcgGbA0iIjfM38n4hF4",
       "id": "hcXOOwiPnr0",
       "snippet": {
         "publishedAt": "2026-07-03T18:47:29Z",
@@ -3148,15 +3297,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1042",
-        "likeCount": "61",
+        "viewCount": "1051",
+        "likeCount": "62",
         "favoriteCount": "0",
         "commentCount": "11"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "zXmD9Q8rpbGy7CGKmqfQ5lhmXfM",
+      "etag": "O9CnWFh8sFcDviPIa2JbNAKav6o",
       "id": "0oo2I7vziac",
       "snippet": {
         "publishedAt": "2026-07-02T22:36:43Z",
@@ -3225,7 +3374,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1109",
+        "viewCount": "1120",
         "likeCount": "63",
         "favoriteCount": "0",
         "commentCount": "14"
@@ -3233,7 +3382,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "mhSh88kmI-d5nesSbkPkWRtCtMc",
+      "etag": "iarx9yHhYkwB_lYtyLAa2EozTEA",
       "id": "HN3sKVL2DSU",
       "snippet": {
         "publishedAt": "2026-06-25T12:00:13Z",
@@ -3302,163 +3451,10 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "362",
+        "viewCount": "363",
         "likeCount": "28",
         "favoriteCount": "0",
         "commentCount": "2"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "2-5peKcZelyqyPR5xLO190nwz38",
-      "id": "xKMKYlSsglY",
-      "snippet": {
-        "publishedAt": "2026-06-11T12:54:34Z",
-        "channelId": "UCK3ct4iOm2HqnOiv8sgMHxA",
-        "title": "Has POTA Peaked? Campfires, Community, and the Future of Parks on the Air",
-        "description": "Has Parks on the Air hit its peak? In this episode of Everyday Ham, James (K8JKU), Jim (N8JRD), and Rory (W8KNX) dig into the future of POTA, from the program's explosive growth to what the declining solar cycle means for QRP and portable operators, and why CW and FT8 may matter more than ever as band conditions get tougher. Is POTA in its twilight, or just entering its golden years?\n\nThe conversation comes fresh off the Third Annual Michigan POTA Meetup, where the guys spent a weekend camping, activating, and swapping stories around the campfire with about 70 Parks on the Air enthusiasts at Hartwick Pines State Park. They share what makes a regional meetup worth the drive, what actually brings hams together, and how you can find or even start a meetup in your own area, wherever you call home.\n\nAlso in this episode: a Hamvention attendance stat correction, shout-outs to Penn (AC8XI) and Rob (N1RWJ), a conversation about POTA board member Mark Torigian (K8MST) and the volunteers keeping the program running, and around the shack updates including Jim's Diamond X300 install, Rory's camper radio setup with the Yaesu FT-891 and FT-8900, and James flashing alternate firmware on his FX-4CR.\n\nBig news: the Everyday Ham merch store is finally live! Find hats, mugs, and more at https://www.everydayham.com\n\nChapters:\n0:00 Welcome and Intro\n0:51 The Everyday Ham Merch Store Is Live\n3:13 Around the Shack: Jim\n7:32 Around the Shack: Rory\n8:54 Shout-Outs: Penn AC8XI and Rob N1RWJ\n10:20 Around the Shack: James\n11:40 Hamvention Attendance Stat Correction\n15:50 Michigan POTA Meetup Recap\n23:36 What Brings Hams Together\n39:20 Has POTA Peaked?\n51:58 Band Conditions and the Solar Cycle\n55:29 Stadium Cups and Wrap-Up\n\nLearn more about the Michigan POTA Meetup at https://www.michiganpotameetup.com\n\nParks on the Air is a volunteer-run organization. If you love POTA, consider donating at https://parksontheair.com\n\nListen to Everyday Ham as an audio podcast on Apple Podcasts, Spotify, and more. All links at https://www.everydayham.com\n\nHit LIKE if you enjoyed this episode and SUBSCRIBE for more ham radio discussions, POTA adventures, gear talk, and community stories. Join the conversation on our Discord, linked on our website.\n\nFollow Everyday Ham:\nYouTube: @EverydayHam\nInstagram: @everydayhampodcast\nWebsite: https://www.everydayham.com\n\n#hamradio #POTA #parksontheair",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/xKMKYlSsglY/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/xKMKYlSsglY/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/xKMKYlSsglY/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/xKMKYlSsglY/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/xKMKYlSsglY/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/xKMKYlSsglY/fhddefault.jpg",
-            "width": 1920,
-            "height": 1080
-          }
-        },
-        "channelTitle": "Everyday Ham",
-        "tags": [
-          "everyday ham",
-          "ham radio",
-          "amateur radio",
-          "parks on the air",
-          "POTA",
-          "michigan pota meetup",
-          "pota meetup",
-          "ham radio podcast",
-          "hartwick pines state park",
-          "pota activation",
-          "ham radio community",
-          "portable ham radio",
-          "hamvention 2026",
-          "solar cycle ham radio",
-          "new ham radio operators",
-          "ham radio michigan"
-        ],
-        "categoryId": "28",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "Has POTA Peaked? Campfires, Community, and the Future of Parks on the Air",
-          "description": "Has Parks on the Air hit its peak? In this episode of Everyday Ham, James (K8JKU), Jim (N8JRD), and Rory (W8KNX) dig into the future of POTA, from the program's explosive growth to what the declining solar cycle means for QRP and portable operators, and why CW and FT8 may matter more than ever as band conditions get tougher. Is POTA in its twilight, or just entering its golden years?\n\nThe conversation comes fresh off the Third Annual Michigan POTA Meetup, where the guys spent a weekend camping, activating, and swapping stories around the campfire with about 70 Parks on the Air enthusiasts at Hartwick Pines State Park. They share what makes a regional meetup worth the drive, what actually brings hams together, and how you can find or even start a meetup in your own area, wherever you call home.\n\nAlso in this episode: a Hamvention attendance stat correction, shout-outs to Penn (AC8XI) and Rob (N1RWJ), a conversation about POTA board member Mark Torigian (K8MST) and the volunteers keeping the program running, and around the shack updates including Jim's Diamond X300 install, Rory's camper radio setup with the Yaesu FT-891 and FT-8900, and James flashing alternate firmware on his FX-4CR.\n\nBig news: the Everyday Ham merch store is finally live! Find hats, mugs, and more at https://www.everydayham.com\n\nChapters:\n0:00 Welcome and Intro\n0:51 The Everyday Ham Merch Store Is Live\n3:13 Around the Shack: Jim\n7:32 Around the Shack: Rory\n8:54 Shout-Outs: Penn AC8XI and Rob N1RWJ\n10:20 Around the Shack: James\n11:40 Hamvention Attendance Stat Correction\n15:50 Michigan POTA Meetup Recap\n23:36 What Brings Hams Together\n39:20 Has POTA Peaked?\n51:58 Band Conditions and the Solar Cycle\n55:29 Stadium Cups and Wrap-Up\n\nLearn more about the Michigan POTA Meetup at https://www.michiganpotameetup.com\n\nParks on the Air is a volunteer-run organization. If you love POTA, consider donating at https://parksontheair.com\n\nListen to Everyday Ham as an audio podcast on Apple Podcasts, Spotify, and more. All links at https://www.everydayham.com\n\nHit LIKE if you enjoyed this episode and SUBSCRIBE for more ham radio discussions, POTA adventures, gear talk, and community stories. Join the conversation on our Discord, linked on our website.\n\nFollow Everyday Ham:\nYouTube: @EverydayHam\nInstagram: @everydayhampodcast\nWebsite: https://www.everydayham.com\n\n#hamradio #POTA #parksontheair"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "statistics": {
-        "viewCount": "462",
-        "likeCount": "32",
-        "favoriteCount": "0",
-        "commentCount": "17"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "lI4acnrUKsUPjx2FmiZCPhDEBFc",
-      "id": "UtSuCqs9p74",
-      "snippet": {
-        "publishedAt": "2026-06-04T13:00:14Z",
-        "channelId": "UCK3ct4iOm2HqnOiv8sgMHxA",
-        "title": "SpoolTenna Ultra Review: Is the Pocket EFHW Worth the Upgrade?",
-        "description": "The SpoolTenna just got pocket-sized. James (K8JKU) takes the new SpoolTenna Ultra (ULTRA-EFHW4010) into the field and compares it head-to-head with the original Parks: same 40-10M end-fed half-wave performance, less than half the weight, and small enough to vanish into a pocket.\n\nIt's the same antenna electrically (same 49:1 UNUN, same toroid, same 65 ft of wire), but rebuilt around portability with thinner 26 AWG copper-clad steel wire, a fiberglass barrel, and a thermal-vented backboard for higher duty cycle work. James owns and runs both versions, so this is a real upgrade question, not a spec-sheet read.\n\nInside this review: what's in the box, the spec differences that actually matter, a teardown peek at the matching network, the weight verified on his own scale, the per-unit SWR field test report, deployment and tear-down in about five minutes, and the all-important pocket test. Includes a chat with Brian Young (AJ9T) of SpoolTenna, filmed at Four Days in May (FDIM).\n\nIs it worth the upgrade over the Parks? Here's James's honest take after using both.\n\nGEAR IN THIS VIDEO\nSpoolTenna Ultra: https://www.spooltenna.com/products/spooltenna-ultra-efhw4010\nSpoolTenna Parks: https://www.spooltenna.com/products/spooltenna\nABR Industries ABR174 feedline (orange): [verify and paste link]\nThe SpoolTenna is an open-source design by Rob Bowser (KO4HUI).\n\nCONNECT WITH EVERYDAY HAM\nWebsite: https://www.everydayham.com\nInstagram: https://www.instagram.com/everydayhampodcast/\nYouTube: @EverydayHam\nDon't miss an episode! Follow the Everyday Ham Podcast on Apple Podcasts, Spotify, Overcast, and more, and subscribe to our YouTube channel.\n\n#HamRadio #POTA #SpoolTenna #EFHW #SOTA #AmateurRadio #QRP #EverydayHam",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/UtSuCqs9p74/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/UtSuCqs9p74/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/UtSuCqs9p74/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/UtSuCqs9p74/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/UtSuCqs9p74/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/UtSuCqs9p74/fhddefault.jpg",
-            "width": 1920,
-            "height": 1080
-          }
-        },
-        "channelTitle": "Everyday Ham",
-        "tags": [
-          "SpoolTenna",
-          "SpoolTenna Ultra",
-          "SpoolTenna review",
-          "ULTRA-EFHW4010",
-          "EFHW antenna",
-          "end-fed half-wave",
-          "POTA antenna",
-          "SOTA antenna",
-          "portable HF antenna",
-          "pocket antenna",
-          "ham radio antenna review",
-          "lightweight HF antenna",
-          "backpacking antenna",
-          "QRP antenna",
-          "Parks on the Air",
-          "AJ9T",
-          "Everyday Ham"
-        ],
-        "categoryId": "28",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "SpoolTenna Ultra Review: Is the Pocket EFHW Worth the Upgrade?",
-          "description": "The SpoolTenna just got pocket-sized. James (K8JKU) takes the new SpoolTenna Ultra (ULTRA-EFHW4010) into the field and compares it head-to-head with the original Parks: same 40-10M end-fed half-wave performance, less than half the weight, and small enough to vanish into a pocket.\n\nIt's the same antenna electrically (same 49:1 UNUN, same toroid, same 65 ft of wire), but rebuilt around portability with thinner 26 AWG copper-clad steel wire, a fiberglass barrel, and a thermal-vented backboard for higher duty cycle work. James owns and runs both versions, so this is a real upgrade question, not a spec-sheet read.\n\nInside this review: what's in the box, the spec differences that actually matter, a teardown peek at the matching network, the weight verified on his own scale, the per-unit SWR field test report, deployment and tear-down in about five minutes, and the all-important pocket test. Includes a chat with Brian Young (AJ9T) of SpoolTenna, filmed at Four Days in May (FDIM).\n\nIs it worth the upgrade over the Parks? Here's James's honest take after using both.\n\nGEAR IN THIS VIDEO\nSpoolTenna Ultra: https://www.spooltenna.com/products/spooltenna-ultra-efhw4010\nSpoolTenna Parks: https://www.spooltenna.com/products/spooltenna\nABR Industries ABR174 feedline (orange): [verify and paste link]\nThe SpoolTenna is an open-source design by Rob Bowser (KO4HUI).\n\nCONNECT WITH EVERYDAY HAM\nWebsite: https://www.everydayham.com\nInstagram: https://www.instagram.com/everydayhampodcast/\nYouTube: @EverydayHam\nDon't miss an episode! Follow the Everyday Ham Podcast on Apple Podcasts, Spotify, Overcast, and more, and subscribe to our YouTube channel.\n\n#HamRadio #POTA #SpoolTenna #EFHW #SOTA #AmateurRadio #QRP #EverydayHam"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "statistics": {
-        "viewCount": "2180",
-        "likeCount": "62",
-        "favoriteCount": "0",
-        "commentCount": "10"
       }
     }
   ]

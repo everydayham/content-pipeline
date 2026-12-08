@@ -7,10 +7,10 @@
 
 ## 📻 Quick Highlights
 
-- **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-51)** (ARRL)
-- **[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)** (QRZ Forums)
-- **[RET World Service launches Monday night series on WRMI](https://swling.com/blog/2026/12/ret-world-service-launches-monday-night-series-on-wrmi/)** (SWLing Post)
-- **[CTCSS: What Is It & Why Is It Important in Amateur Radio?](https://www.onallbands.com/ctcss-what-is-it-why-is-it-important-in-amateur-radio/)** (OnAllBands)
+- **[FCC Amateur Radio License Processing Delays](http://www.arrl.org/news/view/fcc-amateur-radio-license-processing-delays)** (ARRL)
+- **[No Logbook Updates Since 2018](https://forums.qrz.com/index.php?threads/no-logbook-updates-since-2018.1011892/)** (QRZ Forums)
+- **[We can hear Ace, Warm, Clarions over the radio](https://swling.com/blog/2026/12/we-can-hear-ace-warm-clarions-over-the-radio/)** (SWLing Post)
+- **[Ham Radio Youth Insights—How to Talk to Your School About Starting an Amateur Radio Club](https://www.onallbands.com/ham-radio-youth-insights-how-to-talk-to-your-school-about-starting-an-amateur-radio-club/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
 
 ---
@@ -18,6 +18,9 @@
 ## 📰 Full News by Source
 
 ### ARRL
+
+**[FCC Amateur Radio License Processing Delays](http://www.arrl.org/news/view/fcc-amateur-radio-license-processing-delays)**
+> The ARRL Volunteer Examiner Coordinator (ARRL VEC) reports delays in amateur radio license application processing due to technical issues with the FCC's electronic batch (EBF) filing system. These issues are affecting ARRL VEC’s ability to electronically transmit application files for processing....
 
 **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-51)**
 > Solar activity has been low this week and is expected to remain thatway in the coming days, but some good DX remains possible, even(occasionally) on the higher HF bands. NOAA’s Space Weather PredictionCenter (SWPC) reports that two new active sunspot regions werenumbered in recent days, 4586 and...
@@ -31,26 +34,26 @@
 **[150+ College Scholarships from the Amateur Radio Community](http://www.arrl.org/news/view/150-college-scholarships-from-the-amateur-radio-community)**
 > Students who hold an amateur (ham) radio license have until December 21, 2026, to apply for the ARRL Foundation’s 2027 Scholarship Program. More than 150 scholarships, ranging from $500 to $25,000, are available to eligible students pursuing higher education.In 2026, the ARRL Foundation awarded 163...
 
-**[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-50)**
-> Solar activity reached moderate levels this week, according toNOAA’s Space Weather Prediction Center (SWPC), but is expected toreturn to low levels in the coming days. There were two M-classflares from Region 4578 on November 17, but that region is rotatingoff the visible disk. Region 4572...
-
 ---
 
 ### QRZ Forums
 
+**[No Logbook Updates Since 2018](https://forums.qrz.com/index.php?threads/no-logbook-updates-since-2018.1011892/)**
+
+**[D85C – Chongsan Island, AS-085](https://forums.qrz.com/index.php?threads/d85c-%E2%80%93-chongsan-island-as-085.1011886/)**
+
+**[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)**
+
 **[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)**
 
-**[85th Pearl Harbor Day - World Radio League](https://forums.qrz.com/index.php?threads/85th-pearl-harbor-day-world-radio-league.1011792/)**
-
-**[9L1BXU - Sierra Leone](https://forums.qrz.com/index.php?threads/9l1bxu-sierra-leone.1011769/)**
-
-**[FCC proposes to grant access to 900 MHz, 2.4 GHz, 5 GHz to satellites](https://forums.qrz.com/index.php?threads/fcc-proposes-to-grant-access-to-900-mhz-2-4-ghz-5-ghz-to-satellites.998881/)**
-
-**[OX7AM, Groenlandia](https://forums.qrz.com/index.php?threads/ox7am-groenlandia.796891/)**
+**[Good Morning Vietnam Revisited - Adrian Cronauer tells the story of his time in Vietnam](https://forums.qrz.com/index.php?threads/good-morning-vietnam-revisited-adrian-cronauer-tells-the-story-of-his-time-in-vietnam.1011878/)**
 
 ---
 
 ### SWLing Post
+
+**[We can hear Ace, Warm, Clarions over the radio](https://swling.com/blog/2026/12/we-can-hear-ace-warm-clarions-over-the-radio/)**
+> Hello folks, Imaginary Stations and Skybird Radio are up to high frequency hi-jinks this holiday season! On Wednesday 9th December at 0300 hrs UTC on 9395 kHz via WRMI we bring you the latest edition of our ongoing series of Radio Ace. Head back in time to when cool and strange music and cool and...
 
 **[RET World Service launches Monday night series on WRMI](https://swling.com/blog/2026/12/ret-world-service-launches-monday-night-series-on-wrmi/)**
 > Many thanks to SWLing Post contributor Jim Salmon, who writes: Good News! On Monday the 7th & following Mondays throughout December, WRMI will be transmitting our new RET World Service show at 8:00 pm Eastern Time (that’s 0100 UTC on Tuesdays) on 9395kHz. This is a return to our original radio...
@@ -64,12 +67,12 @@
 **[Help ID This Catch: Myanmar Radio from Porto Alegre?](https://swling.com/blog/2026/12/help-id-this-catch-myanmar-radio-from-porto-alegre/)**
 > Many thanks to SWLing Post contributor Carlos Latuff, who writes: I recently acquired a Qodosen DX-286 receiver. I won’t go into detail regarding its quality, as this has already been covered extensively by radio enthusiasts worldwide. However, I can attest to its superior sensitivity. This...
 
-**[Curious Mark Visits WWV and WWVB](https://swling.com/blog/2026/12/curious-mark-visits-wwv-and-wwvb/)**
-> Many thanks to SWling Post contributor Eric McFadden, who shares this recent video where Curious Mark (YouTube) explores WWV and WWVB in Fort Collins, Colorado: Click here to view on YouTube.
-
 ---
 
 ### OnAllBands
+
+**[Ham Radio Youth Insights—How to Talk to Your School About Starting an Amateur Radio Club](https://www.onallbands.com/ham-radio-youth-insights-how-to-talk-to-your-school-about-starting-an-amateur-radio-club/)**
+> School radio clubs are becoming more popular lately—and for good reason. They expose young people to amateur radio while providing them with easily accessible equipment and the training on how […] The post Ham Radio Youth Insights—How to Talk to Your School About Starting an Amateur Radio Club...
 
 **[CTCSS: What Is It & Why Is It Important in Amateur Radio?](https://www.onallbands.com/ctcss-what-is-it-why-is-it-important-in-amateur-radio/)**
 > If you’ve spent any significant time using a VHF or UHF amateur radio, you’ve probably come across the term CTCSS. It may appear in your radio’s menu as Tone, PL […] The post CTCSS: What Is It & Why Is It Important in Amateur Radio? appeared first on OnAllBands.
@@ -82,9 +85,6 @@
 
 **[Ham Radio Holiday Gift Guide 2026 Part 5–DX Engineering Logo Hats & Shirts](https://www.onallbands.com/ham-radio-holiday-gift-guide-2026-part-5-dx-engineering-logo-hats-shirts/)**
 > For more than 26 years, the DX Engineering logo has been traversing the globe, making appearances on hats, shirts, and banners everywhere—from rarely activated islands to local hamfests. *** This […] The post Ham Radio Holiday Gift Guide 2026 Part 5–DX Engineering Logo Hats & Shirts appeared first...
-
-**[HamSCI Meteor Scatter QSO Party December 13-15, 2026—Call for Operators and Monitors](https://www.onallbands.com/hamsci-meteor-scatter-qso-party-december-13-15-2026-call-for-operators-and-monitors/)**
-> The Ham Radio Science Citizen Investigation (HamSCI) is again preparing for a series of upcoming meteor scatter (MS) experiments. Operating will take place during the Geminids meteor showers on Dec.13-15 […] The post HamSCI Meteor Scatter QSO Party December 13-15, 2026—Call for Operators and...
 
 ---
 
@@ -109,6 +109,9 @@
 
 ### EtherHam
 
+**[AllStar’s New App Login Is Live: What to Check on Your Node](https://etherham.com/allstars-new-app-login-is-live-what-to-check-on-your-node/)**
+> AllStarLink's new app login went live December 5, 2026, starting a one-year transition. Apps using the old WebTransceiver login stop working June 3, 2027. Here are the dates, what app users and node owners need to do, a one-line check for ASL3 nodes, and what I found on my own node. Source
+
 **[Four Days of Photos and a Scary Dialog Box](https://etherham.com/four-days-of-photos-and-a-scary-dialog-box/)**
 > Windows said my camera card needed formatting. I clicked Cancel and recovered every photo with two free tools. Here's how you can, too. Source
 
@@ -121,9 +124,6 @@
 **[Linux: One Command — last](https://etherham.com/linux-one-command-last/)**
 > last shows who logged in to your node, from where, and when it rebooted. Debian 13 removed it, so here's what to use instead: wtmpdb, lastlog2, and the system journal. Source
 
-**[Recipe: Check Your AllStarLink 3 Node’s Health With One Command](https://etherham.com/recipe-check-your-allstarlink-3-nodes-health-with-one-command/)**
-> A free script checks your AllStarLink 3 node in about a minute and tells you, in plain language, what needs attention, with the exact command for each fix. If you say yes, it can also install the updates for you. Source
-
 ---
 
 ## 💡 Potential Episode Topics
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated: 2026-12-08 00:22 UTC*
+*Generated: 2026-12-08 22:15 UTC*

@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 06, 2026
+## December 08, 2026
 
 *Auto-generated from 6 sources*
 
@@ -8,9 +8,9 @@
 ## 📻 Quick Highlights
 
 - **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-51)** (ARRL)
-- **[Pearl Harbor Remembrance Special Crossband Event aboard the Battleship IOWA (12/5-6-7/26)](https://forums.qrz.com/index.php?threads/pearl-harbor-remembrance-special-crossband-event-aboard-the-battleship-iowa-12-5-6-7-26.1007596/)** (QRZ Forums)
-- **[Help ID This Catch: Myanmar Radio from Porto Alegre?](https://swling.com/blog/2026/12/help-id-this-catch-myanmar-radio-from-porto-alegre/)** (SWLing Post)
-- **[Legendary DXer Bob Locher, W9KNI, Presents Tales from a Serial Sniper Part 5: Working Iran with 12 Watts](https://www.onallbands.com/legendary-dxer-bob-locher-w9kni-presents-tales-from-a-serial-sniper-part-5-working-iran-with-12-watts/)** (OnAllBands)
+- **[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)** (QRZ Forums)
+- **[RET World Service launches Monday night series on WRMI](https://swling.com/blog/2026/12/ret-world-service-launches-monday-night-series-on-wrmi/)** (SWLing Post)
+- **[CTCSS: What Is It & Why Is It Important in Amateur Radio?](https://www.onallbands.com/ctcss-what-is-it-why-is-it-important-in-amateur-radio/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
 
 ---
@@ -38,19 +38,28 @@
 
 ### QRZ Forums
 
-**[Pearl Harbor Remembrance Special Crossband Event aboard the Battleship IOWA (12/5-6-7/26)](https://forums.qrz.com/index.php?threads/pearl-harbor-remembrance-special-crossband-event-aboard-the-battleship-iowa-12-5-6-7-26.1007596/)**
+**[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)**
 
-**[Application fee for amateur and other personal radio licenses to increase to $45](https://forums.qrz.com/index.php?threads/application-fee-for-amateur-and-other-personal-radio-licenses-to-increase-to-45.1011391/)**
+**[85th Pearl Harbor Day - World Radio League](https://forums.qrz.com/index.php?threads/85th-pearl-harbor-day-world-radio-league.1011792/)**
+
+**[9L1BXU - Sierra Leone](https://forums.qrz.com/index.php?threads/9l1bxu-sierra-leone.1011769/)**
+
+**[FCC proposes to grant access to 900 MHz, 2.4 GHz, 5 GHz to satellites](https://forums.qrz.com/index.php?threads/fcc-proposes-to-grant-access-to-900-mhz-2-4-ghz-5-ghz-to-satellites.998881/)**
 
 **[OX7AM, Groenlandia](https://forums.qrz.com/index.php?threads/ox7am-groenlandia.796891/)**
-
-**[Speaking Out After Their WRTC 2026 Disqualification](https://forums.qrz.com/index.php?threads/speaking-out-after-their-wrtc-2026-disqualification.1004350/)**
-
-**[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)**
 
 ---
 
 ### SWLing Post
+
+**[RET World Service launches Monday night series on WRMI](https://swling.com/blog/2026/12/ret-world-service-launches-monday-night-series-on-wrmi/)**
+> Many thanks to SWLing Post contributor Jim Salmon, who writes: Good News! On Monday the 7th & following Mondays throughout December, WRMI will be transmitting our new RET World Service show at 8:00 pm Eastern Time (that’s 0100 UTC on Tuesdays) on 9395kHz. This is a return to our original radio...
+
+**[Justin Seeks Off-Air Recordings of Art Bell](https://swling.com/blog/2026/12/justin-seeks-off-air-recordings-of-art-bell/)**
+> Justin writes: Hello Thomas, I’m working on an independent audio preservation project called ABAPS, dedicated to preserving historical Art Bell radio broadcasts. I came across your April 2018 article commemorating Art Bell and noticed that one of your readers mentioned recording his broadcasts on...
+
+**[January 2027: NASB Annual Meeting to Share the Stage with the HFCC Conference in Dallas](https://swling.com/blog/2026/12/january-2027-nasb-annual-meeting-to-share-the-stage-with-the-hfcc-conference-in-dallas/)**
+> Many thanks to Jeff White with WRMI who shares the following announcement: SHORTWAVE LISTENERS ARE DALLAS-BOUND IN JANUARY 2027 A very important event for shortwave listeners will be occurring in January 2027. For the first time ever, the National Association of Shortwave Broadcasters (NASB) will...
 
 **[Help ID This Catch: Myanmar Radio from Porto Alegre?](https://swling.com/blog/2026/12/help-id-this-catch-myanmar-radio-from-porto-alegre/)**
 > Many thanks to SWLing Post contributor Carlos Latuff, who writes: I recently acquired a Qodosen DX-286 receiver. I won’t go into detail regarding its quality, as this has already been covered extensively by radio enthusiasts worldwide. However, I can attest to its superior sensitivity. This...
@@ -58,18 +67,12 @@
 **[Curious Mark Visits WWV and WWVB](https://swling.com/blog/2026/12/curious-mark-visits-wwv-and-wwvb/)**
 > Many thanks to SWling Post contributor Eric McFadden, who shares this recent video where Curious Mark (YouTube) explores WWV and WWVB in Fort Collins, Colorado: Click here to view on YouTube.
 
-**[Carlos’ Illustrated Radio Listening Report and Recording of the Voice of America (December 4, 2026)](https://swling.com/blog/2026/12/carlos-illustrated-radio-listening-report-and-recording-of-the-voice-of-america-december-4-2026/)**
-> Many thanks to SWLing Post contributor and noted political cartoonist Carlos Latuff, who shares the following illustrated radio listening report. Carlos notes: Voice of America: Korean war is not over! Click here to view on YouTube.
-
-**[Radio Waves: A DXer’s Guide to CRI Language Service IDs, 53 Years of Albanian on Radio Bulgaria, Tune the Bands of Yesteryear via a Virtual Receiver, and “Who Abandoned Whom?”](https://swling.com/blog/2026/12/radio-waves-a-dxers-guide-to-cri-language-service-ids-53-years-of-albanian-on-radio-bulgaria-tune-the-bands-of-yesteryear-via-a-virtual-receiver-and-who-abandoned-whom/)**
-> Radio Waves: Stories Making Waves in the World of Radio Welcome to the SWLing Post’s Radio Waves, a collection of links to interesting stories making waves in the world of radio. Enjoy! Many thanks to SWLing Post contributors Tony Pavick, David Iurescia, and Bill Martin for the following tips: Tony...
-
-**[Carlos’ Illustrated Radio Listening Report and Recording of the VOA and VOK (December 2, 2026)](https://swling.com/blog/2026/12/carlos-illustrated-radio-listening-report-and-recording-of-the-voa-and-vok-december-2-2026/)**
-> Many thanks to SWLing Post contributor and noted political cartoonist Carlos Latuff, who shares the following illustrated radio listening report. Carlos notes: Listening to the Voice of America in the 21st century is, in effect, a return to the past—especially when the station broadcasts in Korean...
-
 ---
 
 ### OnAllBands
+
+**[CTCSS: What Is It & Why Is It Important in Amateur Radio?](https://www.onallbands.com/ctcss-what-is-it-why-is-it-important-in-amateur-radio/)**
+> If you’ve spent any significant time using a VHF or UHF amateur radio, you’ve probably come across the term CTCSS. It may appear in your radio’s menu as Tone, PL […] The post CTCSS: What Is It & Why Is It Important in Amateur Radio? appeared first on OnAllBands.
 
 **[Legendary DXer Bob Locher, W9KNI, Presents Tales from a Serial Sniper Part 5: Working Iran with 12 Watts](https://www.onallbands.com/legendary-dxer-bob-locher-w9kni-presents-tales-from-a-serial-sniper-part-5-working-iran-with-12-watts/)**
 > OnAllBands is thrilled to feature articles from noted author and amateur radio DXing legend Bob Locher, W9KNI. Today, Bob remembers using his Elecraft K2 to reach Iran on 20 meters […] The post Legendary DXer Bob Locher, W9KNI, Presents Tales from a Serial Sniper Part 5: Working Iran with 12 Watts...
@@ -82,9 +85,6 @@
 
 **[HamSCI Meteor Scatter QSO Party December 13-15, 2026—Call for Operators and Monitors](https://www.onallbands.com/hamsci-meteor-scatter-qso-party-december-13-15-2026-call-for-operators-and-monitors/)**
 > The Ham Radio Science Citizen Investigation (HamSCI) is again preparing for a series of upcoming meteor scatter (MS) experiments. Operating will take place during the Geminids meteor showers on Dec.13-15 […] The post HamSCI Meteor Scatter QSO Party December 13-15, 2026—Call for Operators and...
-
-**[New Vendor Spotlight for November 2026—Grazioli Antenne](https://www.onallbands.com/new-vendor-spotlight-for-november-2026-grazioli-antenne/)**
-> DX Engineering never rests, even as we approach the end of a very busy year. OnAllBands is excited to announce more of the products that have been added to DX […] The post New Vendor Spotlight for November 2026—Grazioli Antenne appeared first on OnAllBands.
 
 ---
 
@@ -109,6 +109,12 @@
 
 ### EtherHam
 
+**[Four Days of Photos and a Scary Dialog Box](https://etherham.com/four-days-of-photos-and-a-scary-dialog-box/)**
+> Windows said my camera card needed formatting. I clicked Cancel and recovered every photo with two free tools. Here's how you can, too. Source
+
+**[AI: An Elmer on Every Bench?](https://etherham.com/ai-an-elmer-on-every-bench/)**
+> More hams are turning to AI for help with code, configs, and troubleshooting. Is it a good Elmer? Here's where it shines, where it falls short, and why the more you know, the better it works. Source
+
 **[Weekly Report: December 3, 2026](https://etherham.com/weekly-report-december-3-2026/)**
 > The FCC just cleared SpaceX for a million more satellites. Here's what that could mean for ham satellites, plus a Windows lock-screen hole that BitLocker won't stop. Then the Short Stack: old gear finding new jobs, SDRs shrinking into pockets and browser tabs, and a busy week for mesh and off-grid...
 
@@ -118,12 +124,6 @@
 **[Recipe: Check Your AllStarLink 3 Node’s Health With One Command](https://etherham.com/recipe-check-your-allstarlink-3-nodes-health-with-one-command/)**
 > A free script checks your AllStarLink 3 node in about a minute and tells you, in plain language, what needs attention, with the exact command for each fix. If you say yes, it can also install the updates for you. Source
 
-**[ASL3 Comes to the Arduino UNO Q](https://etherham.com/asl3-comes-to-the-arduino-uno-q/)**
-> When I first built an AllStar node on the Arduino UNO Q, ASL3 wouldn't run on it, so I settled for Ampersand-ASL. Now it runs: AllStarLink 3, Allmon3, the Web UI and AllScan, all installed from AllStarLink's own repository. Here's how the build went, the surprises along the way, and how I locked...
-
-**[Weekly Report: November 26, 2026](https://etherham.com/weekly-report-november-26-2026/)**
-> The FCC just cleared SpaceX for a million more satellites. Here's what that could mean for ham satellites, plus a Windows lock-screen hole that BitLocker won't stop. Then the Short Stack: old gear finding new jobs, SDRs shrinking into pockets and browser tabs, and a busy week for mesh and off-grid...
-
 ---
 
 ## 💡 Potential Episode Topics
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated: 2026-12-06 19:05 UTC*
+*Generated: 2026-12-08 00:22 UTC*

@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 08, 2026
+## December 10, 2026
 
 *Auto-generated from 6 sources*
 
@@ -8,9 +8,9 @@
 ## 📻 Quick Highlights
 
 - **[FCC Amateur Radio License Processing Delays](http://www.arrl.org/news/view/fcc-amateur-radio-license-processing-delays)** (ARRL)
-- **[No Logbook Updates Since 2018](https://forums.qrz.com/index.php?threads/no-logbook-updates-since-2018.1011892/)** (QRZ Forums)
+- **[Story of Radio Project - PBS Documentary](https://forums.qrz.com/index.php?threads/story-of-radio-project-pbs-documentary.1010807/)** (QRZ Forums)
 - **[We can hear Ace, Warm, Clarions over the radio](https://swling.com/blog/2026/12/we-can-hear-ace-warm-clarions-over-the-radio/)** (SWLing Post)
-- **[Ham Radio Youth Insights—How to Talk to Your School About Starting an Amateur Radio Club](https://www.onallbands.com/ham-radio-youth-insights-how-to-talk-to-your-school-about-starting-an-amateur-radio-club/)** (OnAllBands)
+- **[REZ Antenna Systems Launches the XFORM 9:1 UNUN & XFORM 9:1 Portable Antenna Kits](https://www.onallbands.com/rez-antenna-systems-launches-the-xform-91-unun-xform-91-portable-antenna-kits/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
 
 ---
@@ -20,7 +20,7 @@
 ### ARRL
 
 **[FCC Amateur Radio License Processing Delays](http://www.arrl.org/news/view/fcc-amateur-radio-license-processing-delays)**
-> The ARRL Volunteer Examiner Coordinator (ARRL VEC) reports delays in amateur radio license application processing due to technical issues with the FCC's electronic batch (EBF) filing system. These issues are affecting ARRL VEC’s ability to electronically transmit application files for processing....
+> Updated Wednesday, December 9, 2026The ARRL Volunteer Examiner Coordinator (ARRL VEC) reports that recent technical issues with the FCC’s Electronic Batch Filing (EBF) system have escalated into a complete outage, preventing VECs nationwide that use the system from electronically submitting amateur...
 
 **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-51)**
 > Solar activity has been low this week and is expected to remain thatway in the coming days, but some good DX remains possible, even(occasionally) on the higher HF bands. NOAA’s Space Weather PredictionCenter (SWPC) reports that two new active sunspot regions werenumbered in recent days, 4586 and...
@@ -38,15 +38,15 @@
 
 ### QRZ Forums
 
-**[No Logbook Updates Since 2018](https://forums.qrz.com/index.php?threads/no-logbook-updates-since-2018.1011892/)**
-
-**[D85C – Chongsan Island, AS-085](https://forums.qrz.com/index.php?threads/d85c-%E2%80%93-chongsan-island-as-085.1011886/)**
-
-**[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)**
+**[Story of Radio Project - PBS Documentary](https://forums.qrz.com/index.php?threads/story-of-radio-project-pbs-documentary.1010807/)**
 
 **[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)**
 
-**[Good Morning Vietnam Revisited - Adrian Cronauer tells the story of his time in Vietnam](https://forums.qrz.com/index.php?threads/good-morning-vietnam-revisited-adrian-cronauer-tells-the-story-of-his-time-in-vietnam.1011878/)**
+**[Question for subscription payment " Live Member "](https://forums.qrz.com/index.php?threads/question-for-subscription-payment-live-member.1011934/)**
+
+**[Adding photographs to my QRZ page](https://forums.qrz.com/index.php?threads/adding-photographs-to-my-qrz-page.1011993/)**
+
+**[Mayotte activity 2027-2029](https://forums.qrz.com/index.php?threads/mayotte-activity-2027-2029.1008670/)**
 
 ---
 
@@ -71,6 +71,12 @@
 
 ### OnAllBands
 
+**[REZ Antenna Systems Launches the XFORM 9:1 UNUN & XFORM 9:1 Portable Antenna Kits](https://www.onallbands.com/rez-antenna-systems-launches-the-xform-91-unun-xform-91-portable-antenna-kits/)**
+> The folks at REZ Antenna Systems are portable operating enthusiasts like you. When they’re not activating a park or summit, you’ll find the Texas-based REZ team hard at work designing […] The post REZ Antenna Systems Launches the XFORM 9:1 UNUN & XFORM 9:1 Portable Antenna Kits appeared first on...
+
+**[Ham Radio Holiday Gift Guide 2026: Part 6—The 12 Days of Ham Radio Holidays](https://www.onallbands.com/ham-radio-holiday-gift-guide-2026-part-6-the-12-days-of-ham-radio-holidays/)**
+> We love traditions at OnAllBands, and ham radio has a bunch of them: Field Day, Contest Season, Dayton Hamvention®, just to name a few. Today, we’re featuring a tradition of […] The post Ham Radio Holiday Gift Guide 2026: Part 6—The 12 Days of Ham Radio Holidays appeared first on OnAllBands.
+
 **[Ham Radio Youth Insights—How to Talk to Your School About Starting an Amateur Radio Club](https://www.onallbands.com/ham-radio-youth-insights-how-to-talk-to-your-school-about-starting-an-amateur-radio-club/)**
 > School radio clubs are becoming more popular lately—and for good reason. They expose young people to amateur radio while providing them with easily accessible equipment and the training on how […] The post Ham Radio Youth Insights—How to Talk to Your School About Starting an Amateur Radio Club...
 
@@ -79,12 +85,6 @@
 
 **[Legendary DXer Bob Locher, W9KNI, Presents Tales from a Serial Sniper Part 5: Working Iran with 12 Watts](https://www.onallbands.com/legendary-dxer-bob-locher-w9kni-presents-tales-from-a-serial-sniper-part-5-working-iran-with-12-watts/)**
 > OnAllBands is thrilled to feature articles from noted author and amateur radio DXing legend Bob Locher, W9KNI. Today, Bob remembers using his Elecraft K2 to reach Iran on 20 meters […] The post Legendary DXer Bob Locher, W9KNI, Presents Tales from a Serial Sniper Part 5: Working Iran with 12 Watts...
-
-**[How to Get Comfortable with CW & Morse Code, Part 2](https://www.onallbands.com/how-to-get-comfortable-with-cw-morse-code-part-2/)**
-> In Part 1 of this story, I focused on Instant Character Recognition (ICR) with a brief mention of online training options. In this part, I’ll address how to choose an […] The post How to Get Comfortable with CW & Morse Code, Part 2 appeared first on OnAllBands.
-
-**[Ham Radio Holiday Gift Guide 2026 Part 5–DX Engineering Logo Hats & Shirts](https://www.onallbands.com/ham-radio-holiday-gift-guide-2026-part-5-dx-engineering-logo-hats-shirts/)**
-> For more than 26 years, the DX Engineering logo has been traversing the globe, making appearances on hats, shirts, and banners everywhere—from rarely activated islands to local hamfests. *** This […] The post Ham Radio Holiday Gift Guide 2026 Part 5–DX Engineering Logo Hats & Shirts appeared first...
 
 ---
 
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated: 2026-12-08 22:15 UTC*
+*Generated: 2026-12-10 01:20 UTC*

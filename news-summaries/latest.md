@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 10, 2026
+## December 11, 2026
 
 *Auto-generated from 6 sources*
 
@@ -8,9 +8,9 @@
 ## 📻 Quick Highlights
 
 - **[FCC Amateur Radio License Processing Delays](http://www.arrl.org/news/view/fcc-amateur-radio-license-processing-delays)** (ARRL)
-- **[Story of Radio Project - PBS Documentary](https://forums.qrz.com/index.php?threads/story-of-radio-project-pbs-documentary.1010807/)** (QRZ Forums)
-- **[We can hear Ace, Warm, Clarions over the radio](https://swling.com/blog/2026/12/we-can-hear-ace-warm-clarions-over-the-radio/)** (SWLing Post)
-- **[REZ Antenna Systems Launches the XFORM 9:1 UNUN & XFORM 9:1 Portable Antenna Kits](https://www.onallbands.com/rez-antenna-systems-launches-the-xform-91-unun-xform-91-portable-antenna-kits/)** (OnAllBands)
+- **[VK9XY – Christmas Island 2026](https://forums.qrz.com/index.php?threads/vk9xy-%E2%80%93-christmas-island-2026.997827/)** (QRZ Forums)
+- **[Kostas’ Radio Relay turns any VOX radio into an off-grid text messenger](https://swling.com/blog/2026/12/kostas-radio-relay-turns-any-vox-radio-into-an-off-grid-text-messenger/)** (SWLing Post)
+- **[From Quarantine Dits to 2BSIQ—My CW Contest Training Stack](https://www.onallbands.com/from-quarantine-dits-to-2bsiq-my-cw-contest-training-stack/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
 
 ---
@@ -38,19 +38,22 @@
 
 ### QRZ Forums
 
+**[VK9XY – Christmas Island 2026](https://forums.qrz.com/index.php?threads/vk9xy-%E2%80%93-christmas-island-2026.997827/)**
+
 **[Story of Radio Project - PBS Documentary](https://forums.qrz.com/index.php?threads/story-of-radio-project-pbs-documentary.1010807/)**
 
+**[XR0Z, Alejandro Selkirk Is. / SA-101](https://forums.qrz.com/index.php?threads/xr0z-alejandro-selkirk-is-sa-101.989565/)**
+
+**[Trials & Errors #79: Our Expensive Hobbies](https://forums.qrz.com/index.php?threads/trials-errors-79-our-expensive-hobbies.993320/)**
+
 **[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)**
-
-**[Question for subscription payment " Live Member "](https://forums.qrz.com/index.php?threads/question-for-subscription-payment-live-member.1011934/)**
-
-**[Adding photographs to my QRZ page](https://forums.qrz.com/index.php?threads/adding-photographs-to-my-qrz-page.1011993/)**
-
-**[Mayotte activity 2027-2029](https://forums.qrz.com/index.php?threads/mayotte-activity-2027-2029.1008670/)**
 
 ---
 
 ### SWLing Post
+
+**[Kostas’ Radio Relay turns any VOX radio into an off-grid text messenger](https://swling.com/blog/2026/12/kostas-radio-relay-turns-any-vox-radio-into-an-off-grid-text-messenger/)**
+> Many thanks to SWLing Post contributor Kostas SV3ORA, who writes: I have written a radio app for Android, called Radio Relay. The website explains the app’s features with brief descriptions, but in short, the idea is to connect an Android device to any radio (PMR/FRS/CB/HF/VHF/UHF) with VOX and...
 
 **[We can hear Ace, Warm, Clarions over the radio](https://swling.com/blog/2026/12/we-can-hear-ace-warm-clarions-over-the-radio/)**
 > Hello folks, Imaginary Stations and Skybird Radio are up to high frequency hi-jinks this holiday season! On Wednesday 9th December at 0300 hrs UTC on 9395 kHz via WRMI we bring you the latest edition of our ongoing series of Radio Ace. Head back in time to when cool and strange music and cool and...
@@ -64,12 +67,12 @@
 **[January 2027: NASB Annual Meeting to Share the Stage with the HFCC Conference in Dallas](https://swling.com/blog/2026/12/january-2027-nasb-annual-meeting-to-share-the-stage-with-the-hfcc-conference-in-dallas/)**
 > Many thanks to Jeff White with WRMI who shares the following announcement: SHORTWAVE LISTENERS ARE DALLAS-BOUND IN JANUARY 2027 A very important event for shortwave listeners will be occurring in January 2027. For the first time ever, the National Association of Shortwave Broadcasters (NASB) will...
 
-**[Help ID This Catch: Myanmar Radio from Porto Alegre?](https://swling.com/blog/2026/12/help-id-this-catch-myanmar-radio-from-porto-alegre/)**
-> Many thanks to SWLing Post contributor Carlos Latuff, who writes: I recently acquired a Qodosen DX-286 receiver. I won’t go into detail regarding its quality, as this has already been covered extensively by radio enthusiasts worldwide. However, I can attest to its superior sensitivity. This...
-
 ---
 
 ### OnAllBands
+
+**[From Quarantine Dits to 2BSIQ—My CW Contest Training Stack](https://www.onallbands.com/from-quarantine-dits-to-2bsiq-my-cw-contest-training-stack/)**
+> When the COVID-19 lockdowns hit in the summer of 2020, amateur radio contesting suddenly became the ultimate indoor sport. With nowhere to go and plenty of spare time, I decided […] The post From Quarantine Dits to 2BSIQ—My CW Contest Training Stack appeared first on OnAllBands.
 
 **[REZ Antenna Systems Launches the XFORM 9:1 UNUN & XFORM 9:1 Portable Antenna Kits](https://www.onallbands.com/rez-antenna-systems-launches-the-xform-91-unun-xform-91-portable-antenna-kits/)**
 > The folks at REZ Antenna Systems are portable operating enthusiasts like you. When they’re not activating a park or summit, you’ll find the Texas-based REZ team hard at work designing […] The post REZ Antenna Systems Launches the XFORM 9:1 UNUN & XFORM 9:1 Portable Antenna Kits appeared first on...
@@ -82,9 +85,6 @@
 
 **[CTCSS: What Is It & Why Is It Important in Amateur Radio?](https://www.onallbands.com/ctcss-what-is-it-why-is-it-important-in-amateur-radio/)**
 > If you’ve spent any significant time using a VHF or UHF amateur radio, you’ve probably come across the term CTCSS. It may appear in your radio’s menu as Tone, PL […] The post CTCSS: What Is It & Why Is It Important in Amateur Radio? appeared first on OnAllBands.
-
-**[Legendary DXer Bob Locher, W9KNI, Presents Tales from a Serial Sniper Part 5: Working Iran with 12 Watts](https://www.onallbands.com/legendary-dxer-bob-locher-w9kni-presents-tales-from-a-serial-sniper-part-5-working-iran-with-12-watts/)**
-> OnAllBands is thrilled to feature articles from noted author and amateur radio DXing legend Bob Locher, W9KNI. Today, Bob remembers using his Elecraft K2 to reach Iran on 20 meters […] The post Legendary DXer Bob Locher, W9KNI, Presents Tales from a Serial Sniper Part 5: Working Iran with 12 Watts...
 
 ---
 
@@ -109,6 +109,9 @@
 
 ### EtherHam
 
+**[Weekly Report: December 10, 2026](https://etherham.com/weekly-report-december-10-2026/)**
+> The FCC is raising amateur license fees to $45 just as its filing system went down. Also this week: open-source drivers for SDRplay hardware, community firmware for Retevis and Xiegu radios, the M17 2.2.0 spec with a conformance test suite, and quiet band conditions through December 12. Source
+
 **[AllStar’s New App Login Is Live: What to Check on Your Node](https://etherham.com/allstars-new-app-login-is-live-what-to-check-on-your-node/)**
 > AllStarLink's new app login went live December 5, 2026, starting a one-year transition. Apps using the old WebTransceiver login stop working June 3, 2027. Here are the dates, what app users and node owners need to do, a one-line check for ASL3 nodes, and what I found on my own node. Source
 
@@ -121,9 +124,6 @@
 **[Weekly Report: December 3, 2026](https://etherham.com/weekly-report-december-3-2026/)**
 > The FCC just cleared SpaceX for a million more satellites. Here's what that could mean for ham satellites, plus a Windows lock-screen hole that BitLocker won't stop. Then the Short Stack: old gear finding new jobs, SDRs shrinking into pockets and browser tabs, and a busy week for mesh and off-grid...
 
-**[Linux: One Command — last](https://etherham.com/linux-one-command-last/)**
-> last shows who logged in to your node, from where, and when it rebooted. Debian 13 removed it, so here's what to use instead: wtmpdb, lastlog2, and the system journal. Source
-
 ---
 
 ## 💡 Potential Episode Topics
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated: 2026-12-10 01:20 UTC*
+*Generated: 2026-12-11 04:13 UTC*

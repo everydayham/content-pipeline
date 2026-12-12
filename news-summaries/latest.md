@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 11, 2026
+## December 12, 2026
 
 *Auto-generated from 6 sources*
 
@@ -7,10 +7,10 @@
 
 ## 📻 Quick Highlights
 
-- **[FCC Amateur Radio License Processing Delays](http://www.arrl.org/news/view/fcc-amateur-radio-license-processing-delays)** (ARRL)
-- **[VK9XY – Christmas Island 2026](https://forums.qrz.com/index.php?threads/vk9xy-%E2%80%93-christmas-island-2026.997827/)** (QRZ Forums)
-- **[Kostas’ Radio Relay turns any VOX radio into an off-grid text messenger](https://swling.com/blog/2026/12/kostas-radio-relay-turns-any-vox-radio-into-an-off-grid-text-messenger/)** (SWLing Post)
-- **[From Quarantine Dits to 2BSIQ—My CW Contest Training Stack](https://www.onallbands.com/from-quarantine-dits-to-2bsiq-my-cw-contest-training-stack/)** (OnAllBands)
+- **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-52)** (ARRL)
+- **[Trials & Errors #89: The $100 Ham Shack](https://forums.qrz.com/index.php?threads/trials-errors-89-the-100-ham-shack.1009632/)** (QRZ Forums)
+- **[Can You Identify the Tune Behind This 1972 Guyana Broadcasting Service Interval Signal?](https://swling.com/blog/2026/12/can-you-identify-the-tune-behind-this-1972-guyana-broadcasting-service-interval-signal/)** (SWLing Post)
+- **[Ham Radio Portable Insights—Can I Assemble a POTA Station for Less Than $150?](https://www.onallbands.com/ham-radio-portable-insights-can-i-assemble-a-pota-station-for-less-than-150/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
 
 ---
@@ -18,6 +18,9 @@
 ## 📰 Full News by Source
 
 ### ARRL
+
+**[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-52)**
+> Solar activity has been low this week and is expected to remain thatway in the coming days, according to NOAA’s Space Weather PredictionCenter (SWPC). The largest flare observed in recent days was a C2.5,emanating from sunspot region 4587, which is continuing to grow. SWPCsays there is a slight...
 
 **[FCC Amateur Radio License Processing Delays](http://www.arrl.org/news/view/fcc-amateur-radio-license-processing-delays)**
 > Updated Wednesday, December 9, 2026The ARRL Volunteer Examiner Coordinator (ARRL VEC) reports that recent technical issues with the FCC’s Electronic Batch Filing (EBF) system have escalated into a complete outage, preventing VECs nationwide that use the system from electronically submitting amateur...
@@ -31,26 +34,26 @@
 **[New Book from ARRL! VOACAP: Unlocking the Ionosphere](http://www.arrl.org/news/view/new-book-from-arrl-voacap-unlocking-the-ionosphere)**
 > Turn HF propagation predictions into practical operating strategies.Is the band open? When is the best time to make a contact? Which band offers the best chance of success? VOACAP: Unlocking the Ionosphere shows you how to answer these questions using VOACAP Online, a powerful HF propagation tool...
 
-**[150+ College Scholarships from the Amateur Radio Community](http://www.arrl.org/news/view/150-college-scholarships-from-the-amateur-radio-community)**
-> Students who hold an amateur (ham) radio license have until December 21, 2026, to apply for the ARRL Foundation’s 2027 Scholarship Program. More than 150 scholarships, ranging from $500 to $25,000, are available to eligible students pursuing higher education.In 2026, the ARRL Foundation awarded 163...
-
 ---
 
 ### QRZ Forums
 
-**[VK9XY – Christmas Island 2026](https://forums.qrz.com/index.php?threads/vk9xy-%E2%80%93-christmas-island-2026.997827/)**
+**[Trials & Errors #89: The $100 Ham Shack](https://forums.qrz.com/index.php?threads/trials-errors-89-the-100-ham-shack.1009632/)**
+
+**[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)**
+
+**[10M Contest on 12-DEC-26?](https://forums.qrz.com/index.php?threads/10m-contest-on-12-dec-26.1011305/)**
 
 **[Story of Radio Project - PBS Documentary](https://forums.qrz.com/index.php?threads/story-of-radio-project-pbs-documentary.1010807/)**
 
-**[XR0Z, Alejandro Selkirk Is. / SA-101](https://forums.qrz.com/index.php?threads/xr0z-alejandro-selkirk-is-sa-101.989565/)**
-
-**[Trials & Errors #79: Our Expensive Hobbies](https://forums.qrz.com/index.php?threads/trials-errors-79-our-expensive-hobbies.993320/)**
-
-**[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)**
+**[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)**
 
 ---
 
 ### SWLing Post
+
+**[Can You Identify the Tune Behind This 1972 Guyana Broadcasting Service Interval Signal?](https://swling.com/blog/2026/12/can-you-identify-the-tune-behind-this-1972-guyana-broadcasting-service-interval-signal/)**
+> Many thanks to SWLing Post contributor George, who writes: Hi Thomas, I’m a listener in Toronto with Guyanese roots, and I’ve been enjoying your Shortwave Radio Audio Archive – in particular, your March 12, 1972 recording of Action Radio, the Guyana Broadcasting Service, signing on for the day on...
 
 **[Kostas’ Radio Relay turns any VOX radio into an off-grid text messenger](https://swling.com/blog/2026/12/kostas-radio-relay-turns-any-vox-radio-into-an-off-grid-text-messenger/)**
 > Many thanks to SWLing Post contributor Kostas SV3ORA, who writes: I have written a radio app for Android, called Radio Relay. The website explains the app’s features with brief descriptions, but in short, the idea is to connect an Android device to any radio (PMR/FRS/CB/HF/VHF/UHF) with VOX and...
@@ -64,12 +67,12 @@
 **[Justin Seeks Off-Air Recordings of Art Bell](https://swling.com/blog/2026/12/justin-seeks-off-air-recordings-of-art-bell/)**
 > Justin writes: Hello Thomas, I’m working on an independent audio preservation project called ABAPS, dedicated to preserving historical Art Bell radio broadcasts. I came across your April 2018 article commemorating Art Bell and noticed that one of your readers mentioned recording his broadcasts on...
 
-**[January 2027: NASB Annual Meeting to Share the Stage with the HFCC Conference in Dallas](https://swling.com/blog/2026/12/january-2027-nasb-annual-meeting-to-share-the-stage-with-the-hfcc-conference-in-dallas/)**
-> Many thanks to Jeff White with WRMI who shares the following announcement: SHORTWAVE LISTENERS ARE DALLAS-BOUND IN JANUARY 2027 A very important event for shortwave listeners will be occurring in January 2027. For the first time ever, the National Association of Shortwave Broadcasters (NASB) will...
-
 ---
 
 ### OnAllBands
+
+**[Ham Radio Portable Insights—Can I Assemble a POTA Station for Less Than $150?](https://www.onallbands.com/ham-radio-portable-insights-can-i-assemble-a-pota-station-for-less-than-150/)**
+> The challenge of finding a bargain used rig at a hamfest and making it work for your POTA activation. *** This week’s post began with a simple premise: How cheaply […] The post Ham Radio Portable Insights—Can I Assemble a POTA Station for Less Than $150? appeared first on OnAllBands.
 
 **[From Quarantine Dits to 2BSIQ—My CW Contest Training Stack](https://www.onallbands.com/from-quarantine-dits-to-2bsiq-my-cw-contest-training-stack/)**
 > When the COVID-19 lockdowns hit in the summer of 2020, amateur radio contesting suddenly became the ultimate indoor sport. With nowhere to go and plenty of spare time, I decided […] The post From Quarantine Dits to 2BSIQ—My CW Contest Training Stack appeared first on OnAllBands.
@@ -82,9 +85,6 @@
 
 **[Ham Radio Youth Insights—How to Talk to Your School About Starting an Amateur Radio Club](https://www.onallbands.com/ham-radio-youth-insights-how-to-talk-to-your-school-about-starting-an-amateur-radio-club/)**
 > School radio clubs are becoming more popular lately—and for good reason. They expose young people to amateur radio while providing them with easily accessible equipment and the training on how […] The post Ham Radio Youth Insights—How to Talk to Your School About Starting an Amateur Radio Club...
-
-**[CTCSS: What Is It & Why Is It Important in Amateur Radio?](https://www.onallbands.com/ctcss-what-is-it-why-is-it-important-in-amateur-radio/)**
-> If you’ve spent any significant time using a VHF or UHF amateur radio, you’ve probably come across the term CTCSS. It may appear in your radio’s menu as Tone, PL […] The post CTCSS: What Is It & Why Is It Important in Amateur Radio? appeared first on OnAllBands.
 
 ---
 
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated: 2026-12-11 04:13 UTC*
+*Generated: 2026-12-12 03:59 UTC*

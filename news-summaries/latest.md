@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 12, 2026
+## December 13, 2026
 
 *Auto-generated from 6 sources*
 
@@ -8,8 +8,8 @@
 ## 📻 Quick Highlights
 
 - **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-52)** (ARRL)
-- **[Trials & Errors #89: The $100 Ham Shack](https://forums.qrz.com/index.php?threads/trials-errors-89-the-100-ham-shack.1009632/)** (QRZ Forums)
-- **[Can You Identify the Tune Behind This 1972 Guyana Broadcasting Service Interval Signal?](https://swling.com/blog/2026/12/can-you-identify-the-tune-behind-this-1972-guyana-broadcasting-service-interval-signal/)** (SWLing Post)
+- **[Ham Radio Newswire™: Not everyone is a Hemingway](https://forums.qrz.com/index.php?threads/ham-radio-newswire%E2%84%A2-not-everyone-is-a-hemingway.1011705/)** (QRZ Forums)
+- **[‘Gruss an Bord’: NDR Sends 2026 Christmas Greetings Across All Seven Seas via Shortwave](https://swling.com/blog/2026/12/gruss-an-bord-ndr-sends-2026-christmas-greetings-across-all-seven-seas-via-shortwave/)** (SWLing Post)
 - **[Ham Radio Portable Insights—Can I Assemble a POTA Station for Less Than $150?](https://www.onallbands.com/ham-radio-portable-insights-can-i-assemble-a-pota-station-for-less-than-150/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
 
@@ -38,19 +38,22 @@
 
 ### QRZ Forums
 
-**[Trials & Errors #89: The $100 Ham Shack](https://forums.qrz.com/index.php?threads/trials-errors-89-the-100-ham-shack.1009632/)**
-
-**[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)**
-
-**[10M Contest on 12-DEC-26?](https://forums.qrz.com/index.php?threads/10m-contest-on-12-dec-26.1011305/)**
+**[Ham Radio Newswire™: Not everyone is a Hemingway](https://forums.qrz.com/index.php?threads/ham-radio-newswire%E2%84%A2-not-everyone-is-a-hemingway.1011705/)**
 
 **[Story of Radio Project - PBS Documentary](https://forums.qrz.com/index.php?threads/story-of-radio-project-pbs-documentary.1010807/)**
 
 **[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)**
 
+**[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)**
+
+**[10M Contest on 12-DEC-26?](https://forums.qrz.com/index.php?threads/10m-contest-on-12-dec-26.1011305/)**
+
 ---
 
 ### SWLing Post
+
+**[‘Gruss an Bord’: NDR Sends 2026 Christmas Greetings Across All Seven Seas via Shortwave](https://swling.com/blog/2026/12/gruss-an-bord-ndr-sends-2026-christmas-greetings-across-all-seven-seas-via-shortwave/)**
+> Many thanks to SWling Post contributor Harald (DL1AX), who shares the following announcement translated into English: “Greetings on Board” (“Gruss an Bord”) (Last updated: November 25, 2026, 3:15 PM) On Christmas Eve [24 December 2026] , from 8:00 PM to 10:00 PM CET, NDR Info will broadcast...
 
 **[Can You Identify the Tune Behind This 1972 Guyana Broadcasting Service Interval Signal?](https://swling.com/blog/2026/12/can-you-identify-the-tune-behind-this-1972-guyana-broadcasting-service-interval-signal/)**
 > Many thanks to SWLing Post contributor George, who writes: Hi Thomas, I’m a listener in Toronto with Guyanese roots, and I’ve been enjoying your Shortwave Radio Audio Archive – in particular, your March 12, 1972 recording of Action Radio, the Guyana Broadcasting Service, signing on for the day on...
@@ -63,9 +66,6 @@
 
 **[RET World Service launches Monday night series on WRMI](https://swling.com/blog/2026/12/ret-world-service-launches-monday-night-series-on-wrmi/)**
 > Many thanks to SWLing Post contributor Jim Salmon, who writes: Good News! On Monday the 7th & following Mondays throughout December, WRMI will be transmitting our new RET World Service show at 8:00 pm Eastern Time (that’s 0100 UTC on Tuesdays) on 9395kHz. This is a return to our original radio...
-
-**[Justin Seeks Off-Air Recordings of Art Bell](https://swling.com/blog/2026/12/justin-seeks-off-air-recordings-of-art-bell/)**
-> Justin writes: Hello Thomas, I’m working on an independent audio preservation project called ABAPS, dedicated to preserving historical Art Bell radio broadcasts. I came across your April 2018 article commemorating Art Bell and noticed that one of your readers mentioned recording his broadcasts on...
 
 ---
 
@@ -109,6 +109,9 @@
 
 ### EtherHam
 
+**[Omada ER706W: A Small-Office Router That Gets Security Right](https://etherham.com/omada-er706w-a-small-office-router-that-gets-security-right/)**
+> I replaced an unpatched office router with the Omada ER706W, a $130 Wi‑Fi 6 router with a real firewall, current firmware, and no controller required. Here's what I liked, the quirks to know about, and how I set it up. Source
+
 **[Weekly Report: December 10, 2026](https://etherham.com/weekly-report-december-10-2026/)**
 > The FCC is raising amateur license fees to $45 just as its filing system went down. Also this week: open-source drivers for SDRplay hardware, community firmware for Retevis and Xiegu radios, the M17 2.2.0 spec with a conformance test suite, and quiet band conditions through December 12. Source
 
@@ -121,9 +124,6 @@
 **[AI: An Elmer on Every Bench?](https://etherham.com/ai-an-elmer-on-every-bench/)**
 > More hams are turning to AI for help with code, configs, and troubleshooting. Is it a good Elmer? Here's where it shines, where it falls short, and why the more you know, the better it works. Source
 
-**[Weekly Report: December 3, 2026](https://etherham.com/weekly-report-december-3-2026/)**
-> The FCC just cleared SpaceX for a million more satellites. Here's what that could mean for ham satellites, plus a Windows lock-screen hole that BitLocker won't stop. Then the Short Stack: old gear finding new jobs, SDRs shrinking into pockets and browser tabs, and a busy week for mesh and off-grid...
-
 ---
 
 ## 💡 Potential Episode Topics
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated: 2026-12-12 03:59 UTC*
+*Generated: 2026-12-13 02:36 UTC*

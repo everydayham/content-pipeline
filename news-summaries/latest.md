@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 13, 2026
+## December 14, 2026
 
 *Auto-generated from 6 sources*
 
@@ -8,8 +8,8 @@
 ## 📻 Quick Highlights
 
 - **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-52)** (ARRL)
-- **[Ham Radio Newswire™: Not everyone is a Hemingway](https://forums.qrz.com/index.php?threads/ham-radio-newswire%E2%84%A2-not-everyone-is-a-hemingway.1011705/)** (QRZ Forums)
-- **[‘Gruss an Bord’: NDR Sends 2026 Christmas Greetings Across All Seven Seas via Shortwave](https://swling.com/blog/2026/12/gruss-an-bord-ndr-sends-2026-christmas-greetings-across-all-seven-seas-via-shortwave/)** (SWLing Post)
+- **[10M Contest on 12-DEC-26?](https://forums.qrz.com/index.php?threads/10m-contest-on-12-dec-26.1011305/)** (QRZ Forums)
+- **[Radio Waves: In Defense of the BBC, What Really Led to the Decline of SW, and SAQ to Deliver a Christmas Telegram](https://swling.com/blog/2026/12/radio-waves-in-defense-of-the-bbc-what-really-led-to-the-decline-of-sw-and-saq-to-deliver-a-christmas-telegram/)** (SWLing Post)
 - **[Ham Radio Portable Insights—Can I Assemble a POTA Station for Less Than $150?](https://www.onallbands.com/ham-radio-portable-insights-can-i-assemble-a-pota-station-for-less-than-150/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
 
@@ -38,34 +38,34 @@
 
 ### QRZ Forums
 
-**[Ham Radio Newswire™: Not everyone is a Hemingway](https://forums.qrz.com/index.php?threads/ham-radio-newswire%E2%84%A2-not-everyone-is-a-hemingway.1011705/)**
+**[10M Contest on 12-DEC-26?](https://forums.qrz.com/index.php?threads/10m-contest-on-12-dec-26.1011305/)**
 
 **[Story of Radio Project - PBS Documentary](https://forums.qrz.com/index.php?threads/story-of-radio-project-pbs-documentary.1010807/)**
 
-**[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)**
-
 **[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)**
 
-**[10M Contest on 12-DEC-26?](https://forums.qrz.com/index.php?threads/10m-contest-on-12-dec-26.1011305/)**
+**[How We Used to Find Prices on Used Radios](https://forums.qrz.com/index.php?threads/how-we-used-to-find-prices-on-used-radios.1012042/)**
+
+**[Winlog32 QRZ lookup Issue](https://forums.qrz.com/index.php?threads/winlog32-qrz-lookup-issue.1012279/)**
 
 ---
 
 ### SWLing Post
+
+**[Radio Waves: In Defense of the BBC, What Really Led to the Decline of SW, and SAQ to Deliver a Christmas Telegram](https://swling.com/blog/2026/12/radio-waves-in-defense-of-the-bbc-what-really-led-to-the-decline-of-sw-and-saq-to-deliver-a-christmas-telegram/)**
+> Radio Waves: Stories Making Waves in the World of Radio Welcome to the SWLing Post’s Radio Waves, a collection of links to interesting stories making waves in the world of radio. Enjoy! Many thanks to SWLing Post contributors Richard Cuff and Paul Jamet for the following tips: In Defence of the...
+
+**[Trans World Radio Bonaire – Then and Now](https://swling.com/blog/2026/12/trans-world-radio-bonaire-then-and-now/)**
+> by Dan Greenall Trans World Radio is a Christian station that broadcast programs using high power transmitters on shortwave from 1964 to 1993. They also used 800 kHz in the AM broadcast band, which could sometimes be heard here in southern Ontario, Canada, in spite of co-channel local station CKLW...
+
+**[Texas Radio Shortwave: Holiday and January 2027 Schedules](https://swling.com/blog/2026/12/texas-radio-shortwave-holiday-and-january-2027-schedules/)**
+> Many thanks to SWLing Post contributor Terry (N5RTC), who shares the following schedules for Texas Radio Shortwave (click the image to enlarge): Note that you can also find schedules and more information on the Texas Radio Shortwave website.
 
 **[‘Gruss an Bord’: NDR Sends 2026 Christmas Greetings Across All Seven Seas via Shortwave](https://swling.com/blog/2026/12/gruss-an-bord-ndr-sends-2026-christmas-greetings-across-all-seven-seas-via-shortwave/)**
 > Many thanks to SWling Post contributor Harald (DL1AX), who shares the following announcement translated into English: “Greetings on Board” (“Gruss an Bord”) (Last updated: November 25, 2026, 3:15 PM) On Christmas Eve [24 December 2026] , from 8:00 PM to 10:00 PM CET, NDR Info will broadcast...
 
 **[Can You Identify the Tune Behind This 1972 Guyana Broadcasting Service Interval Signal?](https://swling.com/blog/2026/12/can-you-identify-the-tune-behind-this-1972-guyana-broadcasting-service-interval-signal/)**
 > Many thanks to SWLing Post contributor George, who writes: Hi Thomas, I’m a listener in Toronto with Guyanese roots, and I’ve been enjoying your Shortwave Radio Audio Archive – in particular, your March 12, 1972 recording of Action Radio, the Guyana Broadcasting Service, signing on for the day on...
-
-**[Kostas’ Radio Relay turns any VOX radio into an off-grid text messenger](https://swling.com/blog/2026/12/kostas-radio-relay-turns-any-vox-radio-into-an-off-grid-text-messenger/)**
-> Many thanks to SWLing Post contributor Kostas SV3ORA, who writes: I have written a radio app for Android, called Radio Relay. The website explains the app’s features with brief descriptions, but in short, the idea is to connect an Android device to any radio (PMR/FRS/CB/HF/VHF/UHF) with VOX and...
-
-**[We can hear Ace, Warm, Clarions over the radio](https://swling.com/blog/2026/12/we-can-hear-ace-warm-clarions-over-the-radio/)**
-> Hello folks, Imaginary Stations and Skybird Radio are up to high frequency hi-jinks this holiday season! On Wednesday 9th December at 0300 hrs UTC on 9395 kHz via WRMI we bring you the latest edition of our ongoing series of Radio Ace. Head back in time to when cool and strange music and cool and...
-
-**[RET World Service launches Monday night series on WRMI](https://swling.com/blog/2026/12/ret-world-service-launches-monday-night-series-on-wrmi/)**
-> Many thanks to SWLing Post contributor Jim Salmon, who writes: Good News! On Monday the 7th & following Mondays throughout December, WRMI will be transmitting our new RET World Service show at 8:00 pm Eastern Time (that’s 0100 UTC on Tuesdays) on 9395kHz. This is a return to our original radio...
 
 ---
 
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated: 2026-12-13 02:36 UTC*
+*Generated: 2026-12-14 02:22 UTC*

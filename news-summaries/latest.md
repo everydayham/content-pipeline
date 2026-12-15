@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 14, 2026
+## December 15, 2026
 
 *Auto-generated from 6 sources*
 
@@ -7,10 +7,10 @@
 
 ## 📻 Quick Highlights
 
-- **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-52)** (ARRL)
-- **[10M Contest on 12-DEC-26?](https://forums.qrz.com/index.php?threads/10m-contest-on-12-dec-26.1011305/)** (QRZ Forums)
-- **[Radio Waves: In Defense of the BBC, What Really Led to the Decline of SW, and SAQ to Deliver a Christmas Telegram](https://swling.com/blog/2026/12/radio-waves-in-defense-of-the-bbc-what-really-led-to-the-decline-of-sw-and-saq-to-deliver-a-christmas-telegram/)** (SWLing Post)
-- **[Ham Radio Portable Insights—Can I Assemble a POTA Station for Less Than $150?](https://www.onallbands.com/ham-radio-portable-insights-can-i-assemble-a-pota-station-for-less-than-150/)** (OnAllBands)
+- **[FCC Amateur Radio License Processing Delays](http://www.arrl.org/news/view/fcc-amateur-radio-license-processing-delays)** (ARRL)
+- **[News tip: Open directory of amateur radio clubs worldwide](https://forums.qrz.com/index.php?threads/news-tip-open-directory-of-amateur-radio-clubs-worldwide.1011607/)** (QRZ Forums)
+- **[Keep WARM with a KZOO](https://swling.com/blog/2026/12/keep-warm-with-a-kzoo/)** (SWLing Post)
+- **[New Products Spotlight for December 2026—Lots of Game-Changing Gear at DX Engineering](https://www.onallbands.com/new-products-spotlight-for-december-2026-lots-of-game-changing-gear-at-dx-engineering/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
 
 ---
@@ -19,11 +19,11 @@
 
 ### ARRL
 
+**[FCC Amateur Radio License Processing Delays](http://www.arrl.org/news/view/fcc-amateur-radio-license-processing-delays)**
+> Updated Monday, December 14, 2026The Federal Communications Commission (FCC) resumed accepting application filings through its Electronic Batch Filing (EBF) system late Thursday, December 10, 2026, following several days of disruptions. The system, used by all Volunteer Examiner Coordinator (VEC)...
+
 **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-52)**
 > Solar activity has been low this week and is expected to remain thatway in the coming days, according to NOAA’s Space Weather PredictionCenter (SWPC). The largest flare observed in recent days was a C2.5,emanating from sunspot region 4587, which is continuing to grow. SWPCsays there is a slight...
-
-**[FCC Amateur Radio License Processing Delays](http://www.arrl.org/news/view/fcc-amateur-radio-license-processing-delays)**
-> Updated Wednesday, December 9, 2026The ARRL Volunteer Examiner Coordinator (ARRL VEC) reports that recent technical issues with the FCC’s Electronic Batch Filing (EBF) system have escalated into a complete outage, preventing VECs nationwide that use the system from electronically submitting amateur...
 
 **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-51)**
 > Solar activity has been low this week and is expected to remain thatway in the coming days, but some good DX remains possible, even(occasionally) on the higher HF bands. NOAA’s Space Weather PredictionCenter (SWPC) reports that two new active sunspot regions werenumbered in recent days, 4586 and...
@@ -38,19 +38,22 @@
 
 ### QRZ Forums
 
+**[News tip: Open directory of amateur radio clubs worldwide](https://forums.qrz.com/index.php?threads/news-tip-open-directory-of-amateur-radio-clubs-worldwide.1011607/)**
+
+**[Artificial Intelligence article in QEX](https://forums.qrz.com/index.php?threads/artificial-intelligence-article-in-qex.990604/)**
+
 **[10M Contest on 12-DEC-26?](https://forums.qrz.com/index.php?threads/10m-contest-on-12-dec-26.1011305/)**
 
-**[Story of Radio Project - PBS Documentary](https://forums.qrz.com/index.php?threads/story-of-radio-project-pbs-documentary.1010807/)**
+**[: Is shortwave's decline self-inflicted? (Jeff White in Radio World) + SAQ's Christmas telegram on 1](https://forums.qrz.com/index.php?threads/is-shortwaves-decline-self-inflicted-jeff-white-in-radio-world-saqs-christmas-telegram-on-1.1012412/)**
 
-**[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)**
-
-**[How We Used to Find Prices on Used Radios](https://forums.qrz.com/index.php?threads/how-we-used-to-find-prices-on-used-radios.1012042/)**
-
-**[Winlog32 QRZ lookup Issue](https://forums.qrz.com/index.php?threads/winlog32-qrz-lookup-issue.1012279/)**
+**[Digital Watch on my homepage](https://forums.qrz.com/index.php?threads/digital-watch-on-my-homepage.1012457/)**
 
 ---
 
 ### SWLing Post
+
+**[Keep WARM with a KZOO](https://swling.com/blog/2026/12/keep-warm-with-a-kzoo/)**
+> Hello folks, Imaginary Stations and Skybird Radio are up to more high frequency transmitting this holiday season! We return to WHFM Herman’s Radio and Record Room on Wednesday 16th December at 0300 hrs UTC on 9395 kHz via WRMI with some oldies but goodies to bring you holiday cheer. Later on,...
 
 **[Radio Waves: In Defense of the BBC, What Really Led to the Decline of SW, and SAQ to Deliver a Christmas Telegram](https://swling.com/blog/2026/12/radio-waves-in-defense-of-the-bbc-what-really-led-to-the-decline-of-sw-and-saq-to-deliver-a-christmas-telegram/)**
 > Radio Waves: Stories Making Waves in the World of Radio Welcome to the SWLing Post’s Radio Waves, a collection of links to interesting stories making waves in the world of radio. Enjoy! Many thanks to SWLing Post contributors Richard Cuff and Paul Jamet for the following tips: In Defence of the...
@@ -64,12 +67,12 @@
 **[‘Gruss an Bord’: NDR Sends 2026 Christmas Greetings Across All Seven Seas via Shortwave](https://swling.com/blog/2026/12/gruss-an-bord-ndr-sends-2026-christmas-greetings-across-all-seven-seas-via-shortwave/)**
 > Many thanks to SWling Post contributor Harald (DL1AX), who shares the following announcement translated into English: “Greetings on Board” (“Gruss an Bord”) (Last updated: November 25, 2026, 3:15 PM) On Christmas Eve [24 December 2026] , from 8:00 PM to 10:00 PM CET, NDR Info will broadcast...
 
-**[Can You Identify the Tune Behind This 1972 Guyana Broadcasting Service Interval Signal?](https://swling.com/blog/2026/12/can-you-identify-the-tune-behind-this-1972-guyana-broadcasting-service-interval-signal/)**
-> Many thanks to SWLing Post contributor George, who writes: Hi Thomas, I’m a listener in Toronto with Guyanese roots, and I’ve been enjoying your Shortwave Radio Audio Archive – in particular, your March 12, 1972 recording of Action Radio, the Guyana Broadcasting Service, signing on for the day on...
-
 ---
 
 ### OnAllBands
+
+**[New Products Spotlight for December 2026—Lots of Game-Changing Gear at DX Engineering](https://www.onallbands.com/new-products-spotlight-for-december-2026-lots-of-game-changing-gear-at-dx-engineering/)**
+> Another ham radio year is winding down. At OnAllBands, that means an excellent opportunity to wind up 2026 by highlighting some of the new products at DXEngineering.com. Today, we’ll be […] The post New Products Spotlight for December 2026—Lots of Game-Changing Gear at DX Engineering appeared first...
 
 **[Ham Radio Portable Insights—Can I Assemble a POTA Station for Less Than $150?](https://www.onallbands.com/ham-radio-portable-insights-can-i-assemble-a-pota-station-for-less-than-150/)**
 > The challenge of finding a bargain used rig at a hamfest and making it work for your POTA activation. *** This week’s post began with a simple premise: How cheaply […] The post Ham Radio Portable Insights—Can I Assemble a POTA Station for Less Than $150? appeared first on OnAllBands.
@@ -82,9 +85,6 @@
 
 **[Ham Radio Holiday Gift Guide 2026: Part 6—The 12 Days of Ham Radio Holidays](https://www.onallbands.com/ham-radio-holiday-gift-guide-2026-part-6-the-12-days-of-ham-radio-holidays/)**
 > We love traditions at OnAllBands, and ham radio has a bunch of them: Field Day, Contest Season, Dayton Hamvention®, just to name a few. Today, we’re featuring a tradition of […] The post Ham Radio Holiday Gift Guide 2026: Part 6—The 12 Days of Ham Radio Holidays appeared first on OnAllBands.
-
-**[Ham Radio Youth Insights—How to Talk to Your School About Starting an Amateur Radio Club](https://www.onallbands.com/ham-radio-youth-insights-how-to-talk-to-your-school-about-starting-an-amateur-radio-club/)**
-> School radio clubs are becoming more popular lately—and for good reason. They expose young people to amateur radio while providing them with easily accessible equipment and the training on how […] The post Ham Radio Youth Insights—How to Talk to Your School About Starting an Amateur Radio Club...
 
 ---
 
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated: 2026-12-14 02:22 UTC*
+*Generated: 2026-12-15 08:22 UTC*

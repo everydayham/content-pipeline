@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 16, 2026
+## December 17, 2026
 
 *Auto-generated from 6 sources*
 
@@ -7,10 +7,10 @@
 
 ## 📻 Quick Highlights
 
-- **[FCC Cites Pennsylvania Man for Interference to Emergency Services](http://www.arrl.org/news/view/fcc-cites-pennsylvania-man-for-interference-to-emergency-services)** (ARRL)
-- **[2027 Great Hagerstown HamFest at the H.A.M. (May 1st 2027)](https://forums.qrz.com/index.php?threads/2027-great-hagerstown-hamfest-at-the-h-a-m-may-1st-2027.1012619/)** (QRZ Forums)
-- **[Alan Roe’s B-26 Holiday Programmes on Shortwave (Version 1.0) & B-26 Music On Shortwave (Version 2.0)](https://swling.com/blog/2026/12/alan-roes-b-26-holiday-programmes-on-shortwave-version-1-0-b-26-music-on-shortwave-version-2-0/)** (SWLing Post)
-- **[Ham Radio Holiday Gift Guide 2026 Part 7—Digital Atlas, CW, Antenna Analyzers & More](https://www.onallbands.com/ham-radio-holiday-gift-guide-2026-part-7-digital-atlas-cw-antenna-analyzers-more/)** (OnAllBands)
+- **[ARRL Scholarship Application Deadline Extended](http://www.arrl.org/news/view/arrl-scholarship-application-deadline-extended)** (ARRL)
+- **[Why Amateurs Are Getting A GMRS License](https://forums.qrz.com/index.php?threads/why-amateurs-are-getting-a-gmrs-license.1012569/)** (QRZ Forums)
+- **[Discovering the DE-18 – XHDATA’s Latest Release](https://swling.com/blog/2026/12/discovering-the-de-18-xhdatas-latest-release/)** (SWLing Post)
+- **[HamSCI to Bring Space Science to Communities Nationwide Through NASA Grant](https://www.onallbands.com/hamsci-to-bring-space-science-to-communities-nationwide-through-nasa-grant/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
 
 ---
@@ -18,6 +18,11 @@
 ## 📰 Full News by Source
 
 ### ARRL
+
+**[ARRL Scholarship Application Deadline Extended](http://www.arrl.org/news/view/arrl-scholarship-application-deadline-extended)**
+> The ARRL Foundation Scholarship Committee has extended the application deadline for 2027 scholarships to 12 PM EST on December 31, 2026, giving students an additional 10 days in which to submit their applications.More than 150 scholarships, ranging from $500 to $25,000, are available to...
+
+**[ARRL Seeks Information on Amateur Radio Use of 2390 – 2400 MHz](http://www.arrl.org/news/view/arrl-seeks-information-on-amateur-radio-use-of-2390-2400-mhz)**
 
 **[FCC Cites Pennsylvania Man for Interference to Emergency Services](http://www.arrl.org/news/view/fcc-cites-pennsylvania-man-for-interference-to-emergency-services)**
 > The Federal Communications Commission (FCC) has issued a violation notice to John Martinez of Dormont, Pennsylvania, a Pittsburgh suburb, for allegedly using a Mirkit Baofeng handheld radio to illegally transmit on 453.100 MHz and cause interference to Allegheny County Emergency Services (ACES)....
@@ -28,29 +33,26 @@
 **[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-52)**
 > Solar activity has been low this week and is expected to remain thatway in the coming days, according to NOAA’s Space Weather PredictionCenter (SWPC). The largest flare observed in recent days was a C2.5,emanating from sunspot region 4587, which is continuing to grow. SWPCsays there is a slight...
 
-**[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-51)**
-> Solar activity has been low this week and is expected to remain thatway in the coming days, but some good DX remains possible, even(occasionally) on the higher HF bands. NOAA’s Space Weather PredictionCenter (SWPC) reports that two new active sunspot regions werenumbered in recent days, 4586 and...
-
-**[FCC Increases Amateur Application Fees for Inflation](http://www.arrl.org/news/view/fcc-increases-amateur-application-fees-for-inflation)**
-> The FCC released an Order on December 3 adjusting application fees based upon inflation, including those applicable to Amateur applications, as required by Congress. Application fees for a new or renewed amateur license or a vanity call sign will be adjusted from $35 to $45. Administrative updates,...
-
 ---
 
 ### QRZ Forums
 
-**[2027 Great Hagerstown HamFest at the H.A.M. (May 1st 2027)](https://forums.qrz.com/index.php?threads/2027-great-hagerstown-hamfest-at-the-h-a-m-may-1st-2027.1012619/)**
-
 **[Why Amateurs Are Getting A GMRS License](https://forums.qrz.com/index.php?threads/why-amateurs-are-getting-a-gmrs-license.1012569/)**
 
-**[Artificial Intelligence article in QEX](https://forums.qrz.com/index.php?threads/artificial-intelligence-article-in-qex.990604/)**
+**[Building a homebrew SDR transceiver with a Red Pitaya module](https://forums.qrz.com/index.php?threads/building-a-homebrew-sdr-transceiver-with-a-red-pitaya-module.1012653/)**
 
-**[December 2026 Logger's Bark Magazine](https://forums.qrz.com/index.php?threads/december-2026-loggers-bark-magazine.1012484/)**
+**[Thank you to Ian MØJZF QSL Digest](https://forums.qrz.com/index.php?threads/thank-you-to-ian-m%C3%98jzf-qsl-digest.1012680/)**
+
+**[Today in Ham Radio: December 15, 2026: 2006: The Code Test Goes Away](https://forums.qrz.com/index.php?threads/today-in-ham-radio-december-15-2026-2006-the-code-test-goes-away.1012510/)**
 
 **[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)**
 
 ---
 
 ### SWLing Post
+
+**[Discovering the DE-18 – XHDATA’s Latest Release](https://swling.com/blog/2026/12/discovering-the-de-18-xhdatas-latest-release/)**
+> by Paul Jamet An Easy-to-Use Emergency Receiver with Surprising Performance In late 2023 – early 2024, XHDATA made a notable entry into the emergency radio market with the release of the D-608WB, a very comprehensive DSP receiver with a digital display offering strong reception performance,...
 
 **[Alan Roe’s B-26 Holiday Programmes on Shortwave (Version 1.0) & B-26 Music On Shortwave (Version 2.0)](https://swling.com/blog/2026/12/alan-roes-b-26-holiday-programmes-on-shortwave-version-1-0-b-26-music-on-shortwave-version-2-0/)**
 > Many thanks to SWLing Post contributor Alan Roe, who shares his updated B-26 Holiday Programmes on Shortwave. Alan provides this amazing resource as a free PDF download. He has also included the updated Music on Shortwave list as well! Click here to download Holiday Programmes on Shortwave v1.0...
@@ -64,12 +66,12 @@
 **[Radio Waves: In Defense of the BBC, What Really Led to the Decline of SW, and SAQ to Deliver a Christmas Telegram](https://swling.com/blog/2026/12/radio-waves-in-defense-of-the-bbc-what-really-led-to-the-decline-of-sw-and-saq-to-deliver-a-christmas-telegram/)**
 > Radio Waves: Stories Making Waves in the World of Radio Welcome to the SWLing Post’s Radio Waves, a collection of links to interesting stories making waves in the world of radio. Enjoy! Many thanks to SWLing Post contributors Richard Cuff and Paul Jamet for the following tips: In Defence of the...
 
-**[Trans World Radio Bonaire – Then and Now](https://swling.com/blog/2026/12/trans-world-radio-bonaire-then-and-now/)**
-> by Dan Greenall Trans World Radio is a Christian station that broadcast programs using high power transmitters on shortwave from 1964 to 1993. They also used 800 kHz in the AM broadcast band, which could sometimes be heard here in southern Ontario, Canada, in spite of co-channel local station CKLW...
-
 ---
 
 ### OnAllBands
+
+**[HamSCI to Bring Space Science to Communities Nationwide Through NASA Grant](https://www.onallbands.com/hamsci-to-bring-space-science-to-communities-nationwide-through-nasa-grant/)**
+> The Ham Radio Science Citizen Investigation (HamSCI) will take the lead in a significant NASA-funded effort to expand public engagement in space science. Funded through NASA’s Science Activation (SciAct) program […] The post HamSCI to Bring Space Science to Communities Nationwide Through NASA Grant...
 
 **[Ham Radio Holiday Gift Guide 2026 Part 7—Digital Atlas, CW, Antenna Analyzers & More](https://www.onallbands.com/ham-radio-holiday-gift-guide-2026-part-7-digital-atlas-cw-antenna-analyzers-more/)**
 > OnAllBands has reached the seventh and final installment of our 2026 Ham Radio Holiday Gift Guide. If you haven’t finished your amateur radio shopping, there’s still time—and DX Engineering makes […] The post Ham Radio Holiday Gift Guide 2026 Part 7—Digital Atlas, CW, Antenna Analyzers & More...
@@ -82,9 +84,6 @@
 
 **[Ham Radio Portable Insights—Can I Assemble a POTA Station for Less Than $150?](https://www.onallbands.com/ham-radio-portable-insights-can-i-assemble-a-pota-station-for-less-than-150/)**
 > The challenge of finding a bargain used rig at a hamfest and making it work for your POTA activation. *** This week’s post began with a simple premise: How cheaply […] The post Ham Radio Portable Insights—Can I Assemble a POTA Station for Less Than $150? appeared first on OnAllBands.
-
-**[From Quarantine Dits to 2BSIQ—My CW Contest Training Stack](https://www.onallbands.com/from-quarantine-dits-to-2bsiq-my-cw-contest-training-stack/)**
-> When the COVID-19 lockdowns hit in the summer of 2020, amateur radio contesting suddenly became the ultimate indoor sport. With nowhere to go and plenty of spare time, I decided […] The post From Quarantine Dits to 2BSIQ—My CW Contest Training Stack appeared first on OnAllBands.
 
 ---
 
@@ -109,6 +108,9 @@
 
 ### EtherHam
 
+**[Weekly Report: December 17, 2026](https://etherham.com/weekly-report-december-17-2026/)**
+> The FCC is raising amateur license fees to $45 just as its filing system went down. Also this week: open-source drivers for SDRplay hardware, community firmware for Retevis and Xiegu radios, the M17 2.2.0 spec with a conformance test suite, and quiet band conditions through December 12. Source
+
 **[New Packet Radio 3.0: What It Is and What It Can Do in the US](https://etherham.com/new-packet-radio-3-0-what-it-can-do-in-the-us/)**
 > New Packet Radio has quietly offered IP over 70 cm since 2019, and version 3.0 just arrived. Here's what NPR is, what's new, and what US rules actually allow, from about 65 kbps on 70 cm to much faster speeds on 33 cm. You can draw your own conclusions. Source
 
@@ -121,9 +123,6 @@
 **[Weekly Report: December 10, 2026](https://etherham.com/weekly-report-december-10-2026/)**
 > The FCC is raising amateur license fees to $45 just as its filing system went down. Also this week: open-source drivers for SDRplay hardware, community firmware for Retevis and Xiegu radios, the M17 2.2.0 spec with a conformance test suite, and quiet band conditions through December 12. Source
 
-**[AllStar’s New App Login Is Live: What to Check on Your Node](https://etherham.com/allstars-new-app-login-is-live-what-to-check-on-your-node/)**
-> AllStarLink's new app login went live December 5, 2026, starting a one-year transition. Apps using the old WebTransceiver login stop working June 3, 2027. Here are the dates, what app users and node owners need to do, a one-line check for ASL3 nodes, and what I found on my own node. Source
-
 ---
 
 ## 💡 Potential Episode Topics
@@ -132,4 +131,4 @@
 
 ---
 
-*Generated: 2026-12-16 20:10 UTC*
+*Generated: 2026-12-17 17:07 UTC*

@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 17, 2026
+## December 18, 2026
 
 *Auto-generated from 6 sources*
 
@@ -7,10 +7,10 @@
 
 ## 📻 Quick Highlights
 
-- **[ARRL Scholarship Application Deadline Extended](http://www.arrl.org/news/view/arrl-scholarship-application-deadline-extended)** (ARRL)
-- **[Why Amateurs Are Getting A GMRS License](https://forums.qrz.com/index.php?threads/why-amateurs-are-getting-a-gmrs-license.1012569/)** (QRZ Forums)
+- **[All States On Board for ARRL America250 Grand Finale, December 23 – 31](http://www.arrl.org/news/view/all-states-on-board-for-arrl-america250-grand-finale-december-23-31)** (ARRL)
+- **[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)** (QRZ Forums)
 - **[Discovering the DE-18 – XHDATA’s Latest Release](https://swling.com/blog/2026/12/discovering-the-de-18-xhdatas-latest-release/)** (SWLing Post)
-- **[HamSCI to Bring Space Science to Communities Nationwide Through NASA Grant](https://www.onallbands.com/hamsci-to-bring-space-science-to-communities-nationwide-through-nasa-grant/)** (OnAllBands)
+- **[The Youth Experience at K3LR—CQ WW DX CW 2026](https://www.onallbands.com/the-youth-experience-at-k3lr-cq-ww-dx-cw-2026/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
 
 ---
@@ -18,6 +18,8 @@
 ## 📰 Full News by Source
 
 ### ARRL
+
+**[All States On Board for ARRL America250 Grand Finale, December 23 – 31](http://www.arrl.org/news/view/all-states-on-board-for-arrl-america250-grand-finale-december-23-31)**
 
 **[ARRL Scholarship Application Deadline Extended](http://www.arrl.org/news/view/arrl-scholarship-application-deadline-extended)**
 > The ARRL Foundation Scholarship Committee has extended the application deadline for 2027 scholarships to 12 PM EST on December 31, 2026, giving students an additional 10 days in which to submit their applications.More than 150 scholarships, ranging from $500 to $25,000, are available to...
@@ -30,22 +32,19 @@
 **[FCC Amateur Radio License Processing Delays](http://www.arrl.org/news/view/fcc-amateur-radio-license-processing-delays)**
 > Updated Monday, December 14, 2026The Federal Communications Commission (FCC) resumed accepting application filings through its Electronic Batch Filing (EBF) system late Thursday, December 10, 2026, following several days of disruptions. The system, used by all Volunteer Examiner Coordinator (VEC)...
 
-**[The ARRL Solar Update](http://www.arrl.org/news/view/the-arrl-solar-update-52)**
-> Solar activity has been low this week and is expected to remain thatway in the coming days, according to NOAA’s Space Weather PredictionCenter (SWPC). The largest flare observed in recent days was a C2.5,emanating from sunspot region 4587, which is continuing to grow. SWPCsays there is a slight...
-
 ---
 
 ### QRZ Forums
 
-**[Why Amateurs Are Getting A GMRS License](https://forums.qrz.com/index.php?threads/why-amateurs-are-getting-a-gmrs-license.1012569/)**
-
-**[Building a homebrew SDR transceiver with a Red Pitaya module](https://forums.qrz.com/index.php?threads/building-a-homebrew-sdr-transceiver-with-a-red-pitaya-module.1012653/)**
-
-**[Thank you to Ian MØJZF QSL Digest](https://forums.qrz.com/index.php?threads/thank-you-to-ian-m%C3%98jzf-qsl-digest.1012680/)**
-
-**[Today in Ham Radio: December 15, 2026: 2006: The Code Test Goes Away](https://forums.qrz.com/index.php?threads/today-in-ham-radio-december-15-2026-2006-the-code-test-goes-away.1012510/)**
-
 **[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)**
+
+**[Progress with the ITU takeover of MFJ](https://forums.qrz.com/index.php?threads/progress-with-the-itu-takeover-of-mfj.1012516/)**
+
+**[Test for live circuits](https://forums.qrz.com/index.php?threads/test-for-live-circuits.1012755/)**
+
+**[BI4BBA DXCC entity shows Alaska instead of China - please correct](https://forums.qrz.com/index.php?threads/bi4bba-dxcc-entity-shows-alaska-instead-of-china-please-correct.1012752/)**
+
+**[QRZ Awards Question](https://forums.qrz.com/index.php?threads/qrz-awards-question.1012743/)**
 
 ---
 
@@ -70,6 +69,9 @@
 
 ### OnAllBands
 
+**[The Youth Experience at K3LR—CQ WW DX CW 2026](https://www.onallbands.com/the-youth-experience-at-k3lr-cq-ww-dx-cw-2026/)**
+> Most 22-year-olds spend the long Thanksgiving weekend recovering from turkey-induced comas or hunting down Black Friday deals. For a radiosport addict like myself, however, the fourth Thursday of November means […] The post The Youth Experience at K3LR—CQ WW DX CW 2026 appeared first on OnAllBands.
+
 **[HamSCI to Bring Space Science to Communities Nationwide Through NASA Grant](https://www.onallbands.com/hamsci-to-bring-space-science-to-communities-nationwide-through-nasa-grant/)**
 > The Ham Radio Science Citizen Investigation (HamSCI) will take the lead in a significant NASA-funded effort to expand public engagement in space science. Funded through NASA’s Science Activation (SciAct) program […] The post HamSCI to Bring Space Science to Communities Nationwide Through NASA Grant...
 
@@ -81,9 +83,6 @@
 
 **[New Products Spotlight for December 2026—Lots of Game-Changing Gear at DX Engineering](https://www.onallbands.com/new-products-spotlight-for-december-2026-lots-of-game-changing-gear-at-dx-engineering/)**
 > Another ham radio year is winding down. At OnAllBands, that means an excellent opportunity to wind up 2026 by highlighting some of the new products at DXEngineering.com. Today, we’ll be […] The post New Products Spotlight for December 2026—Lots of Game-Changing Gear at DX Engineering appeared first...
-
-**[Ham Radio Portable Insights—Can I Assemble a POTA Station for Less Than $150?](https://www.onallbands.com/ham-radio-portable-insights-can-i-assemble-a-pota-station-for-less-than-150/)**
-> The challenge of finding a bargain used rig at a hamfest and making it work for your POTA activation. *** This week’s post began with a simple premise: How cheaply […] The post Ham Radio Portable Insights—Can I Assemble a POTA Station for Less Than $150? appeared first on OnAllBands.
 
 ---
 
@@ -108,6 +107,9 @@
 
 ### EtherHam
 
+**[Linux: One Command — journalctl](https://etherham.com/linux-one-command-journalctl/)**
+> Your node keeps a diary of everything it does. One command lets you read it, and it only looks, so you can't break anything. Source
+
 **[Weekly Report: December 17, 2026](https://etherham.com/weekly-report-december-17-2026/)**
 > The FCC is raising amateur license fees to $45 just as its filing system went down. Also this week: open-source drivers for SDRplay hardware, community firmware for Retevis and Xiegu radios, the M17 2.2.0 spec with a conformance test suite, and quiet band conditions through December 12. Source
 
@@ -120,9 +122,6 @@
 **[Omada ER706W: A Small-Office Router That Gets Security Right](https://etherham.com/omada-er706w-a-small-office-router-that-gets-security-right/)**
 > I replaced an unpatched office router with the Omada ER706W, a $130 Wi‑Fi 6 router with a real firewall, current firmware, and no controller required. Here's what I liked, the quirks to know about, and how I set it up. Source
 
-**[Weekly Report: December 10, 2026](https://etherham.com/weekly-report-december-10-2026/)**
-> The FCC is raising amateur license fees to $45 just as its filing system went down. Also this week: open-source drivers for SDRplay hardware, community firmware for Retevis and Xiegu radios, the M17 2.2.0 spec with a conformance test suite, and quiet band conditions through December 12. Source
-
 ---
 
 ## 💡 Potential Episode Topics
@@ -131,4 +130,4 @@
 
 ---
 
-*Generated: 2026-12-17 17:07 UTC*
+*Generated: 2026-12-18 16:38 UTC*

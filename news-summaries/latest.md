@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 18, 2026
+## December 19, 2026
 
 *Auto-generated from 6 sources*
 
@@ -9,7 +9,7 @@
 
 - **[All States On Board for ARRL America250 Grand Finale, December 23 – 31](http://www.arrl.org/news/view/all-states-on-board-for-arrl-america250-grand-finale-december-23-31)** (ARRL)
 - **[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)** (QRZ Forums)
-- **[Discovering the DE-18 – XHDATA’s Latest Release](https://swling.com/blog/2026/12/discovering-the-de-18-xhdatas-latest-release/)** (SWLing Post)
+- **[Alan Roe’s B-26 Holiday Programmes on Shortwave (Version 2.0)](https://swling.com/blog/2026/12/alan-roes-b-26-holiday-programmes-on-shortwave-version-2-0/)** (SWLing Post)
 - **[The Youth Experience at K3LR—CQ WW DX CW 2026](https://www.onallbands.com/the-youth-experience-at-k3lr-cq-ww-dx-cw-2026/)** (OnAllBands)
 - **[SOTA On Madonna Dome (W0C/SP-051)](https://www.k0nr.com/wordpress/2026/11/madonna-dome-w0c-sp-051/)** (K0NR)
 
@@ -38,17 +38,20 @@
 
 **[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)**
 
-**[Progress with the ITU takeover of MFJ](https://forums.qrz.com/index.php?threads/progress-with-the-itu-takeover-of-mfj.1012516/)**
+**[Jack S. Rutherford W4LMY](https://forums.qrz.com/index.php?threads/jack-s-rutherford-w4lmy.1012829/)**
 
-**[Test for live circuits](https://forums.qrz.com/index.php?threads/test-for-live-circuits.1012755/)**
+**[Allen C. Cross WA4LBN](https://forums.qrz.com/index.php?threads/allen-c-cross-wa4lbn.1012828/)**
 
-**[BI4BBA DXCC entity shows Alaska instead of China - please correct](https://forums.qrz.com/index.php?threads/bi4bba-dxcc-entity-shows-alaska-instead-of-china-please-correct.1012752/)**
+**[Peter I Island 2027](https://forums.qrz.com/index.php?threads/peter-i-island-2027.916241/)**
 
-**[QRZ Awards Question](https://forums.qrz.com/index.php?threads/qrz-awards-question.1012743/)**
+**[Trials & Errors #90: From Russia with Love (and 100 Watts)](https://forums.qrz.com/index.php?threads/trials-errors-90-from-russia-with-love-and-100-watts.1012185/)**
 
 ---
 
 ### SWLing Post
+
+**[Alan Roe’s B-26 Holiday Programmes on Shortwave (Version 2.0)](https://swling.com/blog/2026/12/alan-roes-b-26-holiday-programmes-on-shortwave-version-2-0/)**
+> Many thanks to SWLing Post contributor Alan Roe, who shares his updated B-26 Holiday Programmes on Shortwave. Alan provides this amazing resource as a free PDF download. He has also included the updated Music on Shortwave list as well! Click here to download Holiday Programmes on Shortwave v2.0...
 
 **[Discovering the DE-18 – XHDATA’s Latest Release](https://swling.com/blog/2026/12/discovering-the-de-18-xhdatas-latest-release/)**
 > by Paul Jamet An Easy-to-Use Emergency Receiver with Surprising Performance In late 2023 – early 2024, XHDATA made a notable entry into the emergency radio market with the release of the D-608WB, a very comprehensive DSP receiver with a digital display offering strong reception performance,...
@@ -61,9 +64,6 @@
 
 **[Keep WARM with a KZOO](https://swling.com/blog/2026/12/keep-warm-with-a-kzoo/)**
 > Hello folks, Imaginary Stations and Skybird Radio are up to more high frequency transmitting this holiday season! We return to WHFM Herman’s Radio and Record Room on Wednesday 16th December at 0300 hrs UTC on 9395 kHz via WRMI with some oldies but goodies to bring you holiday cheer. Later on,...
-
-**[Radio Waves: In Defense of the BBC, What Really Led to the Decline of SW, and SAQ to Deliver a Christmas Telegram](https://swling.com/blog/2026/12/radio-waves-in-defense-of-the-bbc-what-really-led-to-the-decline-of-sw-and-saq-to-deliver-a-christmas-telegram/)**
-> Radio Waves: Stories Making Waves in the World of Radio Welcome to the SWLing Post’s Radio Waves, a collection of links to interesting stories making waves in the world of radio. Enjoy! Many thanks to SWLing Post contributors Richard Cuff and Paul Jamet for the following tips: In Defence of the...
 
 ---
 
@@ -130,4 +130,4 @@
 
 ---
 
-*Generated: 2026-12-18 16:38 UTC*
+*Generated: 2026-12-19 15:43 UTC*

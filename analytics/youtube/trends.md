@@ -1,6 +1,6 @@
 # Ham Radio YouTube Trends
 
-*Last updated: 2026-12-15 09:13 UTC*
+*Last updated: 2026-12-21 20:38 UTC*
 
 What's trending across amateur radio YouTube in the past 7 days.
 
@@ -10,31 +10,31 @@ What's trending across amateur radio YouTube in the past 7 days.
 
 | Video | Channel | Views | Published |
 |-------|---------|-------|-----------|
-| Indira Gandhi ji Apne donon pota poti ke sath #sho... | Nasim@shaher | 1,021,268 | 2026-12-09 |
-| Repeater Basics #chrisboden #comedy #educational #... | Chris Boden | 327,815 | 2026-12-11 |
-| Pota chup ni kr rha tha lakin dadi k pas jaty he c... | Desi village vibes  | 307,281 | 2026-12-08 |
-| Tom Bahar Kyun Sota Tha? 😿 | Tom & Jerry Ka Doosra... | Doosra Pehlu | 193,887 | 2026-12-10 |
-| 「#うららか」#芳根京子 さん × #本田響矢 さん × SOTA | Da-iCE | 178,865 | 2026-12-14 |
-| 50wpm #morsecode #hamradio | Forrest (KI7QCF) | 166,084 | 2026-12-10 |
-| How to cook chicken 🐔😋🐔🐓gizzard || चिकन पोटा रेसिप... | My kitchen 200 | 165,572 | 2026-12-08 |
-| Kick Start, SOTAとJUNONは歌詞を紛失した。#BEFIRST | NINA_BESTY | 147,138 | 2026-12-10 |
-| Koharu Sato x Sota Oshio swim together 🥰🥰 #anime#s... | Anime crush  | 131,023 | 2026-12-10 |
-| The NanoVNA Game Has Changed FOREVER! (Free Firmwa... | Dude Tested | 123,933 | 2026-12-10 |
-| Жить в РФ уже просто страшно! Путину желаю гнуть с... | sotavision | 121,639 | 2026-12-10 |
-| balance on 2 footballs and football spin.. dada po... | Jota_sujjon | 120,927 | 2026-12-09 |
-| Chiki Pota Bee di Minta Aceng | JAYA LUMAYUNG | 120,606 | 2026-12-10 |
-| 「#うららか」#EXILE #NAOTO さん × SOTA @exileldhofficial @... | Da-iCE | 109,738 | 2026-12-12 |
-| Kaput pota😁 #trendingshorts #searchfeed #youtubesh... | BORN FOR DEVIL gamin | 108,087 | 2026-12-12 |
-| Morse Code Old Key type #morsecode #hamradio #hobb... | The Radio Zoomer | 108,064 | 2026-12-10 |
-| 【解説】またまた銀を捨てました【藤井聡太六冠】 | tamakin将棋実況 | 88,873 | 2026-12-13 |
-| Pota kaha gaya #minivlog #vlog #ytshorts | Rajasthan Wali Dadi | 88,441 | 2026-12-09 |
-| 好きな四字熟語を聞かれて、真顔で「カリスマ」と即答するSOTA【BE:FIRST】 #BEFIRST... | ちとせ【BE:FIRST切り抜き】 | 81,569 | 2026-12-14 |
-| 脚立の上でSHUNTOがグラついた瞬間、0.8秒で助けに飛んでくるSOTA【BE:FIRST】 #B... | ちとせ【BE:FIRST切り抜き】 | 79,811 | 2026-12-12 |
-| POTA POTO TOK MALAH SIDANE TUKU SAMPAH DIANCOKK!!!... | Dimas Zaenal | 63,686 | 2026-12-14 |
-| Harsh bhaiya ne dada ji ka sapna pura kar diya #da... | SHAILESH KOSARKAR  | 62,850 | 2026-12-12 |
-| Qazi Ka Pota Scout Pe Gya Hai 😂 |  #shorts #biggbo... | Being Nazim | 54,278 | 2026-12-14 |
-| Hamar Patari Kamar Dhake Suta Rajau 💥 | Samar Sing... | Dj Ritesh Kushwaha N | 53,439 | 2026-12-09 |
-| Morse Code end of alphabet #hamradio #morsecode #h... | The Radio Zoomer | 48,725 | 2026-12-11 |
+| Chicken Pota Kaleji Recipe Cooking in Village Gran... | Ram Mandi Village Co | 1,240,600 | 2026-12-16 |
+| Claude asked for a $40 radio, just to hear the fer... | Unprompted | 976,262 | 2026-12-20 |
+| Learn Morse Code anywhere with this🤯😍 Can you deco... | nux GADGETS | 421,077 | 2026-12-16 |
+| Easily learn Morse code #morsecode #hobby #hamradi... | The Radio Zoomer | 380,895 | 2026-12-15 |
+| Adam Savage Learns about Faraday Cloth Radio Anten... | Adam Savage’s Tested | 356,364 | 2026-12-18 |
+| Morse Code Alphabet #morsecode #hobby #hamradio | The Radio Zoomer | 356,159 | 2026-12-17 |
+| 「#うららか」#本田響矢 さん × SOTA × YUDAI | Da-iCE | 278,848 | 2026-12-16 |
+| Saas-Sasur ko pota cagiye tha, beta-bahu @HritikCa... | Hritik Cartoon Chann | 272,055 | 2026-12-18 |
+| This suddenly became the best beginner bargain rad... | sn0ren | 271,037 | 2026-12-19 |
+| Day74 #minivlog#  ennaiki aandal amman kolam pota#... | Suganya M | 233,652 | 2026-12-18 |
+| Restaurant me kaun sota hai ♥️ #kktvibes #ytshorts... | KK-T Vibes | 214,622 | 2026-12-20 |
+| Ловим сигналы радиолюбителей | UN7CFI  | 205,887 | 2026-12-20 |
+| Taruhan Gazebo Bambu, yang Rusak Duluan Nyebur Kol... | Pota Ngulik | 199,003 | 2026-12-15 |
+| yesha pota Kishiko na mile | Katha Guru | 169,048 | 2026-12-17 |
+| FANTASTIC BABY with @BEFIRSTofficial #SOTA さん #RYU... | YG KRUNK | 154,694 | 2026-12-19 |
+| sharuvhai ka pota in fewcher part 2 😱😱 | SR GAMING RAJA YT | 145,189 | 2026-12-15 |
+| Masaledar chicken pota kaleji recipe #shorts #ytsh... | Aditi & Hubby Cookin | 125,772 | 2026-12-18 |
+| AISE KAUN SOTA HAI🦮😳| ऐसे कौन सोता है| अजीब वीडियो... | V S INDUSTRIES | 114,697 | 2026-12-15 |
+| Letterman Gets A Radio Lesson From A 6-Year-Old | ... | Letterman | 113,633 | 2026-12-15 |
+| Jokic ve Morant ATILDI! Houston Tehlikede mi?  Ade... | İki Pota Tek Top | 111,297 | 2026-12-17 |
+| Dharm Ji ne kaha tha, “Dada ko apna pota, apne bet... | Dream Vacation vlogs | 108,494 | 2026-12-20 |
+| sota sheru ki daipar #sherubhaiai | RPG Gamer FF | 107,041 | 2026-12-17 |
+| 藤井聡太六冠がまさかの完封負け…？一体何が起こったのか徹底解説！藤井聡太六冠 vs 佐藤天彦九段 | 元奨ヤスのなんでもチャンネル | 96,995 | 2026-12-17 |
+| sota huaa insan pr siran man aagya dusre insan ne ... | crazyboys_76 | 83,403 | 2026-12-15 |
+| Kumbhakarna Sirf Sota Nahi Tha… Aakhiri Din Usne J... | Kush Kreates | 82,752 | 2026-12-17 |
 
 ---
 
@@ -42,14 +42,14 @@ What's trending across amateur radio YouTube in the past 7 days.
 
 Based on search performance this week:
 
-- **POTA/Portable**: ████████████████████ (27 videos)
-- **License/Learning**: ████████████████████ (23 videos)
-- **HF Operating**: ███████████████████ (19 videos)
-- **Antennas**: ████████████████ (16 videos)
-- **Gear Reviews**: ██████████ (10 videos)
-- **Digital Modes**: ███████ (7 videos)
+- **License/Learning**: ████████████████████ (39 videos)
+- **HF Operating**: ████████████████████ (27 videos)
+- **POTA/Portable**: ████████████████████ (24 videos)
+- **Antennas**: ███████████████ (15 videos)
+- **Gear Reviews**: ████████████ (12 videos)
+- **Digital Modes**: ██████████ (10 videos)
 - **QRP**: ███ (3 videos)
-- **Contests**: ██ (2 videos)
+- **Contests**: █ (1 videos)
 
 ---
 

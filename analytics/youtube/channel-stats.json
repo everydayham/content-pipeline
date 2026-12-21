@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-15T09:13:07.290353",
+  "updated": "2026-12-21T20:38:21.758961",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "i_Yblcqbn6jadvDmf7pnOLf1ofc",
+    "etag": "NPm6HS7iqPOEA2ubo3BfTski3g0",
     "id": "UCK3ct4iOm2HqnOiv8sgMHxA",
     "snippet": {
       "title": "Everyday Ham",
@@ -33,16 +33,220 @@
       "country": "US"
     },
     "statistics": {
-      "viewCount": "394378",
-      "subscriberCount": "2800",
+      "viewCount": "422884",
+      "subscriberCount": "3080",
       "hiddenSubscriberCount": false,
-      "videoCount": "190"
+      "videoCount": "193"
     }
   },
   "videos": [
     {
       "kind": "youtube#video",
-      "etag": "-JHXWixjQIRQHeJaPImuIEr8-2A",
+      "etag": "hAhyDzYOZWLNFkbNehUGtpTX77I",
+      "id": "64-6hUTVZ-s",
+      "snippet": {
+        "publishedAt": "2026-12-21T17:00:03Z",
+        "channelId": "UCK3ct4iOm2HqnOiv8sgMHxA",
+        "title": "Yaesu Never Added This: Power and SWR Together on the FT-891",
+        "description": "Your Yaesu FT-891 shows power or SWR. Custom firmware shows both at once when you transmit. Rob Jackson N1RWJ demos it in his browser simulator, an idea from Rodney AE5TX.\n\nFull episode: search Everyday Ham on YouTube or in your podcast app. Not affiliated with Yaesu. Flash at your own risk.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/64-6hUTVZ-s/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/64-6hUTVZ-s/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/64-6hUTVZ-s/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/64-6hUTVZ-s/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/64-6hUTVZ-s/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Everyday Ham",
+        "tags": [
+          "Yaesu FT-891",
+          "FT-891 hacked",
+          "FT-891 custom firmware",
+          "FT-891 firmware",
+          "FT-891 mods",
+          "FT-891 Open Firmware",
+          "FT-891 power and SWR meter",
+          "hacked ham radio",
+          "custom radio firmware",
+          "N1RWJ",
+          "Everyday Ham"
+        ],
+        "categoryId": "28",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Yaesu Never Added This: Power and SWR Together on the FT-891",
+          "description": "Your Yaesu FT-891 shows power or SWR. Custom firmware shows both at once when you transmit. Rob Jackson N1RWJ demos it in his browser simulator, an idea from Rodney AE5TX.\n\nFull episode: search Everyday Ham on YouTube or in your podcast app. Not affiliated with Yaesu. Flash at your own risk."
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "statistics": {
+        "viewCount": "154",
+        "likeCount": "8",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "gvxvpRQlXpIaXM_yws35iQIwuWs",
+      "id": "pZ7R3UhKYZg",
+      "snippet": {
+        "publishedAt": "2026-12-19T18:43:06Z",
+        "channelId": "UCK3ct4iOm2HqnOiv8sgMHxA",
+        "title": "Rory's 2027 Wild Card: Ham2K PoLo Takes Over Contest Logging",
+        "description": "Rory W8KNX's wild card for 2027: Ham2K PoLo becomes the top contest logger in amateur radio. After years of hating every logger he tried, a weekend of CQ World Wide CW on PoLo won him over. Ham2K PoLo is by Sebasti\u00e1n Delmont KI2D. Do you agree? Full episode: search Everyday Ham on YouTube or in your podcast app.\n\n#hamradio #amateurradio #contesting",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pZ7R3UhKYZg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pZ7R3UhKYZg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pZ7R3UhKYZg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pZ7R3UhKYZg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pZ7R3UhKYZg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Everyday Ham",
+        "tags": [
+          "ham radio predictions 2027",
+          "2027 ham radio predictions",
+          "Ham2K PoLo",
+          "ham radio podcast",
+          "Everyday Ham"
+        ],
+        "categoryId": "28",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Rory's 2027 Wild Card: Ham2K PoLo Takes Over Contest Logging",
+          "description": "Rory W8KNX's wild card for 2027: Ham2K PoLo becomes the top contest logger in amateur radio. After years of hating every logger he tried, a weekend of CQ World Wide CW on PoLo won him over. Ham2K PoLo is by Sebasti\u00e1n Delmont KI2D. Do you agree? Full episode: search Everyday Ham on YouTube or in your podcast app.\n\n#hamradio #amateurradio #contesting"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "statistics": {
+        "viewCount": "343",
+        "likeCount": "17",
+        "favoriteCount": "0",
+        "commentCount": "2"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "yBGiTx8_YkS8ImO9DP_PjCnpinw",
+      "id": "YKIxAs_NAbo",
+      "snippet": {
+        "publishedAt": "2026-12-17T14:00:00Z",
+        "channelId": "UCK3ct4iOm2HqnOiv8sgMHxA",
+        "title": "Yaesu FT-891 Hacked: Custom Firmware for the 10 Year Old Rig Yaesu Left Behind",
+        "description": "Custom firmware for the Yaesu FT-891 puts power and SWR on screen at the same time, and that's just one of the mods.\nSee the walkthrough and browse the mods: https://ft891.n1rwj.com/\n\nIn this Everyday Ham Community Spotlight, James K8JKU, Jim N8JRD and Rory W8KNX sit down with Rob Jackson N1RWJ, the software developer behind FT-891 Open Firmware. Rob walks us through the mods, including one-press band changes, extra shortcut keys, live voltage and ATAS-120A tuning, and previews an SWR sweep he is still developing. He shows stock and patched radios side by side in a browser simulator, explains how he used AI and reverse engineering to work out what is going on inside the radio, and tells us why he says to drop the \"vibe\" from vibe coding. We also cover how installation works, what can go wrong, and what FT-891 owners want fixed next. The project builds on the work of Franco Venturi K4VZ, whose flasher and patches helped make it possible.\n\nHave an FT-891? Tell us in the comments what you would fix first.\n\nBefore you flash: this project is not affiliated with Yaesu, and you flash at your own risk. Some mods have only been tested in the simulator, so read the current notes on Rob's site first.\n\nChapters:\n0:00 Rob N1RWJ\n5:01 The firmware craze\n10:27 Why the 891\n13:06 Inside the FT-891\n17:10 Three buttons, six jobs\n22:16 The website and simulator\n24:12 How he took it apart\n29:21 The BAND button fix\n31:04 Picking your mods\n36:27 Side by side, plus voltage\n38:12 The DNR bug\n40:35 Widths and profiles\n44:08 Power and SWR together\n46:25 Flashing it safely\n57:22 Fixing ATAS overshoot\n58:55 Ideas, testing and feedback\n1:01:31 SWR sweep and more\n1:05:50 Thanks, Rob\n\nFT-891 Open Firmware links:\nWalkthrough (no radio or firmware files needed): https://ft891.n1rwj.com/\nBrowse the mods: https://ft891.n1rwj.com/mods.html\nSimulator (use your own December 2022 Yaesu update ZIP): https://ft891.n1rwj.com/simulator.html\nGuides: https://ft891.n1rwj.com/#ecosystem\nSuggest a feature or share feedback: https://ft891.n1rwj.com/#help\nFirmware research and simulator source: https://github.com/rwjblue/ft-891-firmware-study\nPatch source and tests: https://github.com/rwjblue/ft-891-patches\nBuy Rob a coffee: https://buymeacoffee.com/n1rwj\n\nFranco Venturi K4VZ's work:\nFT-891 internals: https://github.com/fventuri/ft891-internals\n891flash: https://github.com/fventuri/891flash\n\nJoin the conversation in the Everyday Ham Discord: https://www.everydayham.com/\n\nDon't miss a single episode! Follow the Everyday Ham Podcast on your favorite podcast platform (Apple Podcasts, Spotify, Overcast, and more) and be sure to subscribe to our YouTube channel.\n\nWebsite: https://www.everydayham.com/\nInstagram: https://www.instagram.com/everydayhampodcast/\n\nShop our gear picks on the Everyday Ham Amazon Storefront:\nhttps://www.amazon.com/shop/everydayham\n\nSave $15 at Radioddity with code EVERYDAYHAM:\nhttps://www.radioddity.com/?ref=EVERYDAYHAM\n\nSave 5% on Redodo LiFePO4 batteries:\nhttps://www.redodopower.com/?ref=pktxjsfd\n\nThe links above are affiliate links. Everyday Ham may earn a commission at no extra cost to you. As an Amazon Associate, Everyday Ham earns from qualifying purchases.\n\n#hamradio #FT891 #vibecoding",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/YKIxAs_NAbo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/YKIxAs_NAbo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/YKIxAs_NAbo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/YKIxAs_NAbo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/YKIxAs_NAbo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "uhd": {
+            "url": "https://i.ytimg.com/vi/YKIxAs_NAbo/uhddefault.jpg",
+            "width": 3840,
+            "height": 2160
+          }
+        },
+        "channelTitle": "Everyday Ham",
+        "tags": [
+          "Yaesu FT-891",
+          "FT-891 hacked",
+          "FT-891 custom firmware",
+          "FT-891 firmware",
+          "FT-891 mods",
+          "FT-891 Open Firmware",
+          "FT-891 firmware update",
+          "unlock FT-891 features",
+          "FT-891 power and SWR meter",
+          "FT-891 voltage display",
+          "FT-891 SWR sweep",
+          "ATAS-120A tuning",
+          "hacked ham radio",
+          "custom radio firmware",
+          "vibe coding",
+          "AI ham radio",
+          "N1RWJ",
+          "Everyday Ham"
+        ],
+        "categoryId": "28",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Yaesu FT-891 Hacked: Custom Firmware for the 10 Year Old Rig Yaesu Left Behind",
+          "description": "Custom firmware for the Yaesu FT-891 puts power and SWR on screen at the same time, and that's just one of the mods.\nSee the walkthrough and browse the mods: https://ft891.n1rwj.com/\n\nIn this Everyday Ham Community Spotlight, James K8JKU, Jim N8JRD and Rory W8KNX sit down with Rob Jackson N1RWJ, the software developer behind FT-891 Open Firmware. Rob walks us through the mods, including one-press band changes, extra shortcut keys, live voltage and ATAS-120A tuning, and previews an SWR sweep he is still developing. He shows stock and patched radios side by side in a browser simulator, explains how he used AI and reverse engineering to work out what is going on inside the radio, and tells us why he says to drop the \"vibe\" from vibe coding. We also cover how installation works, what can go wrong, and what FT-891 owners want fixed next. The project builds on the work of Franco Venturi K4VZ, whose flasher and patches helped make it possible.\n\nHave an FT-891? Tell us in the comments what you would fix first.\n\nBefore you flash: this project is not affiliated with Yaesu, and you flash at your own risk. Some mods have only been tested in the simulator, so read the current notes on Rob's site first.\n\nChapters:\n0:00 Rob N1RWJ\n5:01 The firmware craze\n10:27 Why the 891\n13:06 Inside the FT-891\n17:10 Three buttons, six jobs\n22:16 The website and simulator\n24:12 How he took it apart\n29:21 The BAND button fix\n31:04 Picking your mods\n36:27 Side by side, plus voltage\n38:12 The DNR bug\n40:35 Widths and profiles\n44:08 Power and SWR together\n46:25 Flashing it safely\n57:22 Fixing ATAS overshoot\n58:55 Ideas, testing and feedback\n1:01:31 SWR sweep and more\n1:05:50 Thanks, Rob\n\nFT-891 Open Firmware links:\nWalkthrough (no radio or firmware files needed): https://ft891.n1rwj.com/\nBrowse the mods: https://ft891.n1rwj.com/mods.html\nSimulator (use your own December 2022 Yaesu update ZIP): https://ft891.n1rwj.com/simulator.html\nGuides: https://ft891.n1rwj.com/#ecosystem\nSuggest a feature or share feedback: https://ft891.n1rwj.com/#help\nFirmware research and simulator source: https://github.com/rwjblue/ft-891-firmware-study\nPatch source and tests: https://github.com/rwjblue/ft-891-patches\nBuy Rob a coffee: https://buymeacoffee.com/n1rwj\n\nFranco Venturi K4VZ's work:\nFT-891 internals: https://github.com/fventuri/ft891-internals\n891flash: https://github.com/fventuri/891flash\n\nJoin the conversation in the Everyday Ham Discord: https://www.everydayham.com/\n\nDon't miss a single episode! Follow the Everyday Ham Podcast on your favorite podcast platform (Apple Podcasts, Spotify, Overcast, and more) and be sure to subscribe to our YouTube channel.\n\nWebsite: https://www.everydayham.com/\nInstagram: https://www.instagram.com/everydayhampodcast/\n\nShop our gear picks on the Everyday Ham Amazon Storefront:\nhttps://www.amazon.com/shop/everydayham\n\nSave $15 at Radioddity with code EVERYDAYHAM:\nhttps://www.radioddity.com/?ref=EVERYDAYHAM\n\nSave 5% on Redodo LiFePO4 batteries:\nhttps://www.redodopower.com/?ref=pktxjsfd\n\nThe links above are affiliate links. Everyday Ham may earn a commission at no extra cost to you. As an Amazon Associate, Everyday Ham earns from qualifying purchases.\n\n#hamradio #FT891 #vibecoding"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "statistics": {
+        "viewCount": "23249",
+        "likeCount": "526",
+        "favoriteCount": "0",
+        "commentCount": "70"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "gGu4n7ta7Ghq6e7xN3aLuadaUUk",
       "id": "eWnHKfOV3Aw",
       "snippet": {
         "publishedAt": "2026-12-10T14:00:23Z",
@@ -111,15 +315,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1737",
-        "likeCount": "36",
+        "viewCount": "2010",
+        "likeCount": "47",
         "favoriteCount": "0",
-        "commentCount": "5"
+        "commentCount": "6"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "6fVu84p3jPjJBuYgs1rCeC9L66w",
+      "etag": "SOK4n9VvDMzQUBPgDt08sNtrbAc",
       "id": "kcL0I6lRPfM",
       "snippet": {
         "publishedAt": "2026-12-08T17:55:52Z",
@@ -183,15 +387,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "992",
-        "likeCount": "35",
+        "viewCount": "1062",
+        "likeCount": "36",
         "favoriteCount": "0",
         "commentCount": "1"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "vATHxle1sr1-Hau5VtfMPPdf0Gc",
+      "etag": "3lKdLQokoZHrIqYqegChpsJ7Gu8",
       "id": "nyqE_aN9RJI",
       "snippet": {
         "publishedAt": "2026-12-03T16:11:51Z",
@@ -255,15 +459,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2490",
-        "likeCount": "64",
+        "viewCount": "2629",
+        "likeCount": "66",
         "favoriteCount": "0",
         "commentCount": "21"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "ctM48WKMv3qiqjEZqlmQAc-43FA",
+      "etag": "ZMgWwuW5hpuZdiA2N1sx2V9OOF0",
       "id": "810NZu3qTNA",
       "snippet": {
         "publishedAt": "2026-12-03T14:52:07Z",
@@ -332,15 +536,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2146",
-        "likeCount": "32",
+        "viewCount": "2248",
+        "likeCount": "35",
         "favoriteCount": "0",
         "commentCount": "9"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "tXEIcilZuON2f5jhzjmveK90HRs",
+      "etag": "d1tGM_S6cbf0b_Hdn8A3boglI9k",
       "id": "zPF5xul_Tyc",
       "snippet": {
         "publishedAt": "2026-11-28T02:53:04Z",
@@ -404,7 +608,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2494",
+        "viewCount": "2594",
         "likeCount": "59",
         "favoriteCount": "0",
         "commentCount": "6"
@@ -412,7 +616,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "VI2cyOjrxFiiyrEIC4FJt6sRbj4",
+      "etag": "JldPmU7n3EQyv79hoamhLvtVOz4",
       "id": "ZDMf0apdTXw",
       "snippet": {
         "publishedAt": "2026-11-20T21:19:26Z",
@@ -476,7 +680,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "18102",
+        "viewCount": "18219",
         "likeCount": "211",
         "favoriteCount": "0",
         "commentCount": "25"
@@ -484,7 +688,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "KA1AT4y5mETpVP4J7Hgwjj3KnN8",
+      "etag": "YqQP4I8P38iz6J_3_faVLI76LpE",
       "id": "-YIabHNhRkg",
       "snippet": {
         "publishedAt": "2026-11-20T20:25:53Z",
@@ -547,15 +751,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "9136",
-        "likeCount": "204",
+        "viewCount": "9643",
+        "likeCount": "210",
         "favoriteCount": "0",
         "commentCount": "64"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "ZX8YxpR7XHlvlwhUKquIZjhA0q4",
+      "etag": "kV504ehTHGSqTc9DATcU0kf4u54",
       "id": "Q282efZmVu8",
       "snippet": {
         "publishedAt": "2026-11-19T13:47:44Z",
@@ -619,15 +823,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "635",
-        "likeCount": "23",
+        "viewCount": "648",
+        "likeCount": "24",
         "favoriteCount": "0",
         "commentCount": "3"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "VKt4V0ws5kJDUe1AU8GLJpixD_g",
+      "etag": "l3WbqliSs_dq_eH44wX23it3cOw",
       "id": "bdy9Dgqr4Uw",
       "snippet": {
         "publishedAt": "2026-11-13T04:25:13Z",
@@ -690,15 +894,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "4543",
-        "likeCount": "73",
+        "viewCount": "4729",
+        "likeCount": "75",
         "favoriteCount": "0",
-        "commentCount": "9"
+        "commentCount": "10"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "MquKLcpDHsO1jhsuzYqSfeOyPrI",
+      "etag": "_q7kniNhqs_r7v_KqXne85kxpi4",
       "id": "kuN7OPls0W0",
       "snippet": {
         "publishedAt": "2026-11-08T17:32:50Z",
@@ -762,15 +966,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "15721",
-        "likeCount": "171",
+        "viewCount": "16001",
+        "likeCount": "174",
         "favoriteCount": "0",
         "commentCount": "50"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "4l2_F3RFGAFjyRXIwmaQasWEQSM",
+      "etag": "sMF9ac-CBN1DJKImWSXQjknlvXc",
       "id": "9WqorzgaswA",
       "snippet": {
         "publishedAt": "2026-11-06T21:40:18Z",
@@ -814,15 +1018,15 @@
         }
       },
       "statistics": {
-        "viewCount": "1761",
-        "likeCount": "15",
+        "viewCount": "1927",
+        "likeCount": "17",
         "favoriteCount": "0",
-        "commentCount": "2"
+        "commentCount": "3"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "J8bPQmXt_Q4tC5A22n-yaA9TzHg",
+      "etag": "jmm-ThDkwMxHSB2ioM_HV9AR4Oo",
       "id": "dekVm9EdtI0",
       "snippet": {
         "publishedAt": "2026-11-06T21:33:29Z",
@@ -866,15 +1070,15 @@
         }
       },
       "statistics": {
-        "viewCount": "121",
-        "likeCount": "5",
+        "viewCount": "127",
+        "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "PpsICrbb5qdI27eigJCX04HkhT4",
+      "etag": "jAe1oGySBW1pMWN8k6vZVIUYBsk",
       "id": "JV4nTSKaWgY",
       "snippet": {
         "publishedAt": "2026-11-06T21:05:02Z",
@@ -938,15 +1142,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "5589",
-        "likeCount": "104",
+        "viewCount": "5781",
+        "likeCount": "105",
         "favoriteCount": "0",
         "commentCount": "21"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "yzRywVlZKEMUFK6fsyMqFLdH63c",
+      "etag": "OKoHr0wlkr6u4B14YQz-Z7VOxhs",
       "id": "DJPUu0-SY4M",
       "snippet": {
         "publishedAt": "2026-11-05T14:19:56Z",
@@ -1015,7 +1219,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "598",
+        "viewCount": "618",
         "likeCount": "17",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -1023,7 +1227,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "93TmSRoE4D7WIfUrLJ4A8A8VPwQ",
+      "etag": "yOn2lY7dZF4spmXry-I9cE19JC4",
       "id": "o3IvIljMYcA",
       "snippet": {
         "publishedAt": "2026-11-05T06:08:50Z",
@@ -1087,15 +1291,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "5203",
-        "likeCount": "107",
+        "viewCount": "5286",
+        "likeCount": "111",
         "favoriteCount": "0",
         "commentCount": "31"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "gFZ2LlsSJacQ_HXjpuou1kWlBhs",
+      "etag": "o_LuRpX1IuM32DgTctI7OhLVy90",
       "id": "N8rCFULRFzM",
       "snippet": {
         "publishedAt": "2026-10-31T15:09:30Z",
@@ -1145,7 +1349,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1694",
+        "viewCount": "1754",
         "likeCount": "24",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -1153,7 +1357,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "4htI31GQyaEYShVTZWl9cYWgg8k",
+      "etag": "DG_L40ZYj8Lavi8tvOAVQSNuf60",
       "id": "FWXNeRnL6io",
       "snippet": {
         "publishedAt": "2026-10-22T12:00:00Z",
@@ -1221,7 +1425,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "692",
+        "viewCount": "708",
         "likeCount": "19",
         "favoriteCount": "0",
         "commentCount": "3"
@@ -1229,7 +1433,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "uyNCqn7V1oHIUBfgT7o0IsHUsMQ",
+      "etag": "I_GF3CWqDD9NZ-n0fUu1py1cRr4",
       "id": "DaEXp29dhIk",
       "snippet": {
         "publishedAt": "2026-10-13T14:07:46Z",
@@ -1292,7 +1496,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "309",
+        "viewCount": "311",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1300,7 +1504,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "lVccKbJF_W2i4UbqwZlFemhZvko",
+      "etag": "J7Vt8ZBMPpXksxx_JFfcvFyvgG4",
       "id": "OlH42F5vAHw",
       "snippet": {
         "publishedAt": "2026-10-12T19:23:17Z",
@@ -1344,15 +1548,15 @@
         }
       },
       "statistics": {
-        "viewCount": "264",
-        "likeCount": "3",
+        "viewCount": "269",
+        "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "7b-H9ujxeYG_j_ukfPcIsRGl21E",
+      "etag": "6LrfC4_F-Uumyhm9p3YinpE4uO0",
       "id": "MhjirNwRR7A",
       "snippet": {
         "publishedAt": "2026-10-08T11:45:37Z",
@@ -1416,7 +1620,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1397",
+        "viewCount": "1419",
         "likeCount": "40",
         "favoriteCount": "0",
         "commentCount": "9"
@@ -1424,7 +1628,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "KXVNPR_Dx0sqUehTZ0Qd1z0IVlg",
+      "etag": "bHDXJwASl-zxFRZdb_xt488YNzA",
       "id": "h8PsigNNfuk",
       "snippet": {
         "publishedAt": "2026-10-06T12:00:09Z",
@@ -1488,7 +1692,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1178",
+        "viewCount": "1188",
         "likeCount": "31",
         "favoriteCount": "0",
         "commentCount": "10"
@@ -1496,7 +1700,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Fsw35D5uFaoDq6lsjzdqFPf8hB0",
+      "etag": "sSv2hql_i8fk2owDEIuvslya5mw",
       "id": "jn6-BdDVQzI",
       "snippet": {
         "publishedAt": "2026-10-01T12:00:04Z",
@@ -1559,15 +1763,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2718",
-        "likeCount": "58",
+        "viewCount": "2729",
+        "likeCount": "59",
         "favoriteCount": "0",
-        "commentCount": "15"
+        "commentCount": "16"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "mFDx4gbbhFoDYdiibg5llrAiCH4",
+      "etag": "ukHIpNT9tLHWjqfpC8_tHqTncHM",
       "id": "cEPpW0aW-W8",
       "snippet": {
         "publishedAt": "2026-09-25T16:59:07Z",
@@ -1612,15 +1816,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1669",
-        "likeCount": "12",
+        "viewCount": "1684",
+        "likeCount": "13",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "5AMyISKBnbo-RD56qq7dNnwvvNc",
+      "etag": "CIVVnujQlIn1Jl8GZ1zaBQydNAU",
       "id": "LwICFz2gx1w",
       "snippet": {
         "publishedAt": "2026-09-25T12:00:12Z",
@@ -1683,7 +1887,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "4148",
+        "viewCount": "4195",
         "likeCount": "67",
         "favoriteCount": "0",
         "commentCount": "11"
@@ -1691,7 +1895,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "jxTM03hTXhgP3LDI6UkCc5g7oPA",
+      "etag": "6NjsBP7iBd-fAdKyAfP0EVkiAZc",
       "id": "9Wk6JWDHHN4",
       "snippet": {
         "publishedAt": "2026-09-10T11:00:02Z",
@@ -1755,7 +1959,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2031",
+        "viewCount": "2058",
         "likeCount": "34",
         "favoriteCount": "0",
         "commentCount": "11"
@@ -1763,7 +1967,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "4v3g3hOFXS3kqAPhIjh6JSyQ1xE",
+      "etag": "url8QoXelQPt40gFnKe1njNpUfk",
       "id": "nDdjONljAqQ",
       "snippet": {
         "publishedAt": "2026-09-05T09:04:34Z",
@@ -1807,15 +2011,15 @@
         }
       },
       "statistics": {
-        "viewCount": "109",
-        "likeCount": "3",
+        "viewCount": "111",
+        "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "1"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "kaKVsktCp11onWOsN7hqUSj7Xhc",
+      "etag": "NYFMm51Hd9fDWOMjnbpiHDljzdc",
       "id": "KRdY1-WOgkY",
       "snippet": {
         "publishedAt": "2026-09-04T01:53:50Z",
@@ -1859,7 +2063,7 @@
         }
       },
       "statistics": {
-        "viewCount": "306",
+        "viewCount": "308",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1867,7 +2071,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "knVG4T07XXE6IgTPJelOTNzhd60",
+      "etag": "n3OnuIfe09ZNAbsb8C4wv-L9MT4",
       "id": "FakqdX9c1ac",
       "snippet": {
         "publishedAt": "2026-09-03T12:00:37Z",
@@ -1932,7 +2136,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "706",
+        "viewCount": "711",
         "likeCount": "27",
         "favoriteCount": "0",
         "commentCount": "6"
@@ -1940,7 +2144,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "k3J5Sy2lYuEHsEngxxZxqiURb_A",
+      "etag": "SkCa2WM2HrpIup8dQ3J-gZ58sts",
       "id": "N9i7XudEuyw",
       "snippet": {
         "publishedAt": "2026-08-31T09:01:52Z",
@@ -1991,15 +2195,15 @@
         }
       },
       "statistics": {
-        "viewCount": "857",
-        "likeCount": "6",
+        "viewCount": "925",
+        "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "v0dyMxuCTWGHYEKUzrtkKseB1ZU",
+      "etag": "rle2VHTgkwLk7eQA47FVfIo32-8",
       "id": "wJ9ApHXBlWE",
       "snippet": {
         "publishedAt": "2026-08-30T01:43:12Z",
@@ -2056,15 +2260,15 @@
         "defaultAudioLanguage": "en"
       },
       "statistics": {
-        "viewCount": "513",
-        "likeCount": "11",
+        "viewCount": "523",
+        "likeCount": "12",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "_FCMSTcexultO-d-GYGaAedYXvo",
+      "etag": "Ycw89Y3ZVzGO5mdJVDQ-W_RWAuY",
       "id": "FGMP-r6Kwq0",
       "snippet": {
         "publishedAt": "2026-08-29T15:00:11Z",
@@ -2127,7 +2331,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "4556",
+        "viewCount": "4571",
         "likeCount": "45",
         "favoriteCount": "0",
         "commentCount": "16"
@@ -2135,7 +2339,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "cnyTpB-PO4TsOdX76mCGG5Td9xU",
+      "etag": "LXoNsSz_RYU4nIJa8RHoyAItOoM",
       "id": "6bfpd7tNemg",
       "snippet": {
         "publishedAt": "2026-08-27T11:18:31Z",
@@ -2203,7 +2407,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1442",
+        "viewCount": "1490",
         "likeCount": "45",
         "favoriteCount": "0",
         "commentCount": "13"
@@ -2211,7 +2415,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "0bauRusng0G6gA_leyX97iW1yiQ",
+      "etag": "8Q1V8Wy46_A94kVElIONP7QOeqA",
       "id": "bi5ceZWvSfg",
       "snippet": {
         "publishedAt": "2026-08-18T15:56:48Z",
@@ -2264,7 +2468,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1363",
+        "viewCount": "1367",
         "likeCount": "17",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2272,7 +2476,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "DdtVhqzQYsIIXvMB3DSxj1184_o",
+      "etag": "IRjncqheJMZ0iQOWAbdmCm9zOdw",
       "id": "nYPSyZzZcDY",
       "snippet": {
         "publishedAt": "2026-08-15T18:28:54Z",
@@ -2334,7 +2538,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "986",
+        "viewCount": "1000",
         "likeCount": "40",
         "favoriteCount": "0",
         "commentCount": "13"
@@ -2342,7 +2546,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "GCRVnH5Dov08U0jmeoiePPcs8Bg",
+      "etag": "YItMOqz6hiNKGaHkD6z0LF-mceY",
       "id": "LEmN65zuSK0",
       "snippet": {
         "publishedAt": "2026-08-14T12:00:12Z",
@@ -2406,7 +2610,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "218",
+        "viewCount": "225",
         "likeCount": "12",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -2414,7 +2618,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "qhNco9p9nvU9wY83Gce-fXrlm30",
+      "etag": "6puB_DaRCGYSJRb2j3MoiGn3Qhw",
       "id": "R1YDR0cqRN8",
       "snippet": {
         "publishedAt": "2026-08-10T12:00:21Z",
@@ -2478,7 +2682,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "458",
+        "viewCount": "471",
         "likeCount": "12",
         "favoriteCount": "0",
         "commentCount": "6"
@@ -2486,7 +2690,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "wey6KqgqtpE8hD44xasZavClkPU",
+      "etag": "o5JYHPgCeHz_FNoPiBaFH2KNsGA",
       "id": "jEMEbgEv1zM",
       "snippet": {
         "publishedAt": "2026-08-08T09:00:16Z",
@@ -2530,7 +2734,7 @@
         }
       },
       "statistics": {
-        "viewCount": "1379",
+        "viewCount": "1380",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -2662,7 +2866,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ayYsF0hGuWhqJjHk7I-Sg3fRP5o",
+      "etag": "_wBCUSYadAaZLbnSo4JYD1MYTeQ",
       "id": "L87ANHho5vQ",
       "snippet": {
         "publishedAt": "2026-07-28T12:15:22Z",
@@ -2706,7 +2910,7 @@
         }
       },
       "statistics": {
-        "viewCount": "234",
+        "viewCount": "236",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2714,7 +2918,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "dli-1pLqPj7qNICQ9OX0LF7KCQg",
+      "etag": "y_cFR8WCfNsiNEj1h13HucatBRs",
       "id": "JivWdc2BbIs",
       "snippet": {
         "publishedAt": "2026-07-28T12:00:32Z",
@@ -2782,15 +2986,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2529",
-        "likeCount": "115",
+        "viewCount": "2574",
+        "likeCount": "117",
         "favoriteCount": "0",
         "commentCount": "18"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "Xc5K0kfTYjPXJX7HnpYQnl1Kn-0",
+      "etag": "t6A3baeC9oWAiIj0UcfXvr5cLuM",
       "id": "SgptaI9RCHE",
       "snippet": {
         "publishedAt": "2026-07-23T12:00:09Z",
@@ -2858,7 +3062,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "399",
+        "viewCount": "403",
         "likeCount": "32",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -2866,7 +3070,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "tiNpdv1FLO3afpFEDjav9bylsko",
+      "etag": "XztHDDODOSy1Wl61pc9t692tnR8",
       "id": "r08dZat4bOU",
       "snippet": {
         "publishedAt": "2026-07-21T22:52:09Z",
@@ -2934,15 +3138,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "5604",
-        "likeCount": "172",
+        "viewCount": "5630",
+        "likeCount": "174",
         "favoriteCount": "0",
         "commentCount": "49"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "lVB8Gr_x7p3wtsyia3eC6HXJFhI",
+      "etag": "wPjakY5TQQ-i0zYQ4bdaAfpLgLo",
       "id": "G9nW8S4y2Xs",
       "snippet": {
         "publishedAt": "2026-07-21T12:00:05Z",
@@ -3004,7 +3208,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "731",
+        "viewCount": "746",
         "likeCount": "29",
         "favoriteCount": "0",
         "commentCount": "8"
@@ -3012,7 +3216,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "vnZcfnghtGQVZcVzYjXiTnXUt88",
+      "etag": "hcqfqvSLHZgufOVeOwHXOQC8uhg",
       "id": "mdOTgixDm6o",
       "snippet": {
         "publishedAt": "2026-07-17T12:00:19Z",
@@ -3081,7 +3285,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "889",
+        "viewCount": "902",
         "likeCount": "33",
         "favoriteCount": "0",
         "commentCount": "7"
@@ -3160,7 +3364,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "JCcgrHDcYQkHyXtC7RITO-FhiRc",
+      "etag": "AsSzjKPfJfoh_l_9STqTVoDVjhA",
       "id": "hu1R7Exlf3w",
       "snippet": {
         "publishedAt": "2026-07-14T12:00:02Z",
@@ -3222,234 +3426,10 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "127",
+        "viewCount": "128",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "2"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "L9ikKdN7Gq8BGwl89izd8ZD2-8o",
-      "id": "m5aILG8IEd0",
-      "snippet": {
-        "publishedAt": "2026-07-09T12:00:38Z",
-        "channelId": "UCK3ct4iOm2HqnOiv8sgMHxA",
-        "title": "How We Made Field Day Our Best One Yet",
-        "description": "We reinvented Field Day as a community open house, and it might be our favorite one yet. Watch the full South Lyon Field Day walkthrough here: https://youtu.be/hcXOOwiPnr0\n\nIn this episode, James (K8JKU), Jim (N8JRD), and Rory (W8KNX) recap a busy July. We chase the 13 Colonies Special Event through a solar storm, dig into Monroe Ham Swap finds, rethink what ARRL Field Day can be, give an honest first look at the Buddipole BuddiHEX hex beam, and preview the Icom ID-5200 versus Kenwood TM-D750A mobile radio showdown.\n\nChapters:\n00:00 Welcome and shack updates\n04:44 Monroe Ham Swap finds\n08:52 Kenwood TH-D75A vs Yaesu VX-6\n10:32 13 Colonies Special Event\n22:30 South Lyon Field Day, reimagined\n29:17 Is Field Day still relevant?\n38:45 Signage and getting newcomers on the air\n48:13 Buddipole BuddiHEX first impressions\n58:35 Icom ID-5200 vs Kenwood TM-D750A\n\nGear and links mentioned:\nBuddipole BuddiHEX hex beam: https://www.buddipole.com/buddihex2.html\nKenwood TH-D75A: https://www.kenwood.com/usa/com/amateur/th-d75a/\n13 Colonies Special Event: https://www.13colonies.us\nK8MRD, \"Is ARRL Field Day Becoming Obsolete?\": https://youtu.be/8Wvy0m1SL5Y\nEveryday Ham Episode 7 (our earlier Field Day conversation): https://www.youtube.com/watch?v=rsKXY9sPL9k\nEveryday Ham Discord (linked on our site): https://www.everydayham.com/\n\nDon't miss a single episode! Follow the Everyday Ham Podcast on your favorite podcast platform (Apple Podcasts, Spotify, Overcast, and more) and be sure to subscribe to our YouTube channel.\n\nWebsite: https://www.everydayham.com/\nInstagram: https://www.instagram.com/everydayhampodcast/\n\n#hamradio #FieldDay #amateurradio #13Colonies #BuddiHEX",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/m5aILG8IEd0/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/m5aILG8IEd0/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/m5aILG8IEd0/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/m5aILG8IEd0/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/m5aILG8IEd0/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Everyday Ham",
-        "tags": [
-          "ham radio",
-          "amateur radio",
-          "Field Day",
-          "ARRL Field Day",
-          "13 Colonies",
-          "13 Colonies special event",
-          "BuddiHEX",
-          "hex beam",
-          "Buddipole",
-          "ham radio antennas",
-          "CW",
-          "Icom ID-5200",
-          "Kenwood TM-D750A",
-          "mobile ham radio",
-          "ham radio club",
-          "Monroe Ham Swap",
-          "Everyday Ham"
-        ],
-        "categoryId": "28",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "How We Made Field Day Our Best One Yet",
-          "description": "We reinvented Field Day as a community open house, and it might be our favorite one yet. Watch the full South Lyon Field Day walkthrough here: https://youtu.be/hcXOOwiPnr0\n\nIn this episode, James (K8JKU), Jim (N8JRD), and Rory (W8KNX) recap a busy July. We chase the 13 Colonies Special Event through a solar storm, dig into Monroe Ham Swap finds, rethink what ARRL Field Day can be, give an honest first look at the Buddipole BuddiHEX hex beam, and preview the Icom ID-5200 versus Kenwood TM-D750A mobile radio showdown.\n\nChapters:\n00:00 Welcome and shack updates\n04:44 Monroe Ham Swap finds\n08:52 Kenwood TH-D75A vs Yaesu VX-6\n10:32 13 Colonies Special Event\n22:30 South Lyon Field Day, reimagined\n29:17 Is Field Day still relevant?\n38:45 Signage and getting newcomers on the air\n48:13 Buddipole BuddiHEX first impressions\n58:35 Icom ID-5200 vs Kenwood TM-D750A\n\nGear and links mentioned:\nBuddipole BuddiHEX hex beam: https://www.buddipole.com/buddihex2.html\nKenwood TH-D75A: https://www.kenwood.com/usa/com/amateur/th-d75a/\n13 Colonies Special Event: https://www.13colonies.us\nK8MRD, \"Is ARRL Field Day Becoming Obsolete?\": https://youtu.be/8Wvy0m1SL5Y\nEveryday Ham Episode 7 (our earlier Field Day conversation): https://www.youtube.com/watch?v=rsKXY9sPL9k\nEveryday Ham Discord (linked on our site): https://www.everydayham.com/\n\nDon't miss a single episode! Follow the Everyday Ham Podcast on your favorite podcast platform (Apple Podcasts, Spotify, Overcast, and more) and be sure to subscribe to our YouTube channel.\n\nWebsite: https://www.everydayham.com/\nInstagram: https://www.instagram.com/everydayhampodcast/\n\n#hamradio #FieldDay #amateurradio #13Colonies #BuddiHEX"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "statistics": {
-        "viewCount": "325",
-        "likeCount": "20",
-        "favoriteCount": "0",
-        "commentCount": "1"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "STmbJfdjW0yXIXR38kXKqV0_YNQ",
-      "id": "ldjar8aKMPM",
-      "snippet": {
-        "publishedAt": "2026-07-04T19:04:00Z",
-        "channelId": "UCK3ct4iOm2HqnOiv8sgMHxA",
-        "title": "Is Parks on the Air Past Its Prime? An Honest Debate",
-        "description": "Has Parks on the Air already peaked? This clip is from Everyday Ham Episode 18. Watch the full episode here: https://youtu.be/xKMKYlSsglY?si=StD8OCJ-iOcVTrw6\n\nJames (K8JKU), Jim (N8JRD), and Rory (W8KNX) tackle the question every activator is quietly asking: is POTA still growing, or has the program hit its plateau? The guys debate whether Parks on the Air is in its twilight or its golden years, why the growth curve is flattening now that most active hams have already tried it, and what the declining solar cycle means for a program built around QRP and portable operating. They also get into why tougher band conditions may push more operators toward CW and FT8, why bringing every tool in the toolbox matters more than ever, and the volunteers and board members working to keep POTA running for the long haul.\n\nParks on the Air is a volunteer-run organization. If you love POTA, consider donating at https://parksontheair.com\n\nWatch the full episode, including our recap of the Third Annual Michigan POTA Meetup at Hartwick Pines State Park: https://youtu.be/xKMKYlSsglY?si=StD8OCJ-iOcVTrw6\n\nDon't miss a single episode! Follow the Everyday Ham Podcast on your favorite podcast platform (Apple Podcasts, Spotify, Overcast, and more) and be sure to subscribe to our YouTube channel.\n\nWebsite: https://www.everydayham.com\nInstagram: https://www.instagram.com/everydayhampodcast/\n\n#hamradio #POTA #parksontheair #amateurradio",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/ldjar8aKMPM/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/ldjar8aKMPM/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/ldjar8aKMPM/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/ldjar8aKMPM/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/ldjar8aKMPM/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Everyday Ham",
-        "tags": [
-          "parks on the air",
-          "POTA",
-          "has pota peaked",
-          "future of pota",
-          "ham radio",
-          "amateur radio",
-          "pota activation",
-          "solar cycle ham radio",
-          "band conditions",
-          "FT8",
-          "CW",
-          "QRP",
-          "portable ham radio",
-          "everyday ham",
-          "ham radio podcast",
-          "pota hunter",
-          "ham radio debate"
-        ],
-        "categoryId": "28",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "Is Parks on the Air Past Its Prime? An Honest Debate",
-          "description": "Has Parks on the Air already peaked? This clip is from Everyday Ham Episode 18. Watch the full episode here: https://youtu.be/xKMKYlSsglY?si=StD8OCJ-iOcVTrw6\n\nJames (K8JKU), Jim (N8JRD), and Rory (W8KNX) tackle the question every activator is quietly asking: is POTA still growing, or has the program hit its plateau? The guys debate whether Parks on the Air is in its twilight or its golden years, why the growth curve is flattening now that most active hams have already tried it, and what the declining solar cycle means for a program built around QRP and portable operating. They also get into why tougher band conditions may push more operators toward CW and FT8, why bringing every tool in the toolbox matters more than ever, and the volunteers and board members working to keep POTA running for the long haul.\n\nParks on the Air is a volunteer-run organization. If you love POTA, consider donating at https://parksontheair.com\n\nWatch the full episode, including our recap of the Third Annual Michigan POTA Meetup at Hartwick Pines State Park: https://youtu.be/xKMKYlSsglY?si=StD8OCJ-iOcVTrw6\n\nDon't miss a single episode! Follow the Everyday Ham Podcast on your favorite podcast platform (Apple Podcasts, Spotify, Overcast, and more) and be sure to subscribe to our YouTube channel.\n\nWebsite: https://www.everydayham.com\nInstagram: https://www.instagram.com/everydayhampodcast/\n\n#hamradio #POTA #parksontheair #amateurradio"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "statistics": {
-        "viewCount": "350",
-        "likeCount": "32",
-        "favoriteCount": "0",
-        "commentCount": "5"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "rqQX6rkNJ4YOSeRtVwiwfg22Lno",
-      "id": "hcXOOwiPnr0",
-      "snippet": {
-        "publishedAt": "2026-07-03T18:47:29Z",
-        "channelId": "UCK3ct4iOm2HqnOiv8sgMHxA",
-        "title": "Field Day 2026 Setup Walkthrough: BuddiHex, BandHopper & Larry the Vertical",
-        "description": "A full walking tour of the South Lyon Area Amateur Radio Club's 2026 Field Day site at the historic Witch's Hat Depot in downtown South Lyon, MI. If you're looking for ideas on how to plan, set up, and run your own Field Day, this one's for you.\n\nWe moved Field Day into town this year and built the whole site from scratch, right across from the brewery. In this tour, James (K8JKU), Jim (N8JRD), and Rory (W8KNX) walk you through every decision behind the South Lyon Area Amateur Radio Club (N8SL) operation, a 3A entry plus a Get On The Air station, so you can borrow what works.\n\nWhat you'll pick up for your own site:\n- How we laid out antennas across a tight in-town lot: the homebrew \"Larry\" 40m vertical, our first hex beam in years (the BuddiHEX), and a Spiderbeam mast stacking the BandHopper 4 on 80m over an Aerial-51 off-center fed dipole\n- A beginner-friendly GOTA setup (Icom IC-7300 + a visible, easy-to-adjust Buddistick) with a homemade exchange cheat sheet and paper logging sheet to get first-timers over mic fright\n- Keeping operators consistent: a matched fleet of Yaesu FTDX10s on N1MM+, networked with a live projector scoreboard so visitors can follow along\n- Cheap, effective site safety and public outreach: caution tape on $2 step-in fence posts, explanatory antenna signs, and a \"What is Field Day?\" welcome booth\n- Small-club realities: crew size, ease-of-setup ratings, and why we finally invested in a directional antenna\n\nChapters:\n00:00 Welcome to Field Day\n00:15 Arriving at The Depot, South Lyon\n01:01 Tour overview: 3A + GOTA\n01:38 The Depot's history\n02:02 The \"Larry\" 40m homebrew vertical\n03:31 The caboose & train museum\n03:50 Welcome tent + GOTA station (IC-7300, Buddistick)\n05:17 GOTA resources: cheat sheet & paper logging\n06:21 Live GOTA contact\n07:11 Education posters & Meet the club\n08:03 The BuddiHEX hex beam\n09:55 Spiderbeam mast: BandHopper 4 (80m) + Aerial-51 OCF dipole\n12:09 Cheap site safety: caution tape & step-in posts\n12:45 \"Bougie\" AC Field Day & under-18 GOTA credits\n13:06 Inside the operation: FTDX10s, N1MM+ & live stats\n14:17 Meet the operators\n15:38 Wrap-up\n\nGear & links mentioned:\n- BuddiHEX hex beam (Buddipole): https://www.buddipole.com/buddihex2.html\n- Buddistick PRO vertical (Buddipole): https://www.buddipole.com/buddistick.html\n- SOTABeams Band Hopper 4 linked dipole: https://www.sotabeams.co.uk/band-hopper-iv-four-band-20m-30m-40m-80m-portable-dipole-antenna-system/\n- Aerial-51 Model 807 off-center fed dipole: https://www.aerial-51.com/model-807-xx/\n- Spiderbeam fiberglass telescoping masts: https://www.spiderbeam.com/index.php?cat=c12_Aluminium+Masts.html\n- Yaesu FTDX10: https://www.yaesu.com/product-detail.aspx?Model=FTDX10&CatName=HF+Transceivers/Amplifiers\n- Icom IC-7300: https://www.icomamerica.com/lineup/products/IC-7300/\n- N1MM+ Logger (free): https://n1mmwp.hamdocs.com/downloads/\n- Step-in fence posts (Tractor Supply, 50-pack): https://www.tractorsupply.com/tsc/product/power-wizard-48-in-electric-fence-step-in-poly-post-black-50-pack-p-1b\n\nDon't miss a single episode! Follow the Everyday Ham Podcast on your favorite podcast platform (Apple Podcasts, Spotify, Overcast, and more) and be sure to subscribe to our YouTube channel.\n\nWebsite: https://www.everydayham.com/\nInstagram: https://www.instagram.com/everydayhampodcast/\n\n#hamradio #FieldDay #amateurradio #POTA #hexbeam",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/hcXOOwiPnr0/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/hcXOOwiPnr0/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/hcXOOwiPnr0/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/hcXOOwiPnr0/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/hcXOOwiPnr0/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "uhd": {
-            "url": "https://i.ytimg.com/vi/hcXOOwiPnr0/uhddefault.jpg",
-            "width": 3840,
-            "height": 2160
-          }
-        },
-        "channelTitle": "Everyday Ham",
-        "tags": [
-          "ham radio",
-          "amateur radio",
-          "Field Day",
-          "ARRL Field Day",
-          "Field Day 2026",
-          "how to set up Field Day",
-          "Field Day setup",
-          "Field Day site tour",
-          "GOTA station",
-          "ham radio for beginners",
-          "South Lyon Area Amateur Radio Club",
-          "N8SL",
-          "hex beam",
-          "BuddiHex",
-          "BandHopper 4",
-          "off center fed dipole",
-          "Yaesu FTDX10",
-          "N1MM",
-          "ham radio antennas",
-          "portable HF setup"
-        ],
-        "categoryId": "28",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "Field Day 2026 Setup Walkthrough: BuddiHex, BandHopper & Larry the Vertical",
-          "description": "A full walking tour of the South Lyon Area Amateur Radio Club's 2026 Field Day site at the historic Witch's Hat Depot in downtown South Lyon, MI. If you're looking for ideas on how to plan, set up, and run your own Field Day, this one's for you.\n\nWe moved Field Day into town this year and built the whole site from scratch, right across from the brewery. In this tour, James (K8JKU), Jim (N8JRD), and Rory (W8KNX) walk you through every decision behind the South Lyon Area Amateur Radio Club (N8SL) operation, a 3A entry plus a Get On The Air station, so you can borrow what works.\n\nWhat you'll pick up for your own site:\n- How we laid out antennas across a tight in-town lot: the homebrew \"Larry\" 40m vertical, our first hex beam in years (the BuddiHEX), and a Spiderbeam mast stacking the BandHopper 4 on 80m over an Aerial-51 off-center fed dipole\n- A beginner-friendly GOTA setup (Icom IC-7300 + a visible, easy-to-adjust Buddistick) with a homemade exchange cheat sheet and paper logging sheet to get first-timers over mic fright\n- Keeping operators consistent: a matched fleet of Yaesu FTDX10s on N1MM+, networked with a live projector scoreboard so visitors can follow along\n- Cheap, effective site safety and public outreach: caution tape on $2 step-in fence posts, explanatory antenna signs, and a \"What is Field Day?\" welcome booth\n- Small-club realities: crew size, ease-of-setup ratings, and why we finally invested in a directional antenna\n\nChapters:\n00:00 Welcome to Field Day\n00:15 Arriving at The Depot, South Lyon\n01:01 Tour overview: 3A + GOTA\n01:38 The Depot's history\n02:02 The \"Larry\" 40m homebrew vertical\n03:31 The caboose & train museum\n03:50 Welcome tent + GOTA station (IC-7300, Buddistick)\n05:17 GOTA resources: cheat sheet & paper logging\n06:21 Live GOTA contact\n07:11 Education posters & Meet the club\n08:03 The BuddiHEX hex beam\n09:55 Spiderbeam mast: BandHopper 4 (80m) + Aerial-51 OCF dipole\n12:09 Cheap site safety: caution tape & step-in posts\n12:45 \"Bougie\" AC Field Day & under-18 GOTA credits\n13:06 Inside the operation: FTDX10s, N1MM+ & live stats\n14:17 Meet the operators\n15:38 Wrap-up\n\nGear & links mentioned:\n- BuddiHEX hex beam (Buddipole): https://www.buddipole.com/buddihex2.html\n- Buddistick PRO vertical (Buddipole): https://www.buddipole.com/buddistick.html\n- SOTABeams Band Hopper 4 linked dipole: https://www.sotabeams.co.uk/band-hopper-iv-four-band-20m-30m-40m-80m-portable-dipole-antenna-system/\n- Aerial-51 Model 807 off-center fed dipole: https://www.aerial-51.com/model-807-xx/\n- Spiderbeam fiberglass telescoping masts: https://www.spiderbeam.com/index.php?cat=c12_Aluminium+Masts.html\n- Yaesu FTDX10: https://www.yaesu.com/product-detail.aspx?Model=FTDX10&CatName=HF+Transceivers/Amplifiers\n- Icom IC-7300: https://www.icomamerica.com/lineup/products/IC-7300/\n- N1MM+ Logger (free): https://n1mmwp.hamdocs.com/downloads/\n- Step-in fence posts (Tractor Supply, 50-pack): https://www.tractorsupply.com/tsc/product/power-wizard-48-in-electric-fence-step-in-poly-post-black-50-pack-p-1b\n\nDon't miss a single episode! Follow the Everyday Ham Podcast on your favorite podcast platform (Apple Podcasts, Spotify, Overcast, and more) and be sure to subscribe to our YouTube channel.\n\nWebsite: https://www.everydayham.com/\nInstagram: https://www.instagram.com/everydayhampodcast/\n\n#hamradio #FieldDay #amateurradio #POTA #hexbeam"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "statistics": {
-        "viewCount": "1058",
-        "likeCount": "62",
-        "favoriteCount": "0",
-        "commentCount": "11"
       }
     }
   ]

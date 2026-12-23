@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 22, 2026
+## December 23, 2026
 
 *Auto-generated from 6 sources*
 
@@ -8,9 +8,9 @@
 ## 📻 Quick Highlights
 
 - **[ARRL Appoints Two New Division Vice Directors](http://www.arrl.org/news/view/arrl-appoints-two-new-division-vice-directors)** (ARRL)
-- **[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)** (QRZ Forums)
+- **[call sign](https://forums.qrz.com/index.php?threads/call-sign.1013185/)** (QRZ Forums)
 - **[Alan Roe’s B-26 Holiday Programmes on Shortwave (Version 4.0)](https://swling.com/blog/2026/12/alan-roes-b-26-holiday-programmes-on-shortwave-version-4-0/)** (SWLing Post)
-- **[Ham Radio Youth Insights—Tips for Logging and Confirming Contacts as a Beginner](https://www.onallbands.com/ham-radio-youth-insights-tips-for-logging-and-confirming-contacts-as-a-beginner/)** (OnAllBands)
+- **[Portable Operating Insights—POTA Activations Above 20 Meters](https://www.onallbands.com/portable-operating-insights-pota-activations-above-20-meters/)** (OnAllBands)
 - **[Top Five K0NR Blog Posts for 2026](https://www.k0nr.com/wordpress/2026/12/top-five-k0nr-blog-posts-for-2026/)** (K0NR)
 
 ---
@@ -36,15 +36,15 @@
 
 ### QRZ Forums
 
+**[call sign](https://forums.qrz.com/index.php?threads/call-sign.1013185/)**
+
+**[Today in Ham Radio: December 23, 2026: 1900: Is It Snowing, Mr. Thiessen?](https://forums.qrz.com/index.php?threads/today-in-ham-radio-december-23-2026-1900-is-it-snowing-mr-thiessen.1013176/)**
+
+**[Playing with AI and Ham Radio](https://forums.qrz.com/index.php?threads/playing-with-ai-and-ham-radio.1012386/)**
+
 **[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)**
 
-**[Santa Claus Returns to Amateur Radio for 21st Annual Santa Net](https://forums.qrz.com/index.php?threads/santa-claus-returns-to-amateur-radio-for-21st-annual-santa-net.1010403/)**
-
-**[Dottie & Dashiell: Under the Tree](https://forums.qrz.com/index.php?threads/dottie-dashiell-under-the-tree.1013095/)**
-
-**[Today in Ham Radio: December 22, 2026: 1911: The Ham Who Listened to the Galaxy](https://forums.qrz.com/index.php?threads/today-in-ham-radio-december-22-2026-1911-the-ham-who-listened-to-the-galaxy.1013086/)**
-
-**[5R8IC, Madagascar](https://forums.qrz.com/index.php?threads/5r8ic-madagascar.898597/)**
+**[Classic Rock and Oldies with Radio Amateurs in mind....W2PHradio.com](https://forums.qrz.com/index.php?threads/classic-rock-and-oldies-with-radio-amateurs-in-mind-w2phradio-com.1011578/)**
 
 ---
 
@@ -69,6 +69,9 @@
 
 ### OnAllBands
 
+**[Portable Operating Insights—POTA Activations Above 20 Meters](https://www.onallbands.com/portable-operating-insights-pota-activations-above-20-meters/)**
+> Hi everyone! This week let’s talk about activating on the higher bands. My default POTA activation usually involves rolling into a park, setting up on 20 or 40 meters, and […] The post Portable Operating Insights—POTA Activations Above 20 Meters appeared first on OnAllBands.
+
 **[Ham Radio Youth Insights—Tips for Logging and Confirming Contacts as a Beginner](https://www.onallbands.com/ham-radio-youth-insights-tips-for-logging-and-confirming-contacts-as-a-beginner/)**
 > As a new ham, figuring out the best way to log contacts and get confirmations for them can be overwhelming, and almost every ham you talk with will tell you […] The post Ham Radio Youth Insights—Tips for Logging and Confirming Contacts as a Beginner appeared first on OnAllBands.
 
@@ -80,9 +83,6 @@
 
 **[HamSCI to Bring Space Science to Communities Nationwide Through NASA Grant](https://www.onallbands.com/hamsci-to-bring-space-science-to-communities-nationwide-through-nasa-grant/)**
 > The Ham Radio Science Citizen Investigation (HamSCI) will take the lead in a significant NASA-funded effort to expand public engagement in space science. Funded through NASA’s Science Activation (SciAct) program […] The post HamSCI to Bring Space Science to Communities Nationwide Through NASA Grant...
-
-**[Ham Radio Holiday Gift Guide 2026 Part 7—Digital Atlas, CW, Antenna Analyzers & More](https://www.onallbands.com/ham-radio-holiday-gift-guide-2026-part-7-digital-atlas-cw-antenna-analyzers-more/)**
-> OnAllBands has reached the seventh and final installment of our 2026 Ham Radio Holiday Gift Guide. If you haven’t finished your amateur radio shopping, there’s still time—and DX Engineering makes […] The post Ham Radio Holiday Gift Guide 2026 Part 7—Digital Atlas, CW, Antenna Analyzers & More...
 
 ---
 
@@ -107,6 +107,9 @@
 
 ### EtherHam
 
+**[Reading AllScan’s Activity Columns: Why “Keyed” Can Say 23 Hours While a Node Is Busy](https://etherham.com/allscan-keyed-column/)**
+> AllScan's new Keyed column said a node had been quiet for 23 hours while I was listening to the ISS on it. The app_rpt source code explains why: Keyed tracks only the node's own receiver. Here's how to tell whether a node is actually busy. Source
+
 **[Recipe: A Private Phone Line Between Two Homes Over Tailscale](https://etherham.com/recipe-a-private-phone-line-between-two-homes-over-tailscale/)**
 > Connect two SIP desk phones in two homes over Tailscale, so that pressing one line button rings the other house directly. You don't need a phone service, a PBX, or a monthly bill, and you don't open any ports to the internet. Source
 
@@ -119,9 +122,6 @@
 **[Linux: One Command — journalctl](https://etherham.com/linux-one-command-journalctl/)**
 > Your node keeps a diary of everything it does. One command lets you read it, and it only looks, so you can't break anything. Source
 
-**[Weekly Report: December 17, 2026](https://etherham.com/weekly-report-december-17-2026/)**
-> The FCC is raising amateur license fees to $45 just as its filing system went down. Also this week: open-source drivers for SDRplay hardware, community firmware for Retevis and Xiegu radios, the M17 2.2.0 spec with a conformance test suite, and quiet band conditions through December 12. Source
-
 ---
 
 ## 💡 Potential Episode Topics
@@ -130,4 +130,4 @@
 
 ---
 
-*Generated: 2026-12-22 17:52 UTC*
+*Generated: 2026-12-23 17:46 UTC*

@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 23, 2026
+## December 24, 2026
 
 *Auto-generated from 6 sources*
 
@@ -7,9 +7,9 @@
 
 ## 📻 Quick Highlights
 
-- **[ARRL Appoints Two New Division Vice Directors](http://www.arrl.org/news/view/arrl-appoints-two-new-division-vice-directors)** (ARRL)
-- **[call sign](https://forums.qrz.com/index.php?threads/call-sign.1013185/)** (QRZ Forums)
-- **[Alan Roe’s B-26 Holiday Programmes on Shortwave (Version 4.0)](https://swling.com/blog/2026/12/alan-roes-b-26-holiday-programmes-on-shortwave-version-4-0/)** (SWLing Post)
+- **[A New General-Class Amateur Radio License Exam Question Pool Takes Effect July 1, 2027](http://www.arrl.org/news/view/a-new-general-class-amateur-radio-license-exam-question-pool-takes-effect-july-1-2027)** (ARRL)
+- **[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)** (QRZ Forums)
+- **[RNEI’s Festive Programming](https://swling.com/blog/2026/12/rneis-festive-programming/)** (SWLing Post)
 - **[Portable Operating Insights—POTA Activations Above 20 Meters](https://www.onallbands.com/portable-operating-insights-pota-activations-above-20-meters/)** (OnAllBands)
 - **[Top Five K0NR Blog Posts for 2026](https://www.k0nr.com/wordpress/2026/12/top-five-k0nr-blog-posts-for-2026/)** (K0NR)
 
@@ -18,6 +18,9 @@
 ## 📰 Full News by Source
 
 ### ARRL
+
+**[A New General-Class Amateur Radio License Exam Question Pool Takes Effect July 1, 2027](http://www.arrl.org/news/view/a-new-general-class-amateur-radio-license-exam-question-pool-takes-effect-july-1-2027)**
+> A New General-Class Amateur Radio License Exam Question Pool Takes Effect July 1, 2027Radio amateurs planning to upgrade to a General-class license should be aware that a revised General-class (Element 3) examination question pool will take effect on July 1, 2027. The current question pool will...
 
 **[ARRL Appoints Two New Division Vice Directors](http://www.arrl.org/news/view/arrl-appoints-two-new-division-vice-directors)**
 > ARRL The National Association for Amateur Radio® has announced the appointment of Randy Thompson, K5ZD, of Belmont, Ohio, as Vice Director for the ARRL Great Lakes Division. The appointment was made by ARRL President Rick Roderick, K5UR, to fill the position because there were no candidates for...
@@ -29,26 +32,29 @@
 
 **[ARRL Seeks Information on Amateur Radio Use of 2390 – 2400 MHz](http://www.arrl.org/news/view/arrl-seeks-information-on-amateur-radio-use-of-2390-2400-mhz)**
 
-**[FCC Cites Pennsylvania Man for Interference to Emergency Services](http://www.arrl.org/news/view/fcc-cites-pennsylvania-man-for-interference-to-emergency-services)**
-> The Federal Communications Commission (FCC) has issued a violation notice to John Martinez of Dormont, Pennsylvania, a Pittsburgh suburb, for allegedly using a Mirkit Baofeng handheld radio to illegally transmit on 453.100 MHz and cause interference to Allegheny County Emergency Services (ACES)....
-
 ---
 
 ### QRZ Forums
 
-**[call sign](https://forums.qrz.com/index.php?threads/call-sign.1013185/)**
-
-**[Today in Ham Radio: December 23, 2026: 1900: Is It Snowing, Mr. Thiessen?](https://forums.qrz.com/index.php?threads/today-in-ham-radio-december-23-2026-1900-is-it-snowing-mr-thiessen.1013176/)**
-
-**[Playing with AI and Ham Radio](https://forums.qrz.com/index.php?threads/playing-with-ai-and-ham-radio.1012386/)**
-
 **[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)**
 
-**[Classic Rock and Oldies with Radio Amateurs in mind....W2PHradio.com](https://forums.qrz.com/index.php?threads/classic-rock-and-oldies-with-radio-amateurs-in-mind-w2phradio-com.1011578/)**
+**[DX-WORLD Weekly Bulletin](https://forums.qrz.com/index.php?threads/dx-world-weekly-bulletin.1013254/)**
+
+**[Icom shows all new IC-7110 that replaces IC-7100!](https://forums.qrz.com/index.php?threads/icom-shows-all-new-ic-7110-that-replaces-ic-7100.1002143/)**
+
+**[7.110 MHz on Christmas Eve](https://forums.qrz.com/index.php?threads/7-110-mhz-on-christmas-eve.1013252/)**
+
+**[Today in Ham Radio: December 24, 2026: 1906: Fessenden's Christmas Eve, As He Told It](https://forums.qrz.com/index.php?threads/today-in-ham-radio-december-24-2026-1906-fessendens-christmas-eve-as-he-told-it.1013245/)**
 
 ---
 
 ### SWLing Post
+
+**[RNEI’s Festive Programming](https://swling.com/blog/2026/12/rneis-festive-programming/)**
+> Many thanks to SWLing Post contributor Roseanna, who lets us know that Radio Northern Europe International (RNEI) has just published its festive season schedule. It’s built around a special Yule Marathon and Yule Show, including a three-hour Christmas Day radio party on medium wave (1467 kHz) with...
+
+**[Major Firmware Update For DEEPELEC DP-666 Radios](https://swling.com/blog/2026/12/major-firmware-update-for-dp-666-radios/)**
+> by Paul Walker News Director/Operations Assistant, Wolf Creek Radio Broadcasting of Laramie, WY This is firmware version 3.0 with some MASSIVE improvements in audio bandwidth, audio capabilities, and more. The radio in the picture is mine, tuned to my favorite station, Radio Nacional de Amazonias...
 
 **[Alan Roe’s B-26 Holiday Programmes on Shortwave (Version 4.0)](https://swling.com/blog/2026/12/alan-roes-b-26-holiday-programmes-on-shortwave-version-4-0/)**
 > Many thanks to SWLing Post contributor Alan Roe, who shares his updated B-26 Holiday Programmes on Shortwave. Alan provides this amazing resource as a free PDF download. Click here to download Holiday Programmes on Shortwave v4.0 (PDF) This will likely be the final update for the season, but if any...
@@ -58,12 +64,6 @@
 
 **[A few Shortwave Stations I Really Miss](https://swling.com/blog/2026/12/a-few-shortwave-stations-i-really-miss/)**
 > by Dan Greenall As 2026 draws to a close, a recent post by Rob Wagner on his Mount Evelyn DX Report got me thinking about stations from years gone by that I really miss hearing on shortwave. Sure, after 57 years of listening, there are lots more, but I’ve picked out a few here that […]
-
-**[Radio Waves: Self-Fulfilling Prophecy, AI Decoding Doomsday Radio, BBCWS 2027 Priorities, and Tesla Invented Radio, Not Marconi](https://swling.com/blog/2026/12/radio-waves-self-fulfilling-prophecy-ai-decoding-doomsday-radio-bbcws-2027-priorities-and-tesla-invented-radio-not-marconi/)**
-> Radio Waves: Stories Making Waves in the World of Radio Welcome to the SWLing Post’s Radio Waves, a collection of links to interesting stories making waves in the world of radio. Enjoy! Many thanks to SWLing Post contributors Richard Cuff, Paul Jamet, and Dennis Dura for the following tips: Is...
-
-**[Cosmic Carols: The Shed FM Christmas Special Returns on December 21, 2026!](https://swling.com/blog/2026/12/cosmic-carols-the-shed-fm-christmas-special-returns-on-december-21-2026/)**
-> Many thanks to SWling Post contributor Diego, who shares the following announcement: The Narrator, Boiler Man, Higgs Boson, Shed Dweller, and The Bard are back for another edition of Shed FM Worldwide, your programme of cosmic exploration through space and time, broadcasting now on shortwave too...
 
 ---
 
@@ -107,6 +107,9 @@
 
 ### EtherHam
 
+**[Weekly Report: December 24, 2026](https://etherham.com/weekly-report-december-24-2026/)**
+> The FCC is raising amateur license fees to $45 just as its filing system went down. Also this week: open-source drivers for SDRplay hardware, community firmware for Retevis and Xiegu radios, the M17 2.2.0 spec with a conformance test suite, and quiet band conditions through December 12. Source
+
 **[Reading AllScan’s Activity Columns: Why “Keyed” Can Say 23 Hours While a Node Is Busy](https://etherham.com/allscan-keyed-column/)**
 > AllScan's new Keyed column said a node had been quiet for 23 hours while I was listening to the ISS on it. The app_rpt source code explains why: Keyed tracks only the node's own receiver. Here's how to tell whether a node is actually busy. Source
 
@@ -119,9 +122,6 @@
 **[Building a Private Line Off the Ham Network](https://etherham.com/building-a-private-line-off-the-ham-network/)**
 > My daughter isn't a ham, so she can't use my Hams Over IP or AmateurWire lines to call between the lake house and Portland. I built a private line between our two SIP phones two ways, a direct line over Tailscale and a small Asterisk PBX, and compared them with the hosted service I use at work for...
 
-**[Linux: One Command — journalctl](https://etherham.com/linux-one-command-journalctl/)**
-> Your node keeps a diary of everything it does. One command lets you read it, and it only looks, so you can't break anything. Source
-
 ---
 
 ## 💡 Potential Episode Topics
@@ -130,4 +130,4 @@
 
 ---
 
-*Generated: 2026-12-23 17:46 UTC*
+*Generated: 2026-12-24 17:34 UTC*

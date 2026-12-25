@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 24, 2026
+## December 25, 2026
 
 *Auto-generated from 6 sources*
 
@@ -8,7 +8,7 @@
 ## 📻 Quick Highlights
 
 - **[A New General-Class Amateur Radio License Exam Question Pool Takes Effect July 1, 2027](http://www.arrl.org/news/view/a-new-general-class-amateur-radio-license-exam-question-pool-takes-effect-july-1-2027)** (ARRL)
-- **[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)** (QRZ Forums)
+- **[DXLook Returns as a Propagation Planning Tool for Winter Field Day 2027](https://forums.qrz.com/index.php?threads/dxlook-returns-as-a-propagation-planning-tool-for-winter-field-day-2027.1013243/)** (QRZ Forums)
 - **[RNEI’s Festive Programming](https://swling.com/blog/2026/12/rneis-festive-programming/)** (SWLing Post)
 - **[Portable Operating Insights—POTA Activations Above 20 Meters](https://www.onallbands.com/portable-operating-insights-pota-activations-above-20-meters/)** (OnAllBands)
 - **[Top Five K0NR Blog Posts for 2026](https://www.k0nr.com/wordpress/2026/12/top-five-k0nr-blog-posts-for-2026/)** (K0NR)
@@ -36,15 +36,15 @@
 
 ### QRZ Forums
 
-**[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)**
+**[DXLook Returns as a Propagation Planning Tool for Winter Field Day 2027](https://forums.qrz.com/index.php?threads/dxlook-returns-as-a-propagation-planning-tool-for-winter-field-day-2027.1013243/)**
 
-**[DX-WORLD Weekly Bulletin](https://forums.qrz.com/index.php?threads/dx-world-weekly-bulletin.1013254/)**
+**[W6RGG Bob Vallio](https://forums.qrz.com/index.php?threads/w6rgg-bob-vallio.1013314/)**
+
+**[6O6X, Somalia](https://forums.qrz.com/index.php?threads/6o6x-somalia.990797/)**
 
 **[Icom shows all new IC-7110 that replaces IC-7100!](https://forums.qrz.com/index.php?threads/icom-shows-all-new-ic-7110-that-replaces-ic-7100.1002143/)**
 
-**[7.110 MHz on Christmas Eve](https://forums.qrz.com/index.php?threads/7-110-mhz-on-christmas-eve.1013252/)**
-
-**[Today in Ham Radio: December 24, 2026: 1906: Fessenden's Christmas Eve, As He Told It](https://forums.qrz.com/index.php?threads/today-in-ham-radio-december-24-2026-1906-fessendens-christmas-eve-as-he-told-it.1013245/)**
+**[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)**
 
 ---
 
@@ -107,8 +107,11 @@
 
 ### EtherHam
 
+**[ISS Spacewalk Summary, December 24, 2026](https://etherham.com/iss-spacewalk-summary-december-24-2026/)**
+> On Christmas Eve, I listened over AllStar as two astronauts spent about three hours fighting one stuck clamp outside the International Space Station. My transcription node captured 1,618 transmissions. Here's what happened, how I recorded it, and what hams can learn from the way those crews talk to...
+
 **[Weekly Report: December 24, 2026](https://etherham.com/weekly-report-december-24-2026/)**
-> The FCC is raising amateur license fees to $45 just as its filing system went down. Also this week: open-source drivers for SDRplay hardware, community firmware for Retevis and Xiegu radios, the M17 2.2.0 spec with a conformance test suite, and quiet band conditions through December 12. Source
+> FreeDV 3.0 arrives, Cygnet makes it easier to put M17 on the air, and Winlink gets new modem choices. Plus NanoVNA tools, an OpenWrt security fix worth installing, band conditions, digital radio news, and the Groups.io digest. Source
 
 **[Reading AllScan’s Activity Columns: Why “Keyed” Can Say 23 Hours While a Node Is Busy](https://etherham.com/allscan-keyed-column/)**
 > AllScan's new Keyed column said a node had been quiet for 23 hours while I was listening to the ISS on it. The app_rpt source code explains why: Keyed tracks only the node's own receiver. Here's how to tell whether a node is actually busy. Source
@@ -119,9 +122,6 @@
 **[Recipe: A Small Private Phone System with Asterisk](https://etherham.com/recipe-a-small-private-phone-system-with-asterisk/)**
 > Build a small phone system of your own with Asterisk in a Proxmox container: two desk phones with their own extensions, voicemail, and an echo test, all running on hardware you control. No outside phone line, no monthly bill, and nothing exposed to the internet. Source
 
-**[Building a Private Line Off the Ham Network](https://etherham.com/building-a-private-line-off-the-ham-network/)**
-> My daughter isn't a ham, so she can't use my Hams Over IP or AmateurWire lines to call between the lake house and Portland. I built a private line between our two SIP phones two ways, a direct line over Tailscale and a small Asterisk PBX, and compared them with the hosted service I use at work for...
-
 ---
 
 ## 💡 Potential Episode Topics
@@ -130,4 +130,4 @@
 
 ---
 
-*Generated: 2026-12-24 17:34 UTC*
+*Generated: 2026-12-25 17:30 UTC*

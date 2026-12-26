@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 25, 2026
+## December 26, 2026
 
 *Auto-generated from 6 sources*
 
@@ -8,7 +8,7 @@
 ## 📻 Quick Highlights
 
 - **[A New General-Class Amateur Radio License Exam Question Pool Takes Effect July 1, 2027](http://www.arrl.org/news/view/a-new-general-class-amateur-radio-license-exam-question-pool-takes-effect-july-1-2027)** (ARRL)
-- **[DXLook Returns as a Propagation Planning Tool for Winter Field Day 2027](https://forums.qrz.com/index.php?threads/dxlook-returns-as-a-propagation-planning-tool-for-winter-field-day-2027.1013243/)** (QRZ Forums)
+- **[Icom IC-7110: Beyond the unboxing & real world use](https://forums.qrz.com/index.php?threads/icom-ic-7110-beyond-the-unboxing-real-world-use.1013050/)** (QRZ Forums)
 - **[RNEI’s Festive Programming](https://swling.com/blog/2026/12/rneis-festive-programming/)** (SWLing Post)
 - **[Portable Operating Insights—POTA Activations Above 20 Meters](https://www.onallbands.com/portable-operating-insights-pota-activations-above-20-meters/)** (OnAllBands)
 - **[Top Five K0NR Blog Posts for 2026](https://www.k0nr.com/wordpress/2026/12/top-five-k0nr-blog-posts-for-2026/)** (K0NR)
@@ -36,15 +36,15 @@
 
 ### QRZ Forums
 
-**[DXLook Returns as a Propagation Planning Tool for Winter Field Day 2027](https://forums.qrz.com/index.php?threads/dxlook-returns-as-a-propagation-planning-tool-for-winter-field-day-2027.1013243/)**
+**[Icom IC-7110: Beyond the unboxing & real world use](https://forums.qrz.com/index.php?threads/icom-ic-7110-beyond-the-unboxing-real-world-use.1013050/)**
+
+**[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)**
+
+**[A Common Frequency - Ham Radio Documentary](https://forums.qrz.com/index.php?threads/a-common-frequency-ham-radio-documentary.1013345/)**
+
+**[SM5BSZ Leif SK](https://forums.qrz.com/index.php?threads/sm5bsz-leif-sk.1013233/)**
 
 **[W6RGG Bob Vallio](https://forums.qrz.com/index.php?threads/w6rgg-bob-vallio.1013314/)**
-
-**[6O6X, Somalia](https://forums.qrz.com/index.php?threads/6o6x-somalia.990797/)**
-
-**[Icom shows all new IC-7110 that replaces IC-7100!](https://forums.qrz.com/index.php?threads/icom-shows-all-new-ic-7110-that-replaces-ic-7100.1002143/)**
-
-**[8th Annual 12 Days of Christmas is less than a month away!](https://forums.qrz.com/index.php?threads/8th-annual-12-days-of-christmas-is-less-than-a-month-away.1009820/)**
 
 ---
 
@@ -130,4 +130,4 @@
 
 ---
 
-*Generated: 2026-12-25 17:30 UTC*
+*Generated: 2026-12-26 16:47 UTC*

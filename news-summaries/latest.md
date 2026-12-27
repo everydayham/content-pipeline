@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 26, 2026
+## December 27, 2026
 
 *Auto-generated from 6 sources*
 
@@ -8,7 +8,7 @@
 ## 📻 Quick Highlights
 
 - **[A New General-Class Amateur Radio License Exam Question Pool Takes Effect July 1, 2027](http://www.arrl.org/news/view/a-new-general-class-amateur-radio-license-exam-question-pool-takes-effect-july-1-2027)** (ARRL)
-- **[Icom IC-7110: Beyond the unboxing & real world use](https://forums.qrz.com/index.php?threads/icom-ic-7110-beyond-the-unboxing-real-world-use.1013050/)** (QRZ Forums)
+- **[VU4DX Andaman y Nicobar Is.](https://forums.qrz.com/index.php?threads/vu4dx-andaman-y-nicobar-is.1010167/)** (QRZ Forums)
 - **[RNEI’s Festive Programming](https://swling.com/blog/2026/12/rneis-festive-programming/)** (SWLing Post)
 - **[Portable Operating Insights—POTA Activations Above 20 Meters](https://www.onallbands.com/portable-operating-insights-pota-activations-above-20-meters/)** (OnAllBands)
 - **[Top Five K0NR Blog Posts for 2026](https://www.k0nr.com/wordpress/2026/12/top-five-k0nr-blog-posts-for-2026/)** (K0NR)
@@ -36,15 +36,15 @@
 
 ### QRZ Forums
 
-**[Icom IC-7110: Beyond the unboxing & real world use](https://forums.qrz.com/index.php?threads/icom-ic-7110-beyond-the-unboxing-real-world-use.1013050/)**
+**[VU4DX Andaman y Nicobar Is.](https://forums.qrz.com/index.php?threads/vu4dx-andaman-y-nicobar-is.1010167/)**
+
+**[IZ0ANF Emanuele SK](https://forums.qrz.com/index.php?threads/iz0anf-emanuele-sk.1013428/)**
 
 **[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)**
 
-**[A Common Frequency - Ham Radio Documentary](https://forums.qrz.com/index.php?threads/a-common-frequency-ham-radio-documentary.1013345/)**
+**[Peter I Island 2027](https://forums.qrz.com/index.php?threads/peter-i-island-2027.916241/)**
 
-**[SM5BSZ Leif SK](https://forums.qrz.com/index.php?threads/sm5bsz-leif-sk.1013233/)**
-
-**[W6RGG Bob Vallio](https://forums.qrz.com/index.php?threads/w6rgg-bob-vallio.1013314/)**
+**[9T0ZM – Democratic Republic of the Congo](https://forums.qrz.com/index.php?threads/9t0zm-%E2%80%93-democratic-republic-of-the-congo.1013424/)**
 
 ---
 
@@ -107,6 +107,9 @@
 
 ### EtherHam
 
+**[Why a Private Node? Because You Need a Switch](https://etherham.com/why-a-private-node-because-you-need-a-switch/)**
+> I had a working phone link to my AllStar node, and I broke it by turning off something I didn't understand. Here's why a private node matters: it's the switch that lets you, as the control operator, disconnect the phone without disrupting your node. Source
+
 **[ISS Spacewalk Summary, December 24, 2026](https://etherham.com/iss-spacewalk-summary-december-24-2026/)**
 > On Christmas Eve, I listened over AllStar as two astronauts spent about three hours fighting one stuck clamp outside the International Space Station. My transcription node captured 1,618 transmissions. Here's what happened, how I recorded it, and what hams can learn from the way those crews talk to...
 
@@ -119,9 +122,6 @@
 **[Recipe: A Private Phone Line Between Two Homes Over Tailscale](https://etherham.com/recipe-a-private-phone-line-between-two-homes-over-tailscale/)**
 > Connect two SIP desk phones in two homes over Tailscale, so that pressing one line button rings the other house directly. You don't need a phone service, a PBX, or a monthly bill, and you don't open any ports to the internet. Source
 
-**[Recipe: A Small Private Phone System with Asterisk](https://etherham.com/recipe-a-small-private-phone-system-with-asterisk/)**
-> Build a small phone system of your own with Asterisk in a Proxmox container: two desk phones with their own extensions, voicemail, and an echo test, all running on hardware you control. No outside phone line, no monthly bill, and nothing exposed to the internet. Source
-
 ---
 
 ## 💡 Potential Episode Topics
@@ -130,4 +130,4 @@
 
 ---
 
-*Generated: 2026-12-26 16:47 UTC*
+*Generated: 2026-12-27 17:17 UTC*

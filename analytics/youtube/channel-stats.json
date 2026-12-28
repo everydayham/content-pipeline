@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-21T20:38:21.758961",
+  "updated": "2026-12-28T21:51:08.735621",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "NPm6HS7iqPOEA2ubo3BfTski3g0",
+    "etag": "Acz79sEHwg4MtTKvVV6BAJim0Ug",
     "id": "UCK3ct4iOm2HqnOiv8sgMHxA",
     "snippet": {
       "title": "Everyday Ham",
@@ -33,16 +33,140 @@
       "country": "US"
     },
     "statistics": {
-      "viewCount": "422884",
-      "subscriberCount": "3080",
+      "viewCount": "433123",
+      "subscriberCount": "3100",
       "hiddenSubscriberCount": false,
-      "videoCount": "193"
+      "videoCount": "194"
     }
   },
   "videos": [
     {
       "kind": "youtube#video",
-      "etag": "hAhyDzYOZWLNFkbNehUGtpTX77I",
+      "etag": "Y65YFvBjjgLjjFoFVdCoBI3qQns",
+      "id": "2M6NMW-MgC4",
+      "snippet": {
+        "publishedAt": "2026-12-28T02:48:52Z",
+        "channelId": "UCK3ct4iOm2HqnOiv8sgMHxA",
+        "title": "First Live of 2027! New Year's Day Ham Radio Hangout",
+        "description": "Happy New Year! This is our first ever live show, and we're keeping it loose. No script and no set topics, just James K8JKU, Jim N8JRD and Rory W8KNX talking ham radio for about an hour.\n\nCome hang out with us. Drop your call sign and QTH in the chat, ask us anything, and tell us what you want to do on the air in 2027.\n\nFind us anywhere:\nWebsite, podcast and Discord: https://www.everydayham.com\nInstagram: https://www.instagram.com/everydayhampodcast\n\nGot a question or a show idea? Email us at CQ@everydayham.com\n\nThe Everyday Ham Crew\n\n#hamradio #amateurradio #everydayham",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/2M6NMW-MgC4/default.jpg?v=6b31ce16",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/2M6NMW-MgC4/mqdefault.jpg?v=6b31ce16",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/2M6NMW-MgC4/hqdefault.jpg?v=6b31ce16",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/2M6NMW-MgC4/sddefault.jpg?v=6b31ce16",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/2M6NMW-MgC4/maxresdefault.jpg?v=6b31ce16",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/2M6NMW-MgC4/fhddefault.jpg?v=6b31ce16",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Everyday Ham",
+        "categoryId": "24",
+        "liveBroadcastContent": "upcoming",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "First Live of 2027! New Year's Day Ham Radio Hangout",
+          "description": "Happy New Year! This is our first ever live show, and we're keeping it loose. No script and no set topics, just James K8JKU, Jim N8JRD and Rory W8KNX talking ham radio for about an hour.\n\nCome hang out with us. Drop your call sign and QTH in the chat, ask us anything, and tell us what you want to do on the air in 2027.\n\nFind us anywhere:\nWebsite, podcast and Discord: https://www.everydayham.com\nInstagram: https://www.instagram.com/everydayhampodcast\n\nGot a question or a show idea? Email us at CQ@everydayham.com\n\nThe Everyday Ham Crew\n\n#hamradio #amateurradio #everydayham"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "pQ0jMJNt5Ua9qzwOx1Ecvj7a6rU",
+      "id": "BJiWE3OsbHU",
+      "snippet": {
+        "publishedAt": "2026-12-23T17:00:08Z",
+        "channelId": "UCK3ct4iOm2HqnOiv8sgMHxA",
+        "title": "The FT-891 BAND Button, Fixed",
+        "description": "Stock Yaesu FT-891: press BAND, spin the knob, and beat the 5 second timeout. With custom firmware, one press steps to the next band, and FAST plus BAND goes back down. Shown in Rob Jackson N1RWJ's browser simulator. Band up/down comes from Franco Venturi K4VZ's 891flash work.\n\nFull episode: search Everyday Ham on YouTube or in your podcast app. Not affiliated with Yaesu. Flash at your own risk.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/BJiWE3OsbHU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/BJiWE3OsbHU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/BJiWE3OsbHU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/BJiWE3OsbHU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/BJiWE3OsbHU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Everyday Ham",
+        "tags": [
+          "Yaesu FT-891",
+          "FT-891 hacked",
+          "FT-891 custom firmware",
+          "FT-891 firmware",
+          "FT-891 mods",
+          "FT-891 Open Firmware",
+          "hacked ham radio",
+          "custom radio firmware",
+          "N1RWJ",
+          "K4VZ",
+          "Everyday Ham"
+        ],
+        "categoryId": "28",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "The FT-891 BAND Button, Fixed",
+          "description": "Stock Yaesu FT-891: press BAND, spin the knob, and beat the 5 second timeout. With custom firmware, one press steps to the next band, and FAST plus BAND goes back down. Shown in Rob Jackson N1RWJ's browser simulator. Band up/down comes from Franco Venturi K4VZ's 891flash work.\n\nFull episode: search Everyday Ham on YouTube or in your podcast app. Not affiliated with Yaesu. Flash at your own risk."
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "statistics": {
+        "viewCount": "558",
+        "likeCount": "13",
+        "favoriteCount": "0",
+        "commentCount": "4"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "3h7P26tOPK5w-N51v1JVEAI6mdo",
       "id": "64-6hUTVZ-s",
       "snippet": {
         "publishedAt": "2026-12-21T17:00:03Z",
@@ -100,15 +224,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "154",
-        "likeCount": "8",
+        "viewCount": "1547",
+        "likeCount": "32",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "1"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "gvxvpRQlXpIaXM_yws35iQIwuWs",
+      "etag": "XLMRJCa5I5iUogVDbLhTgIYuB6A",
       "id": "pZ7R3UhKYZg",
       "snippet": {
         "publishedAt": "2026-12-19T18:43:06Z",
@@ -160,15 +284,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "343",
-        "likeCount": "17",
+        "viewCount": "415",
+        "likeCount": "18",
         "favoriteCount": "0",
         "commentCount": "2"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "yBGiTx8_YkS8ImO9DP_PjCnpinw",
+      "etag": "uWAd8dIHfn5k6EvQw1hC5MQJbiE",
       "id": "YKIxAs_NAbo",
       "snippet": {
         "publishedAt": "2026-12-17T14:00:00Z",
@@ -238,15 +362,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "23249",
-        "likeCount": "526",
+        "viewCount": "26500",
+        "likeCount": "560",
         "favoriteCount": "0",
-        "commentCount": "70"
+        "commentCount": "72"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "gGu4n7ta7Ghq6e7xN3aLuadaUUk",
+      "etag": "al159DhWsIy2ZbGAYJyGiju0zIM",
       "id": "eWnHKfOV3Aw",
       "snippet": {
         "publishedAt": "2026-12-10T14:00:23Z",
@@ -315,15 +439,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2010",
-        "likeCount": "47",
+        "viewCount": "2273",
+        "likeCount": "51",
         "favoriteCount": "0",
         "commentCount": "6"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "SOK4n9VvDMzQUBPgDt08sNtrbAc",
+      "etag": "IMEYdJKq8dE5P66So9JtOg9Zg-Q",
       "id": "kcL0I6lRPfM",
       "snippet": {
         "publishedAt": "2026-12-08T17:55:52Z",
@@ -387,15 +511,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1062",
-        "likeCount": "36",
+        "viewCount": "1093",
+        "likeCount": "37",
         "favoriteCount": "0",
         "commentCount": "1"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "3lKdLQokoZHrIqYqegChpsJ7Gu8",
+      "etag": "7mVInZTrI89TVxkt8OTySGLQ1IE",
       "id": "nyqE_aN9RJI",
       "snippet": {
         "publishedAt": "2026-12-03T16:11:51Z",
@@ -459,7 +583,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2629",
+        "viewCount": "2683",
         "likeCount": "66",
         "favoriteCount": "0",
         "commentCount": "21"
@@ -467,7 +591,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ZMgWwuW5hpuZdiA2N1sx2V9OOF0",
+      "etag": "gYxsH6mmUJodB8YLZn2qU8H6-8c",
       "id": "810NZu3qTNA",
       "snippet": {
         "publishedAt": "2026-12-03T14:52:07Z",
@@ -536,7 +660,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2248",
+        "viewCount": "2318",
         "likeCount": "35",
         "favoriteCount": "0",
         "commentCount": "9"
@@ -544,7 +668,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "d1tGM_S6cbf0b_Hdn8A3boglI9k",
+      "etag": "LZhXESQYIhx_Coagpja4IDZkEAE",
       "id": "zPF5xul_Tyc",
       "snippet": {
         "publishedAt": "2026-11-28T02:53:04Z",
@@ -608,7 +732,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2594",
+        "viewCount": "2631",
         "likeCount": "59",
         "favoriteCount": "0",
         "commentCount": "6"
@@ -616,7 +740,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "JldPmU7n3EQyv79hoamhLvtVOz4",
+      "etag": "2XMJQkd1Id4_fbuadQYguC8jUjo",
       "id": "ZDMf0apdTXw",
       "snippet": {
         "publishedAt": "2026-11-20T21:19:26Z",
@@ -680,15 +804,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "18219",
-        "likeCount": "211",
+        "viewCount": "18292",
+        "likeCount": "210",
         "favoriteCount": "0",
         "commentCount": "25"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "YqQP4I8P38iz6J_3_faVLI76LpE",
+      "etag": "sGtVsAXmToW3i7KkVmjGwqKV8lU",
       "id": "-YIabHNhRkg",
       "snippet": {
         "publishedAt": "2026-11-20T20:25:53Z",
@@ -751,7 +875,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "9643",
+        "viewCount": "10073",
         "likeCount": "210",
         "favoriteCount": "0",
         "commentCount": "64"
@@ -759,7 +883,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "kV504ehTHGSqTc9DATcU0kf4u54",
+      "etag": "MWXYLRDPcfwPJ_iW7EZc5W8nvlc",
       "id": "Q282efZmVu8",
       "snippet": {
         "publishedAt": "2026-11-19T13:47:44Z",
@@ -823,7 +947,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "648",
+        "viewCount": "652",
         "likeCount": "24",
         "favoriteCount": "0",
         "commentCount": "3"
@@ -831,7 +955,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "l3WbqliSs_dq_eH44wX23it3cOw",
+      "etag": "UzbrpCyLK_zd7yGOgzAoS36BvtI",
       "id": "bdy9Dgqr4Uw",
       "snippet": {
         "publishedAt": "2026-11-13T04:25:13Z",
@@ -894,15 +1018,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "4729",
-        "likeCount": "75",
+        "viewCount": "4890",
+        "likeCount": "76",
         "favoriteCount": "0",
         "commentCount": "10"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "_q7kniNhqs_r7v_KqXne85kxpi4",
+      "etag": "5yYqSmZAeTeLKx9-DB8-4aFzP-E",
       "id": "kuN7OPls0W0",
       "snippet": {
         "publishedAt": "2026-11-08T17:32:50Z",
@@ -966,15 +1090,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "16001",
-        "likeCount": "174",
+        "viewCount": "16216",
+        "likeCount": "175",
         "favoriteCount": "0",
         "commentCount": "50"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "sMF9ac-CBN1DJKImWSXQjknlvXc",
+      "etag": "NeTVi8t7-KNGU_nTT4F3qIGAHgw",
       "id": "9WqorzgaswA",
       "snippet": {
         "publishedAt": "2026-11-06T21:40:18Z",
@@ -1018,7 +1142,7 @@
         }
       },
       "statistics": {
-        "viewCount": "1927",
+        "viewCount": "2029",
         "likeCount": "17",
         "favoriteCount": "0",
         "commentCount": "3"
@@ -1026,7 +1150,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "jmm-ThDkwMxHSB2ioM_HV9AR4Oo",
+      "etag": "dIygYiz-S2CQ49NlgI6AslnVV-8",
       "id": "dekVm9EdtI0",
       "snippet": {
         "publishedAt": "2026-11-06T21:33:29Z",
@@ -1070,7 +1194,7 @@
         }
       },
       "statistics": {
-        "viewCount": "127",
+        "viewCount": "132",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1078,7 +1202,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "jAe1oGySBW1pMWN8k6vZVIUYBsk",
+      "etag": "f0GanO1ne6MPqsvcmMvi81D6Ey4",
       "id": "JV4nTSKaWgY",
       "snippet": {
         "publishedAt": "2026-11-06T21:05:02Z",
@@ -1142,15 +1266,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "5781",
-        "likeCount": "105",
+        "viewCount": "6008",
+        "likeCount": "108",
         "favoriteCount": "0",
         "commentCount": "21"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "OKoHr0wlkr6u4B14YQz-Z7VOxhs",
+      "etag": "fGzwLOnH4uqn7z0Tw1FVMiE15zw",
       "id": "DJPUu0-SY4M",
       "snippet": {
         "publishedAt": "2026-11-05T14:19:56Z",
@@ -1219,15 +1343,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "618",
-        "likeCount": "17",
+        "viewCount": "631",
+        "likeCount": "18",
         "favoriteCount": "0",
         "commentCount": "1"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "yOn2lY7dZF4spmXry-I9cE19JC4",
+      "etag": "UKbPpqyJwho0BdkGHq-XIxYnodU",
       "id": "o3IvIljMYcA",
       "snippet": {
         "publishedAt": "2026-11-05T06:08:50Z",
@@ -1291,15 +1415,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "5286",
-        "likeCount": "111",
+        "viewCount": "5358",
+        "likeCount": "112",
         "favoriteCount": "0",
         "commentCount": "31"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "o_LuRpX1IuM32DgTctI7OhLVy90",
+      "etag": "wMz7pRCQitnndIVa3DjNtD-DcJs",
       "id": "N8rCFULRFzM",
       "snippet": {
         "publishedAt": "2026-10-31T15:09:30Z",
@@ -1349,7 +1473,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1754",
+        "viewCount": "1832",
         "likeCount": "24",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -1357,7 +1481,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "DG_L40ZYj8Lavi8tvOAVQSNuf60",
+      "etag": "DBUytqJDq6eoaqESY75YTaThS4w",
       "id": "FWXNeRnL6io",
       "snippet": {
         "publishedAt": "2026-10-22T12:00:00Z",
@@ -1425,7 +1549,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "708",
+        "viewCount": "716",
         "likeCount": "19",
         "favoriteCount": "0",
         "commentCount": "3"
@@ -1433,7 +1557,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "I_GF3CWqDD9NZ-n0fUu1py1cRr4",
+      "etag": "Hlymg0wcd2aBA0pXn7FoVK-XTzA",
       "id": "DaEXp29dhIk",
       "snippet": {
         "publishedAt": "2026-10-13T14:07:46Z",
@@ -1496,7 +1620,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "311",
+        "viewCount": "312",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1504,7 +1628,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "J7Vt8ZBMPpXksxx_JFfcvFyvgG4",
+      "etag": "NF_TNstKRwBn6grZdnPw9lYWoTg",
       "id": "OlH42F5vAHw",
       "snippet": {
         "publishedAt": "2026-10-12T19:23:17Z",
@@ -1548,7 +1672,7 @@
         }
       },
       "statistics": {
-        "viewCount": "269",
+        "viewCount": "275",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1556,7 +1680,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "6LrfC4_F-Uumyhm9p3YinpE4uO0",
+      "etag": "akam8WYT1tqv7WFa05D2OLCBeUc",
       "id": "MhjirNwRR7A",
       "snippet": {
         "publishedAt": "2026-10-08T11:45:37Z",
@@ -1620,7 +1744,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1419",
+        "viewCount": "1437",
         "likeCount": "40",
         "favoriteCount": "0",
         "commentCount": "9"
@@ -1628,7 +1752,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "bHDXJwASl-zxFRZdb_xt488YNzA",
+      "etag": "qp-Wz-H79QJeHfp9-ZSfX8ghi38",
       "id": "h8PsigNNfuk",
       "snippet": {
         "publishedAt": "2026-10-06T12:00:09Z",
@@ -1692,7 +1816,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1188",
+        "viewCount": "1190",
         "likeCount": "31",
         "favoriteCount": "0",
         "commentCount": "10"
@@ -1700,7 +1824,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "sSv2hql_i8fk2owDEIuvslya5mw",
+      "etag": "AoVjuv-rGe_8T_5S4Zw0A74kWm0",
       "id": "jn6-BdDVQzI",
       "snippet": {
         "publishedAt": "2026-10-01T12:00:04Z",
@@ -1763,15 +1887,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2729",
-        "likeCount": "59",
+        "viewCount": "2747",
+        "likeCount": "60",
         "favoriteCount": "0",
         "commentCount": "16"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "ukHIpNT9tLHWjqfpC8_tHqTncHM",
+      "etag": "5OOim4Ux-UHe79S9nWuYnosv0n8",
       "id": "cEPpW0aW-W8",
       "snippet": {
         "publishedAt": "2026-09-25T16:59:07Z",
@@ -1816,15 +1940,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1684",
-        "likeCount": "13",
+        "viewCount": "1702",
+        "likeCount": "14",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "CIVVnujQlIn1Jl8GZ1zaBQydNAU",
+      "etag": "EnfzQIYm57OfSxsayKpWjUhhh-0",
       "id": "LwICFz2gx1w",
       "snippet": {
         "publishedAt": "2026-09-25T12:00:12Z",
@@ -1887,7 +2011,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "4195",
+        "viewCount": "4250",
         "likeCount": "67",
         "favoriteCount": "0",
         "commentCount": "11"
@@ -1895,7 +2019,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "6NjsBP7iBd-fAdKyAfP0EVkiAZc",
+      "etag": "mfSnwHyxmYxHW8tGvRorO6hwvDk",
       "id": "9Wk6JWDHHN4",
       "snippet": {
         "publishedAt": "2026-09-10T11:00:02Z",
@@ -1959,15 +2083,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2058",
-        "likeCount": "34",
+        "viewCount": "2094",
+        "likeCount": "36",
         "favoriteCount": "0",
-        "commentCount": "11"
+        "commentCount": "12"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "url8QoXelQPt40gFnKe1njNpUfk",
+      "etag": "CI4w0xnt5qtx5oYvh_Q52ughNiQ",
       "id": "nDdjONljAqQ",
       "snippet": {
         "publishedAt": "2026-09-05T09:04:34Z",
@@ -2011,7 +2135,7 @@
         }
       },
       "statistics": {
-        "viewCount": "111",
+        "viewCount": "115",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -2019,7 +2143,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "NYFMm51Hd9fDWOMjnbpiHDljzdc",
+      "etag": "1MFjsbv6Jrde3n1r_NNX-I9rXnk",
       "id": "KRdY1-WOgkY",
       "snippet": {
         "publishedAt": "2026-09-04T01:53:50Z",
@@ -2063,7 +2187,7 @@
         }
       },
       "statistics": {
-        "viewCount": "308",
+        "viewCount": "312",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2071,7 +2195,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "n3OnuIfe09ZNAbsb8C4wv-L9MT4",
+      "etag": "FugCRSWUjl5yeyBF4koo8a4J8pE",
       "id": "FakqdX9c1ac",
       "snippet": {
         "publishedAt": "2026-09-03T12:00:37Z",
@@ -2136,7 +2260,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "711",
+        "viewCount": "714",
         "likeCount": "27",
         "favoriteCount": "0",
         "commentCount": "6"
@@ -2144,7 +2268,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "SkCa2WM2HrpIup8dQ3J-gZ58sts",
+      "etag": "h6BXKSap8NAlRiETVZZiCjG4tA8",
       "id": "N9i7XudEuyw",
       "snippet": {
         "publishedAt": "2026-08-31T09:01:52Z",
@@ -2195,7 +2319,7 @@
         }
       },
       "statistics": {
-        "viewCount": "925",
+        "viewCount": "1002",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2203,7 +2327,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "rle2VHTgkwLk7eQA47FVfIo32-8",
+      "etag": "JQoznvOs2TAzxHFYsJGV4P0rpOo",
       "id": "wJ9ApHXBlWE",
       "snippet": {
         "publishedAt": "2026-08-30T01:43:12Z",
@@ -2260,7 +2384,7 @@
         "defaultAudioLanguage": "en"
       },
       "statistics": {
-        "viewCount": "523",
+        "viewCount": "536",
         "likeCount": "12",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2268,7 +2392,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Ycw89Y3ZVzGO5mdJVDQ-W_RWAuY",
+      "etag": "NtdFnQKlyBJwV22dOK5RBQsIGvc",
       "id": "FGMP-r6Kwq0",
       "snippet": {
         "publishedAt": "2026-08-29T15:00:11Z",
@@ -2331,7 +2455,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "4571",
+        "viewCount": "4591",
         "likeCount": "45",
         "favoriteCount": "0",
         "commentCount": "16"
@@ -2339,7 +2463,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "LXoNsSz_RYU4nIJa8RHoyAItOoM",
+      "etag": "t-wV3pAgp6KJvO2ewgJ2RwB3c3A",
       "id": "6bfpd7tNemg",
       "snippet": {
         "publishedAt": "2026-08-27T11:18:31Z",
@@ -2407,7 +2531,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1490",
+        "viewCount": "1510",
         "likeCount": "45",
         "favoriteCount": "0",
         "commentCount": "13"
@@ -2415,7 +2539,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "8Q1V8Wy46_A94kVElIONP7QOeqA",
+      "etag": "drSA3X1BjNs5NRnh7biJhDY5E_U",
       "id": "bi5ceZWvSfg",
       "snippet": {
         "publishedAt": "2026-08-18T15:56:48Z",
@@ -2468,7 +2592,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1367",
+        "viewCount": "1373",
         "likeCount": "17",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2476,7 +2600,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "IRjncqheJMZ0iQOWAbdmCm9zOdw",
+      "etag": "IEOnlPpjsVNSy9hwJnBZ-qJkte4",
       "id": "nYPSyZzZcDY",
       "snippet": {
         "publishedAt": "2026-08-15T18:28:54Z",
@@ -2538,7 +2662,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "1000",
+        "viewCount": "1006",
         "likeCount": "40",
         "favoriteCount": "0",
         "commentCount": "13"
@@ -2546,7 +2670,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "YItMOqz6hiNKGaHkD6z0LF-mceY",
+      "etag": "93r7oq2TRKZbX2_tDovRxEKpnZY",
       "id": "LEmN65zuSK0",
       "snippet": {
         "publishedAt": "2026-08-14T12:00:12Z",
@@ -2610,7 +2734,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "225",
+        "viewCount": "234",
         "likeCount": "12",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -2618,7 +2742,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "6puB_DaRCGYSJRb2j3MoiGn3Qhw",
+      "etag": "glyCy5IldRPPZHwaODSzY2BKiEM",
       "id": "R1YDR0cqRN8",
       "snippet": {
         "publishedAt": "2026-08-10T12:00:21Z",
@@ -2682,15 +2806,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "471",
-        "likeCount": "12",
+        "viewCount": "499",
+        "likeCount": "13",
         "favoriteCount": "0",
         "commentCount": "6"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "o5JYHPgCeHz_FNoPiBaFH2KNsGA",
+      "etag": "XLa85LiEerH8IvgWd2g-dJwC370",
       "id": "jEMEbgEv1zM",
       "snippet": {
         "publishedAt": "2026-08-08T09:00:16Z",
@@ -2734,7 +2858,7 @@
         }
       },
       "statistics": {
-        "viewCount": "1380",
+        "viewCount": "1382",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -2742,7 +2866,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ydt9M3B0gSfJViz7Dv0AXzrT_yc",
+      "etag": "cfRmc9FdLDvQzicyGsP_-tSqHk0",
       "id": "VcbRTsjRx28",
       "snippet": {
         "publishedAt": "2026-08-06T12:30:59Z",
@@ -2786,7 +2910,7 @@
         }
       },
       "statistics": {
-        "viewCount": "950",
+        "viewCount": "951",
         "likeCount": "9",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2794,7 +2918,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "YCiVRM-azwSZehZJevKKMpMQZwY",
+      "etag": "R7RLYA9eUevqHW_dYvOKZN7KO94",
       "id": "HhhoVukJI3s",
       "snippet": {
         "publishedAt": "2026-08-06T12:00:31Z",
@@ -2858,7 +2982,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "325",
+        "viewCount": "327",
         "likeCount": "19",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -2866,7 +2990,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "_wBCUSYadAaZLbnSo4JYD1MYTeQ",
+      "etag": "XaYh4yJQ6IUpPS3Kquk3K0oqNHg",
       "id": "L87ANHho5vQ",
       "snippet": {
         "publishedAt": "2026-07-28T12:15:22Z",
@@ -2910,15 +3034,15 @@
         }
       },
       "statistics": {
-        "viewCount": "236",
-        "likeCount": "6",
+        "viewCount": "241",
+        "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "y_cFR8WCfNsiNEj1h13HucatBRs",
+      "etag": "boybsZMtQwIcSbxE6niK_gbnqPQ",
       "id": "JivWdc2BbIs",
       "snippet": {
         "publishedAt": "2026-07-28T12:00:32Z",
@@ -2986,15 +3110,15 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "2574",
-        "likeCount": "117",
+        "viewCount": "2602",
+        "likeCount": "118",
         "favoriteCount": "0",
         "commentCount": "18"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "t6A3baeC9oWAiIj0UcfXvr5cLuM",
+      "etag": "TMhBMhhKTBSM0lIwxmSIUSeGAjw",
       "id": "SgptaI9RCHE",
       "snippet": {
         "publishedAt": "2026-07-23T12:00:09Z",
@@ -3070,7 +3194,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "XztHDDODOSy1Wl61pc9t692tnR8",
+      "etag": "1mbeZ0az4ofrA-jLD4HzLUkuLS8",
       "id": "r08dZat4bOU",
       "snippet": {
         "publishedAt": "2026-07-21T22:52:09Z",
@@ -3138,7 +3262,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "5630",
+        "viewCount": "5663",
         "likeCount": "174",
         "favoriteCount": "0",
         "commentCount": "49"
@@ -3146,7 +3270,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "wPjakY5TQQ-i0zYQ4bdaAfpLgLo",
+      "etag": "r163uQjGQBElimMHm8wRjXeHaoU",
       "id": "G9nW8S4y2Xs",
       "snippet": {
         "publishedAt": "2026-07-21T12:00:05Z",
@@ -3208,7 +3332,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "746",
+        "viewCount": "756",
         "likeCount": "29",
         "favoriteCount": "0",
         "commentCount": "8"
@@ -3216,7 +3340,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "hcqfqvSLHZgufOVeOwHXOQC8uhg",
+      "etag": "tJqRyZXtpww62JfHEQqz_akNGNM",
       "id": "mdOTgixDm6o",
       "snippet": {
         "publishedAt": "2026-07-17T12:00:19Z",
@@ -3285,151 +3409,10 @@
         "defaultAudioLanguage": "en-US"
       },
       "statistics": {
-        "viewCount": "902",
+        "viewCount": "924",
         "likeCount": "33",
         "favoriteCount": "0",
         "commentCount": "7"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "uToRUjPq0LAdt8cqnl16vqY0jOI",
-      "id": "qqV5zexJB64",
-      "snippet": {
-        "publishedAt": "2026-07-16T19:06:16Z",
-        "channelId": "UCK3ct4iOm2HqnOiv8sgMHxA",
-        "title": "Mirage and Ameritron Live On:  ITU Acquires another 2 Key Brands!",
-        "description": "We reported that Hy-Gain and Cushcraft were acquired by ITU a few months ago, and we're happy to be back to report that Mirage and Ameritron amplifiers will live on as well! \n\nSource: https://www.lintonnews.com/itu-corporation-acquires-ameritron-and-mirage-rf-amplifier-brands-from-mfj-enterprises-free-article/\n\n\n\n\ud83c\udf99\ufe0f Listen to us as an Audio Podcast!\nAvailable on Apple Podcasts, Spotify, Google Podcasts, and more!\nAll links at: https://www.everydayham.com/\n\n\ud83d\udcf1 CONNECT WITH US:\nWebsite: https://www.everydayham.com/\nInstagram: https://www.instagram.com/everydayhampodcast/\n\n#AmateurRadio #POTA #HamRadio",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/qqV5zexJB64/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/qqV5zexJB64/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/qqV5zexJB64/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/qqV5zexJB64/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/qqV5zexJB64/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Everyday Ham",
-        "tags": [
-          "ham radio",
-          "amateur radio",
-          "everyday ham",
-          "ham radio podcast",
-          "k8jku",
-          "n8jrd",
-          "w8knx",
-          "amateur radio beginners",
-          "pota",
-          "parks on the air",
-          "ham radio community",
-          "ham radio tips",
-          "radio operators",
-          "HF",
-          "VHF",
-          "UHF"
-        ],
-        "categoryId": "28",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "Mirage and Ameritron Live On:  ITU Acquires another 2 Key Brands!",
-          "description": "We reported that Hy-Gain and Cushcraft were acquired by ITU a few months ago, and we're happy to be back to report that Mirage and Ameritron amplifiers will live on as well! \n\nSource: https://www.lintonnews.com/itu-corporation-acquires-ameritron-and-mirage-rf-amplifier-brands-from-mfj-enterprises-free-article/\n\n\n\n\ud83c\udf99\ufe0f Listen to us as an Audio Podcast!\nAvailable on Apple Podcasts, Spotify, Google Podcasts, and more!\nAll links at: https://www.everydayham.com/\n\n\ud83d\udcf1 CONNECT WITH US:\nWebsite: https://www.everydayham.com/\nInstagram: https://www.instagram.com/everydayhampodcast/\n\n#AmateurRadio #POTA #HamRadio"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "statistics": {
-        "viewCount": "182",
-        "likeCount": "6",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "AsSzjKPfJfoh_l_9STqTVoDVjhA",
-      "id": "hu1R7Exlf3w",
-      "snippet": {
-        "publishedAt": "2026-07-14T12:00:02Z",
-        "channelId": "UCK3ct4iOm2HqnOiv8sgMHxA",
-        "title": "Field Day Reinvented: How to Boost Club Engagement and Community Outreach",
-        "description": "Is ARRL Field Day still worth it? We think it is, if clubs are willing to rethink what it is for. From Episode 19: https://youtu.be/m5aILG8IEd0\n\nIn this clip, the South Lyon Area Amateur Radio Club takes Field Day out of the rustic cabin and into town, trading an emergency-prep campout for a community open house at the historic depot. The payoff was not just the score, 1,193 contacts on three stations at 100 watts and nearly double last year, it was the dog walkers, the museum visitors, and the neighbors who stopped to see what ham radio is all about. The lesson for your club: poll your members, set realistic expectations, and make it accessible.\n\nWatch the full Episode 19: https://youtu.be/m5aILG8IEd0\n\n\ud83c\udf99\ufe0f Listen to us as an Audio Podcast!\nAvailable on Apple Podcasts, Spotify, Google Podcasts, and more!\nAll links at: https://www.everydayham.com/\n\n\ud83d\udcf1 CONNECT WITH US:\nWebsite: https://www.everydayham.com/\nInstagram: https://www.instagram.com/everydayhampodcast/\n\n#hamradio #FieldDay #amateurradio #hamradiocommunity #ARRL",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/hu1R7Exlf3w/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/hu1R7Exlf3w/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/hu1R7Exlf3w/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/hu1R7Exlf3w/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/hu1R7Exlf3w/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Everyday Ham",
-        "tags": [
-          "ham radio",
-          "amateur radio",
-          "ARRL Field Day",
-          "Field Day",
-          "field day 2026",
-          "ham radio club",
-          "club engagement",
-          "ham radio community",
-          "getting new hams on the air",
-          "community outreach",
-          "is field day still relevant",
-          "ham radio field day setup",
-          "POTA",
-          "club field day ideas",
-          "Everyday Ham"
-        ],
-        "categoryId": "28",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "Field Day Reinvented: How to Boost Club Engagement and Community Outreach",
-          "description": "Is ARRL Field Day still worth it? We think it is, if clubs are willing to rethink what it is for. From Episode 19: https://youtu.be/m5aILG8IEd0\n\nIn this clip, the South Lyon Area Amateur Radio Club takes Field Day out of the rustic cabin and into town, trading an emergency-prep campout for a community open house at the historic depot. The payoff was not just the score, 1,193 contacts on three stations at 100 watts and nearly double last year, it was the dog walkers, the museum visitors, and the neighbors who stopped to see what ham radio is all about. The lesson for your club: poll your members, set realistic expectations, and make it accessible.\n\nWatch the full Episode 19: https://youtu.be/m5aILG8IEd0\n\n\ud83c\udf99\ufe0f Listen to us as an Audio Podcast!\nAvailable on Apple Podcasts, Spotify, Google Podcasts, and more!\nAll links at: https://www.everydayham.com/\n\n\ud83d\udcf1 CONNECT WITH US:\nWebsite: https://www.everydayham.com/\nInstagram: https://www.instagram.com/everydayhampodcast/\n\n#hamradio #FieldDay #amateurradio #hamradiocommunity #ARRL"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "statistics": {
-        "viewCount": "128",
-        "likeCount": "6",
-        "favoriteCount": "0",
-        "commentCount": "2"
       }
     }
   ]

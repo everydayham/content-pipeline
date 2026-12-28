@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 27, 2026
+## December 28, 2026
 
 *Auto-generated from 6 sources*
 
@@ -8,9 +8,9 @@
 ## 📻 Quick Highlights
 
 - **[A New General-Class Amateur Radio License Exam Question Pool Takes Effect July 1, 2027](http://www.arrl.org/news/view/a-new-general-class-amateur-radio-license-exam-question-pool-takes-effect-july-1-2027)** (ARRL)
-- **[VU4DX Andaman y Nicobar Is.](https://forums.qrz.com/index.php?threads/vu4dx-andaman-y-nicobar-is.1010167/)** (QRZ Forums)
-- **[RNEI’s Festive Programming](https://swling.com/blog/2026/12/rneis-festive-programming/)** (SWLing Post)
-- **[Portable Operating Insights—POTA Activations Above 20 Meters](https://www.onallbands.com/portable-operating-insights-pota-activations-above-20-meters/)** (OnAllBands)
+- **[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)** (QRZ Forums)
+- **[Carlos’ Illustrated Radio Listening Report: A “Doomsday Field Book”](https://swling.com/blog/2026/12/carlos-illustrated-radio-listening-report-a-doomsday-field-book/)** (SWLing Post)
+- **[New Products Spotlight: Rounding Out 2026 with Six New Amateur Radio Products at DX Engineering](https://www.onallbands.com/new-products-spotlight-rounding-out-2026-with-six-new-amateur-radio-products-at-dx-engineering/)** (OnAllBands)
 - **[Top Five K0NR Blog Posts for 2026](https://www.k0nr.com/wordpress/2026/12/top-five-k0nr-blog-posts-for-2026/)** (K0NR)
 
 ---
@@ -36,19 +36,25 @@
 
 ### QRZ Forums
 
-**[VU4DX Andaman y Nicobar Is.](https://forums.qrz.com/index.php?threads/vu4dx-andaman-y-nicobar-is.1010167/)**
+**[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)**
 
-**[IZ0ANF Emanuele SK](https://forums.qrz.com/index.php?threads/iz0anf-emanuele-sk.1013428/)**
+**[GB6HNY](https://forums.qrz.com/index.php?threads/gb6hny.1013551/)**
 
-**[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)**
+**[73 Forever: A Free Online Memorial for Silent Keys](https://forums.qrz.com/index.php?threads/73-forever-a-free-online-memorial-for-silent-keys.1013403/)**
 
-**[Peter I Island 2027](https://forums.qrz.com/index.php?threads/peter-i-island-2027.916241/)**
+**[New Yaesu FTM-220DR 55W/50W C4FM/FM Dual-Band Mobile Announced (Jan 2027)](https://forums.qrz.com/index.php?threads/new-yaesu-ftm-220dr-55w-50w-c4fm-fm-dual-band-mobile-announced-jan-2027.1013549/)**
 
-**[9T0ZM – Democratic Republic of the Congo](https://forums.qrz.com/index.php?threads/9t0zm-%E2%80%93-democratic-republic-of-the-congo.1013424/)**
+**[December 2026 Logger's Bark Magazine](https://forums.qrz.com/index.php?threads/december-2026-loggers-bark-magazine.1012484/)**
 
 ---
 
 ### SWLing Post
+
+**[Carlos’ Illustrated Radio Listening Report: A “Doomsday Field Book”](https://swling.com/blog/2026/12/carlos-illustrated-radio-listening-report-a-doomsday-field-book/)**
+> Many thanks to SWLing Post contributor and noted political cartoonist Carlos Latuff, who shares the following illustrated radio listening report. Click here to view on YouTube. Click here to view on YouTube.
+
+**[Monitoring the Colombian Coast Guard](https://swling.com/blog/2026/12/monitoring-the-colombian-coast-guard/)**
+> By Don Moore More of Don’s traveling DX stories can be found in his book Tales of a Vagabond DXer [SWLing Post affiliate link]. If you’ve already read his book and enjoyed it, do Don a favor and leave a review on Amazon. Colombia is unique among the countries of South America in that it […]
 
 **[RNEI’s Festive Programming](https://swling.com/blog/2026/12/rneis-festive-programming/)**
 > Many thanks to SWLing Post contributor Roseanna, who lets us know that Radio Northern Europe International (RNEI) has just published its festive season schedule. It’s built around a special Yule Marathon and Yule Show, including a three-hour Christmas Day radio party on medium wave (1467 kHz) with...
@@ -59,15 +65,12 @@
 **[Alan Roe’s B-26 Holiday Programmes on Shortwave (Version 4.0)](https://swling.com/blog/2026/12/alan-roes-b-26-holiday-programmes-on-shortwave-version-4-0/)**
 > Many thanks to SWLing Post contributor Alan Roe, who shares his updated B-26 Holiday Programmes on Shortwave. Alan provides this amazing resource as a free PDF download. Click here to download Holiday Programmes on Shortwave v4.0 (PDF) This will likely be the final update for the season, but if any...
 
-**[It’s that time of year again](https://swling.com/blog/2026/12/its-that-time-of-year-again/)**
-> Hello folks! As we wind down the calendar year of 2026, Imaginary Stations and Skybird Radio are still up to our high frequency hijinks this holiday season! We continue with Herman’s Radio and Record Room aka WHFM on Wednesday 23rd December at 0300 hrs UTC on 9395 kHz via WRMI with a selection of...
-
-**[A few Shortwave Stations I Really Miss](https://swling.com/blog/2026/12/a-few-shortwave-stations-i-really-miss/)**
-> by Dan Greenall As 2026 draws to a close, a recent post by Rob Wagner on his Mount Evelyn DX Report got me thinking about stations from years gone by that I really miss hearing on shortwave. Sure, after 57 years of listening, there are lots more, but I’ve picked out a few here that […]
-
 ---
 
 ### OnAllBands
+
+**[New Products Spotlight: Rounding Out 2026 with Six New Amateur Radio Products at DX Engineering](https://www.onallbands.com/new-products-spotlight-rounding-out-2026-with-six-new-amateur-radio-products-at-dx-engineering/)**
+> This will be OnAllBands’ final New Products Spotlight for 2026, but we promise many more to come in the new year. With close to 200 amateur radio manufacturers from around […] The post New Products Spotlight: Rounding Out 2026 with Six New Amateur Radio Products at DX Engineering appeared first on...
 
 **[Portable Operating Insights—POTA Activations Above 20 Meters](https://www.onallbands.com/portable-operating-insights-pota-activations-above-20-meters/)**
 > Hi everyone! This week let’s talk about activating on the higher bands. My default POTA activation usually involves rolling into a park, setting up on 20 or 40 meters, and […] The post Portable Operating Insights—POTA Activations Above 20 Meters appeared first on OnAllBands.
@@ -80,9 +83,6 @@
 
 **[The Youth Experience at K3LR—CQ WW DX CW 2026](https://www.onallbands.com/the-youth-experience-at-k3lr-cq-ww-dx-cw-2026/)**
 > Most 22-year-olds spend the long Thanksgiving weekend recovering from turkey-induced comas or hunting down Black Friday deals. For a radiosport addict like myself, however, the fourth Thursday of November means […] The post The Youth Experience at K3LR—CQ WW DX CW 2026 appeared first on OnAllBands.
-
-**[HamSCI to Bring Space Science to Communities Nationwide Through NASA Grant](https://www.onallbands.com/hamsci-to-bring-space-science-to-communities-nationwide-through-nasa-grant/)**
-> The Ham Radio Science Citizen Investigation (HamSCI) will take the lead in a significant NASA-funded effort to expand public engagement in space science. Funded through NASA’s Science Activation (SciAct) program […] The post HamSCI to Bring Space Science to Communities Nationwide Through NASA Grant...
 
 ---
 
@@ -107,20 +107,20 @@
 
 ### EtherHam
 
-**[Why a Private Node? Because You Need a Switch](https://etherham.com/why-a-private-node-because-you-need-a-switch/)**
-> I had a working phone link to my AllStar node, and I broke it by turning off something I didn't understand. Here's why a private node matters: it's the switch that lets you, as the control operator, disconnect the phone without disrupting your node. Source
+**[Check Your Hotspot: Eight Questions to Ask About Any Pi or Debian Box](https://etherham.com/check-your-hotspot-eight-questions-to-ask-about-any-pi-or-debian-box/)**
+> Eight quick questions to ask any Raspberry Pi or Debian box in your shack. Each one has a command to run, what a good answer looks like, and what to do about a bad one. Use them all, or pick the ones that fit. Source
 
-**[ISS Spacewalk Summary, December 24, 2026](https://etherham.com/iss-spacewalk-summary-december-24-2026/)**
-> On Christmas Eve, I listened over AllStar as two astronauts spent about three hours fighting one stuck clamp outside the International Space Station. My transcription node captured 1,618 transmissions. Here's what happened, how I recorded it, and what hams can learn from the way those crews talk to...
+**[Small Boxes, Locked Doors](https://etherham.com/small-boxes-locked-doors/)**
+> That little hotspot on your shelf is a full-on computer, and it deserves some locks. Here are four tiers of security for hotspots and nodes, from simple basics to a separate network, tested on my own M17 hotspot. Stop wherever you're comfortable. Source
 
-**[Weekly Report: December 24, 2026](https://etherham.com/weekly-report-december-24-2026/)**
-> FreeDV 3.0 arrives, Cygnet makes it easier to put M17 on the air, and Winlink gets new modem choices. Plus NanoVNA tools, an OpenWrt security fix worth installing, band conditions, digital radio news, and the Groups.io digest. Source
+**[Recipe: Reach Your Hotspot From Anywhere With Tailscale](https://etherham.com/recipe-reach-your-hotspot-from-anywhere-with-tailscale/)**
+> Install Tailscale on a Raspberry Pi hotspot or node so you can reach its dashboard and command line from anywhere, with no ports open to the internet. Includes an option that covers your whole home network. Source
 
-**[Reading AllScan’s Activity Columns: Why “Keyed” Can Say 23 Hours While a Node Is Busy](https://etherham.com/allscan-keyed-column/)**
-> AllScan's new Keyed column said a node had been quiet for 23 hours while I was listening to the ISS on it. The app_rpt source code explains why: Keyed tracks only the node's own receiver. Here's how to tell whether a node is actually busy. Source
+**[What a Free 44Net Connect Block Really Means](https://etherham.com/what-a-free-44net-connect-block-really-means/)**
+> ARDC granted me sixteen static internet addresses at no charge. When the tunnel that carries them slowed down, I measured it, and came away grateful. Source
 
-**[Recipe: A Private Phone Line Between Two Homes Over Tailscale](https://etherham.com/recipe-a-private-phone-line-between-two-homes-over-tailscale/)**
-> Connect two SIP desk phones in two homes over Tailscale, so that pressing one line button rings the other house directly. You don't need a phone service, a PBX, or a monthly bill, and you don't open any ports to the internet. Source
+**[One Hand for the Boat: Spacewalk 103 and the Pump That Waited 17 Years](https://etherham.com/one-hand-for-the-boat-spacewalk-103/)**
+> On December 27, two astronauts replaced a failed cooling pump on the International Space Station with a spare that had waited outside for 17 years. I followed along on AllStarLink and kept hearing old rules from sailors, climbers, and miners. Then Mission Control tried the pump. Source
 
 ---
 
@@ -130,4 +130,4 @@
 
 ---
 
-*Generated: 2026-12-27 17:17 UTC*
+*Generated: 2026-12-28 21:24 UTC*

@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 28, 2026
+## December 29, 2026
 
 *Auto-generated from 6 sources*
 
@@ -8,9 +8,9 @@
 ## 📻 Quick Highlights
 
 - **[A New General-Class Amateur Radio License Exam Question Pool Takes Effect July 1, 2027](http://www.arrl.org/news/view/a-new-general-class-amateur-radio-license-exam-question-pool-takes-effect-july-1-2027)** (ARRL)
-- **[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)** (QRZ Forums)
-- **[Carlos’ Illustrated Radio Listening Report: A “Doomsday Field Book”](https://swling.com/blog/2026/12/carlos-illustrated-radio-listening-report-a-doomsday-field-book/)** (SWLing Post)
-- **[New Products Spotlight: Rounding Out 2026 with Six New Amateur Radio Products at DX Engineering](https://www.onallbands.com/new-products-spotlight-rounding-out-2026-with-six-new-amateur-radio-products-at-dx-engineering/)** (OnAllBands)
+- **[73 Forever: A Free Online Memorial for Silent Keys](https://forums.qrz.com/index.php?threads/73-forever-a-free-online-memorial-for-silent-keys.1013403/)** (QRZ Forums)
+- **[Sony AN-LP1 and Wave Spy Active Loop Antennas: A Comparative Test](https://swling.com/blog/2026/12/sony-an-lp1-and-wave-spy-active-loop-antennas-a-comparative-test/)** (SWLing Post)
+- **[Youth Insights—How to Handle Amateur Radio Burnout](https://www.onallbands.com/youth-insights-how-to-handle-amateur-radio-burnout/)** (OnAllBands)
 - **[Top Five K0NR Blog Posts for 2026](https://www.k0nr.com/wordpress/2026/12/top-five-k0nr-blog-posts-for-2026/)** (K0NR)
 
 ---
@@ -36,19 +36,22 @@
 
 ### QRZ Forums
 
-**[Inside VK9XY: The Young Hams Behind the Christmas Island Pileups](https://forums.qrz.com/index.php?threads/inside-vk9xy-the-young-hams-behind-the-christmas-island-pileups.1010857/)**
-
-**[GB6HNY](https://forums.qrz.com/index.php?threads/gb6hny.1013551/)**
-
 **[73 Forever: A Free Online Memorial for Silent Keys](https://forums.qrz.com/index.php?threads/73-forever-a-free-online-memorial-for-silent-keys.1013403/)**
+
+**[«New Year's SSTV marathon» December 14-31](https://forums.qrz.com/index.php?threads/%C2%ABnew-years-sstv-marathon%C2%BB-december-14-31.1012118/)**
 
 **[New Yaesu FTM-220DR 55W/50W C4FM/FM Dual-Band Mobile Announced (Jan 2027)](https://forums.qrz.com/index.php?threads/new-yaesu-ftm-220dr-55w-50w-c4fm-fm-dual-band-mobile-announced-jan-2027.1013549/)**
 
-**[December 2026 Logger's Bark Magazine](https://forums.qrz.com/index.php?threads/december-2026-loggers-bark-magazine.1012484/)**
+**[QRZ systematically logging me out...anyone else?](https://forums.qrz.com/index.php?threads/qrz-systematically-logging-me-out-anyone-else.1013602/)**
+
+**[JVCKENWOOD has announced a special anniversary edition of its legendary TS-990 HF transceiver](https://forums.qrz.com/index.php?threads/jvckenwood-has-announced-a-special-anniversary-edition-of-its-legendary-ts-990-hf-transceiver.1013511/)**
 
 ---
 
 ### SWLing Post
+
+**[Sony AN-LP1 and Wave Spy Active Loop Antennas: A Comparative Test](https://swling.com/blog/2026/12/sony-an-lp1-and-wave-spy-active-loop-antennas-a-comparative-test/)**
+> by Mei Tao In early December 2026, an old friend from the United Kingdom gave me a Sony AN-LP1 active loop antenna. Over the past decade, I have used many antennas including the AOR LA320, LA-400, MLA-30, K180, K480, Deshibo GA450, GA800, Youloop, Degen DE31MS, and Addwards A38LMS — but I had never...
 
 **[Carlos’ Illustrated Radio Listening Report: A “Doomsday Field Book”](https://swling.com/blog/2026/12/carlos-illustrated-radio-listening-report-a-doomsday-field-book/)**
 > Many thanks to SWLing Post contributor and noted political cartoonist Carlos Latuff, who shares the following illustrated radio listening report. Click here to view on YouTube. Click here to view on YouTube.
@@ -62,12 +65,12 @@
 **[Major Firmware Update For DEEPELEC DP-666 Radios](https://swling.com/blog/2026/12/major-firmware-update-for-dp-666-radios/)**
 > by Paul Walker News Director/Operations Assistant, Wolf Creek Radio Broadcasting of Laramie, WY This is firmware version 3.0 with some MASSIVE improvements in audio bandwidth, audio capabilities, and more. The radio in the picture is mine, tuned to my favorite station, Radio Nacional de Amazonias...
 
-**[Alan Roe’s B-26 Holiday Programmes on Shortwave (Version 4.0)](https://swling.com/blog/2026/12/alan-roes-b-26-holiday-programmes-on-shortwave-version-4-0/)**
-> Many thanks to SWLing Post contributor Alan Roe, who shares his updated B-26 Holiday Programmes on Shortwave. Alan provides this amazing resource as a free PDF download. Click here to download Holiday Programmes on Shortwave v4.0 (PDF) This will likely be the final update for the season, but if any...
-
 ---
 
 ### OnAllBands
+
+**[Youth Insights—How to Handle Amateur Radio Burnout](https://www.onallbands.com/youth-insights-how-to-handle-amateur-radio-burnout/)**
+> During my high school years, my ham radio desk functioned primarily as a homework desk. Before I knew it, my radio and key were covered with a layer of homework-induced […] The post Youth Insights—How to Handle Amateur Radio Burnout appeared first on OnAllBands.
 
 **[New Products Spotlight: Rounding Out 2026 with Six New Amateur Radio Products at DX Engineering](https://www.onallbands.com/new-products-spotlight-rounding-out-2026-with-six-new-amateur-radio-products-at-dx-engineering/)**
 > This will be OnAllBands’ final New Products Spotlight for 2026, but we promise many more to come in the new year. With close to 200 amateur radio manufacturers from around […] The post New Products Spotlight: Rounding Out 2026 with Six New Amateur Radio Products at DX Engineering appeared first on...
@@ -80,9 +83,6 @@
 
 **[Choosing the Best Ham Radio Antenna for Small Lots](https://www.onallbands.com/choosing-the-best-ham-radio-antenna-for-small-lots/)**
 > Operating an amateur radio station on a small residential lot can be challenging. If you have plenty of room, installing a full-size dipole, a tall tower, or a large beam […] The post Choosing the Best Ham Radio Antenna for Small Lots appeared first on OnAllBands.
-
-**[The Youth Experience at K3LR—CQ WW DX CW 2026](https://www.onallbands.com/the-youth-experience-at-k3lr-cq-ww-dx-cw-2026/)**
-> Most 22-year-olds spend the long Thanksgiving weekend recovering from turkey-induced comas or hunting down Black Friday deals. For a radiosport addict like myself, however, the fourth Thursday of November means […] The post The Youth Experience at K3LR—CQ WW DX CW 2026 appeared first on OnAllBands.
 
 ---
 
@@ -130,4 +130,4 @@
 
 ---
 
-*Generated: 2026-12-28 21:24 UTC*
+*Generated: 2026-12-29 18:37 UTC*

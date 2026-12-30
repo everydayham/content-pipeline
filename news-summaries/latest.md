@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 29, 2026
+## December 30, 2026
 
 *Auto-generated from 6 sources*
 
@@ -7,10 +7,10 @@
 
 ## 📻 Quick Highlights
 
-- **[A New General-Class Amateur Radio License Exam Question Pool Takes Effect July 1, 2027](http://www.arrl.org/news/view/a-new-general-class-amateur-radio-license-exam-question-pool-takes-effect-july-1-2027)** (ARRL)
+- **[New Edition of The ARRL RFI Book Now Shipping](http://www.arrl.org/news/view/new-edition-of-the-arrl-rfi-book-now-shipping)** (ARRL)
 - **[73 Forever: A Free Online Memorial for Silent Keys](https://forums.qrz.com/index.php?threads/73-forever-a-free-online-memorial-for-silent-keys.1013403/)** (QRZ Forums)
-- **[Sony AN-LP1 and Wave Spy Active Loop Antennas: A Comparative Test](https://swling.com/blog/2026/12/sony-an-lp1-and-wave-spy-active-loop-antennas-a-comparative-test/)** (SWLing Post)
-- **[Youth Insights—How to Handle Amateur Radio Burnout](https://www.onallbands.com/youth-insights-how-to-handle-amateur-radio-burnout/)** (OnAllBands)
+- **[The New Tecsun PL-690 is On The Horizon](https://swling.com/blog/2026/12/the-new-tecsun-pl-690-is-on-the-horizon/)** (SWLing Post)
+- **[Ham Radio Tech—Moonbounce on a Budget, Part 1](https://www.onallbands.com/ham-radio-tech-moonbounce-on-a-budget-part-1/)** (OnAllBands)
 - **[Top Five K0NR Blog Posts for 2026](https://www.k0nr.com/wordpress/2026/12/top-five-k0nr-blog-posts-for-2026/)** (K0NR)
 
 ---
@@ -19,18 +19,20 @@
 
 ### ARRL
 
+**[New Edition of The ARRL RFI Book Now Shipping](http://www.arrl.org/news/view/new-edition-of-the-arrl-rfi-book-now-shipping)**
+> Is unwanted noise affecting your reception? Could an electric vehicle charger or everyday household device be interfering with your station? The new fourth edition of The ARRL RFI Book provides the knowledge and practical guidance you need to identify radio frequency interference (RFI), track down...
+
+**[FCC Increases Amateur Application Fees for Inflation](http://www.arrl.org/news/view/fcc-increases-amateur-application-fees-for-inflation)**
+> UPDATE 12/29/26: The new application fees will be effective as of January 27, 2027. The updated fee schedule was published in the Federal Register on December 28, 2026, and will take effect 30 days later, on January 27, 2027.The FCC released an Order on December 3 adjusting application fees based...
+
+**[HamCation® Honors Five Radio Amateurs](http://www.arrl.org/news/view/hamcation-honors-five-radio-amateurs)**
+> HamCation® Honors Five Radio AmateursThe 2027 Orlando HamCation® will honor five radio amateurs with its three annual awards this coming February.The 2027 Carole Perry Educator of the Year award goes to Beatriz “Betty” Berriz Castro, KR4EJZ, of Orlando, Florida, in recognition of her outstanding...
+
+**[New FCC License Fees to Take Effect January 27, 2027](http://www.arrl.org/news/view/new-fcc-license-fees-to-take-effect-january-27-2027)**
+> New FCC License Fees to Take Effect January 27, 2027The new $45 fee for new or renewed FCC amateur radio licenses, or for vanity call signs, will be effective as of January 27, 2027. The law that established the application fees that have been in effect since 2022 also requires periodic adjustments...
+
 **[A New General-Class Amateur Radio License Exam Question Pool Takes Effect July 1, 2027](http://www.arrl.org/news/view/a-new-general-class-amateur-radio-license-exam-question-pool-takes-effect-july-1-2027)**
 > A New General-Class Amateur Radio License Exam Question Pool Takes Effect July 1, 2027Radio amateurs planning to upgrade to a General-class license should be aware that a revised General-class (Element 3) examination question pool will take effect on July 1, 2027. The current question pool will...
-
-**[ARRL Appoints Two New Division Vice Directors](http://www.arrl.org/news/view/arrl-appoints-two-new-division-vice-directors)**
-> ARRL The National Association for Amateur Radio® has announced the appointment of Randy Thompson, K5ZD, of Belmont, Ohio, as Vice Director for the ARRL Great Lakes Division. The appointment was made by ARRL President Rick Roderick, K5UR, to fill the position because there were no candidates for...
-
-**[All States On Board for ARRL America250 Grand Finale, December 23 – 31](http://www.arrl.org/news/view/all-states-on-board-for-arrl-america250-grand-finale-december-23-31)**
-
-**[ARRL Scholarship Application Deadline Extended](http://www.arrl.org/news/view/arrl-scholarship-application-deadline-extended)**
-> The ARRL Foundation Scholarship Committee has extended the application deadline for 2027 scholarships to 12 PM EST on December 31, 2026, giving students an additional 10 days in which to submit their applications.More than 150 scholarships, ranging from $500 to $25,000, are available to...
-
-**[ARRL Seeks Information on Amateur Radio Use of 2390 – 2400 MHz](http://www.arrl.org/news/view/arrl-seeks-information-on-amateur-radio-use-of-2390-2400-mhz)**
 
 ---
 
@@ -38,17 +40,20 @@
 
 **[73 Forever: A Free Online Memorial for Silent Keys](https://forums.qrz.com/index.php?threads/73-forever-a-free-online-memorial-for-silent-keys.1013403/)**
 
-**[«New Year's SSTV marathon» December 14-31](https://forums.qrz.com/index.php?threads/%C2%ABnew-years-sstv-marathon%C2%BB-december-14-31.1012118/)**
+**[DXLook Returns as a Propagation Planning Tool for Winter Field Day 2027](https://forums.qrz.com/index.php?threads/dxlook-returns-as-a-propagation-planning-tool-for-winter-field-day-2027.1013243/)**
+
+**[N5NVP Jim Bookter SK November 30, 2023](https://forums.qrz.com/index.php?threads/n5nvp-jim-bookter-sk-november-30-2023.891318/)**
 
 **[New Yaesu FTM-220DR 55W/50W C4FM/FM Dual-Band Mobile Announced (Jan 2027)](https://forums.qrz.com/index.php?threads/new-yaesu-ftm-220dr-55w-50w-c4fm-fm-dual-band-mobile-announced-jan-2027.1013549/)**
 
-**[QRZ systematically logging me out...anyone else?](https://forums.qrz.com/index.php?threads/qrz-systematically-logging-me-out-anyone-else.1013602/)**
-
-**[JVCKENWOOD has announced a special anniversary edition of its legendary TS-990 HF transceiver](https://forums.qrz.com/index.php?threads/jvckenwood-has-announced-a-special-anniversary-edition-of-its-legendary-ts-990-hf-transceiver.1013511/)**
+**[UR3LTD: Running Wavelog on a Home PC via Docker (Bulletproof Setup Guide)](https://forums.qrz.com/index.php?threads/ur3ltd-running-wavelog-on-a-home-pc-via-docker-bulletproof-setup-guide.1004137/)**
 
 ---
 
 ### SWLing Post
+
+**[The New Tecsun PL-690 is On The Horizon](https://swling.com/blog/2026/12/the-new-tecsun-pl-690-is-on-the-horizon/)**
+> by Mei Tao Over the past month, radio enthusiasts in China have been talking about one topic: the upcoming new PL-690 radio from Tecsun. Visually, this radio bears a strong resemblance to the discontinued PL-680, differing only in color scheme. There are two variants: one with a white cabinet and...
 
 **[Sony AN-LP1 and Wave Spy Active Loop Antennas: A Comparative Test](https://swling.com/blog/2026/12/sony-an-lp1-and-wave-spy-active-loop-antennas-a-comparative-test/)**
 > by Mei Tao In early December 2026, an old friend from the United Kingdom gave me a Sony AN-LP1 active loop antenna. Over the past decade, I have used many antennas including the AOR LA320, LA-400, MLA-30, K180, K480, Deshibo GA450, GA800, Youloop, Degen DE31MS, and Addwards A38LMS — but I had never...
@@ -62,12 +67,12 @@
 **[RNEI’s Festive Programming](https://swling.com/blog/2026/12/rneis-festive-programming/)**
 > Many thanks to SWLing Post contributor Roseanna, who lets us know that Radio Northern Europe International (RNEI) has just published its festive season schedule. It’s built around a special Yule Marathon and Yule Show, including a three-hour Christmas Day radio party on medium wave (1467 kHz) with...
 
-**[Major Firmware Update For DEEPELEC DP-666 Radios](https://swling.com/blog/2026/12/major-firmware-update-for-dp-666-radios/)**
-> by Paul Walker News Director/Operations Assistant, Wolf Creek Radio Broadcasting of Laramie, WY This is firmware version 3.0 with some MASSIVE improvements in audio bandwidth, audio capabilities, and more. The radio in the picture is mine, tuned to my favorite station, Radio Nacional de Amazonias...
-
 ---
 
 ### OnAllBands
+
+**[Ham Radio Tech—Moonbounce on a Budget, Part 1](https://www.onallbands.com/ham-radio-tech-moonbounce-on-a-budget-part-1/)**
+> Bouncing a 70cm signal off the Moon and pulling a faint echo back to Earth is a tough engineering puzzle on any budget, and building on a shoestring brings obvious […] The post Ham Radio Tech—Moonbounce on a Budget, Part 1 appeared first on OnAllBands.
 
 **[Youth Insights—How to Handle Amateur Radio Burnout](https://www.onallbands.com/youth-insights-how-to-handle-amateur-radio-burnout/)**
 > During my high school years, my ham radio desk functioned primarily as a homework desk. Before I knew it, my radio and key were covered with a layer of homework-induced […] The post Youth Insights—How to Handle Amateur Radio Burnout appeared first on OnAllBands.
@@ -80,9 +85,6 @@
 
 **[Ham Radio Youth Insights—Tips for Logging and Confirming Contacts as a Beginner](https://www.onallbands.com/ham-radio-youth-insights-tips-for-logging-and-confirming-contacts-as-a-beginner/)**
 > As a new ham, figuring out the best way to log contacts and get confirmations for them can be overwhelming, and almost every ham you talk with will tell you […] The post Ham Radio Youth Insights—Tips for Logging and Confirming Contacts as a Beginner appeared first on OnAllBands.
-
-**[Choosing the Best Ham Radio Antenna for Small Lots](https://www.onallbands.com/choosing-the-best-ham-radio-antenna-for-small-lots/)**
-> Operating an amateur radio station on a small residential lot can be challenging. If you have plenty of room, installing a full-size dipole, a tall tower, or a large beam […] The post Choosing the Best Ham Radio Antenna for Small Lots appeared first on OnAllBands.
 
 ---
 
@@ -130,4 +132,4 @@
 
 ---
 
-*Generated: 2026-12-29 18:37 UTC*
+*Generated: 2026-12-30 23:28 UTC*

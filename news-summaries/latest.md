@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 30, 2026
+## December 31, 2026
 
 *Auto-generated from 6 sources*
 
@@ -8,9 +8,9 @@
 ## 📻 Quick Highlights
 
 - **[New Edition of The ARRL RFI Book Now Shipping](http://www.arrl.org/news/view/new-edition-of-the-arrl-rfi-book-now-shipping)** (ARRL)
-- **[73 Forever: A Free Online Memorial for Silent Keys](https://forums.qrz.com/index.php?threads/73-forever-a-free-online-memorial-for-silent-keys.1013403/)** (QRZ Forums)
+- **[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)** (QRZ Forums)
 - **[The New Tecsun PL-690 is On The Horizon](https://swling.com/blog/2026/12/the-new-tecsun-pl-690-is-on-the-horizon/)** (SWLing Post)
-- **[Ham Radio Tech—Moonbounce on a Budget, Part 1](https://www.onallbands.com/ham-radio-tech-moonbounce-on-a-budget-part-1/)** (OnAllBands)
+- **[OnAllBands Takes a Look Back at the 2026 Ham Radio Year](https://www.onallbands.com/onallbands-takes-a-look-back-at-the-2026-ham-radio-year/)** (OnAllBands)
 - **[Top Five K0NR Blog Posts for 2026](https://www.k0nr.com/wordpress/2026/12/top-five-k0nr-blog-posts-for-2026/)** (K0NR)
 
 ---
@@ -38,15 +38,15 @@
 
 ### QRZ Forums
 
-**[73 Forever: A Free Online Memorial for Silent Keys](https://forums.qrz.com/index.php?threads/73-forever-a-free-online-memorial-for-silent-keys.1013403/)**
+**[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)**
 
-**[DXLook Returns as a Propagation Planning Tool for Winter Field Day 2027](https://forums.qrz.com/index.php?threads/dxlook-returns-as-a-propagation-planning-tool-for-winter-field-day-2027.1013243/)**
+**[QRZ systematically logging me out...anyone else?](https://forums.qrz.com/index.php?threads/qrz-systematically-logging-me-out-anyone-else.1013602/)**
 
-**[N5NVP Jim Bookter SK November 30, 2023](https://forums.qrz.com/index.php?threads/n5nvp-jim-bookter-sk-november-30-2023.891318/)**
+**[ZL1BD now Silent Key.](https://forums.qrz.com/index.php?threads/zl1bd-now-silent-key.1013804/)**
 
-**[New Yaesu FTM-220DR 55W/50W C4FM/FM Dual-Band Mobile Announced (Jan 2027)](https://forums.qrz.com/index.php?threads/new-yaesu-ftm-220dr-55w-50w-c4fm-fm-dual-band-mobile-announced-jan-2027.1013549/)**
+**[Happy New Year! Get Ready For Meteors!](https://forums.qrz.com/index.php?threads/happy-new-year-get-ready-for-meteors.1013799/)**
 
-**[UR3LTD: Running Wavelog on a Home PC via Docker (Bulletproof Setup Guide)](https://forums.qrz.com/index.php?threads/ur3ltd-running-wavelog-on-a-home-pc-via-docker-bulletproof-setup-guide.1004137/)**
+**[Icom shows all new IC-7110 that replaces IC-7100!](https://forums.qrz.com/index.php?threads/icom-shows-all-new-ic-7110-that-replaces-ic-7100.1002143/)**
 
 ---
 
@@ -71,6 +71,9 @@
 
 ### OnAllBands
 
+**[OnAllBands Takes a Look Back at the 2026 Ham Radio Year](https://www.onallbands.com/onallbands-takes-a-look-back-at-the-2026-ham-radio-year/)**
+> We turn the calendar page tomorrow to welcome a fresh ham radio year of rag-chews, emergency ops, contests, and dreams of capturing the rarest of the rare. P5? Not likely, […] The post OnAllBands Takes a Look Back at the 2026 Ham Radio Year appeared first on OnAllBands.
+
 **[Ham Radio Tech—Moonbounce on a Budget, Part 1](https://www.onallbands.com/ham-radio-tech-moonbounce-on-a-budget-part-1/)**
 > Bouncing a 70cm signal off the Moon and pulling a faint echo back to Earth is a tough engineering puzzle on any budget, and building on a shoestring brings obvious […] The post Ham Radio Tech—Moonbounce on a Budget, Part 1 appeared first on OnAllBands.
 
@@ -82,9 +85,6 @@
 
 **[Portable Operating Insights—POTA Activations Above 20 Meters](https://www.onallbands.com/portable-operating-insights-pota-activations-above-20-meters/)**
 > Hi everyone! This week let’s talk about activating on the higher bands. My default POTA activation usually involves rolling into a park, setting up on 20 or 40 meters, and […] The post Portable Operating Insights—POTA Activations Above 20 Meters appeared first on OnAllBands.
-
-**[Ham Radio Youth Insights—Tips for Logging and Confirming Contacts as a Beginner](https://www.onallbands.com/ham-radio-youth-insights-tips-for-logging-and-confirming-contacts-as-a-beginner/)**
-> As a new ham, figuring out the best way to log contacts and get confirmations for them can be overwhelming, and almost every ham you talk with will tell you […] The post Ham Radio Youth Insights—Tips for Logging and Confirming Contacts as a Beginner appeared first on OnAllBands.
 
 ---
 
@@ -109,6 +109,9 @@
 
 ### EtherHam
 
+**[Weekly Report: December 31, 2026](https://etherham.com/weekly-report-december-31-2026/)**
+> The $45 license fee starts January 27, the space station is sending SSTV pictures, and Icom's IC-9700 update is a one-way trip. Source
+
 **[Check Your Hotspot: Eight Questions to Ask About Any Pi or Debian Box](https://etherham.com/check-your-hotspot-eight-questions-to-ask-about-any-pi-or-debian-box/)**
 > Eight quick questions to ask any Raspberry Pi or Debian box in your shack. Each one has a command to run, what a good answer looks like, and what to do about a bad one. Use them all, or pick the ones that fit. Source
 
@@ -121,9 +124,6 @@
 **[What a Free 44Net Connect Block Really Means](https://etherham.com/what-a-free-44net-connect-block-really-means/)**
 > ARDC granted me sixteen static internet addresses at no charge. When the tunnel that carries them slowed down, I measured it, and came away grateful. Source
 
-**[One Hand for the Boat: Spacewalk 103 and the Pump That Waited 17 Years](https://etherham.com/one-hand-for-the-boat-spacewalk-103/)**
-> On December 27, two astronauts replaced a failed cooling pump on the International Space Station with a spare that had waited outside for 17 years. I followed along on AllStarLink and kept hearing old rules from sailors, climbers, and miners. Then Mission Control tried the pump. Source
-
 ---
 
 ## 💡 Potential Episode Topics
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated: 2026-12-30 23:28 UTC*
+*Generated: 2026-12-31 18:29 UTC*

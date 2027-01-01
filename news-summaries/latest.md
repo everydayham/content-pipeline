@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## December 31, 2026
+## January 01, 2027
 
 *Auto-generated from 6 sources*
 
@@ -8,8 +8,8 @@
 ## 📻 Quick Highlights
 
 - **[New Edition of The ARRL RFI Book Now Shipping](http://www.arrl.org/news/view/new-edition-of-the-arrl-rfi-book-now-shipping)** (ARRL)
-- **[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)** (QRZ Forums)
-- **[The New Tecsun PL-690 is On The Horizon](https://swling.com/blog/2026/12/the-new-tecsun-pl-690-is-on-the-horizon/)** (SWLing Post)
+- **[VP2MCV – Montserrat](https://forums.qrz.com/index.php?threads/vp2mcv-%E2%80%93-montserrat.965960/)** (QRZ Forums)
+- **[Brazil’s EBC Proposes New Shortwave Transmitters And Distribution Of 3.4 Million Radios](https://swling.com/blog/2027/01/brazils-ebc-proposes-new-shortwave-transmitters-and-distribution-of-3-4-million-radios/)** (SWLing Post)
 - **[OnAllBands Takes a Look Back at the 2026 Ham Radio Year](https://www.onallbands.com/onallbands-takes-a-look-back-at-the-2026-ham-radio-year/)** (OnAllBands)
 - **[Top Five K0NR Blog Posts for 2026](https://www.k0nr.com/wordpress/2026/12/top-five-k0nr-blog-posts-for-2026/)** (K0NR)
 
@@ -38,19 +38,25 @@
 
 ### QRZ Forums
 
-**[The 12 Days of QRZ 2026](https://forums.qrz.com/index.php?threads/the-12-days-of-qrz-2026.1009953/)**
+**[VP2MCV – Montserrat](https://forums.qrz.com/index.php?threads/vp2mcv-%E2%80%93-montserrat.965960/)**
 
-**[QRZ systematically logging me out...anyone else?](https://forums.qrz.com/index.php?threads/qrz-systematically-logging-me-out-anyone-else.1013602/)**
+**[ZS7ANF – Antarctica](https://forums.qrz.com/index.php?threads/zs7anf-%E2%80%93-antarctica.834585/)**
 
-**[ZL1BD now Silent Key.](https://forums.qrz.com/index.php?threads/zl1bd-now-silent-key.1013804/)**
+**[Are we turning everything into a contest?](https://forums.qrz.com/index.php?threads/are-we-turning-everything-into-a-contest.1013648/)**
 
-**[Happy New Year! Get Ready For Meteors!](https://forums.qrz.com/index.php?threads/happy-new-year-get-ready-for-meteors.1013799/)**
+**[The IOTA DX NEWS by FØDUW and F5PSI 01 Jan 2027](https://forums.qrz.com/index.php?threads/the-iota-dx-news-by-f%C3%98duw-and-f5psi-01-jan-2027.1013877/)**
 
-**[Icom shows all new IC-7110 that replaces IC-7100!](https://forums.qrz.com/index.php?threads/icom-shows-all-new-ic-7110-that-replaces-ic-7100.1002143/)**
+**[New Yaesu FTM-220DR 55W/50W C4FM/FM Dual-Band Mobile Announced (Jan 2027)](https://forums.qrz.com/index.php?threads/new-yaesu-ftm-220dr-55w-50w-c4fm-fm-dual-band-mobile-announced-jan-2027.1013549/)**
 
 ---
 
 ### SWLing Post
+
+**[Brazil’s EBC Proposes New Shortwave Transmitters And Distribution Of 3.4 Million Radios](https://swling.com/blog/2027/01/brazils-ebc-proposes-new-shortwave-transmitters-and-distribution-of-3-4-million-radios/)**
+> by Paul Walker News Director/Operations Assistant, Wolf Creek Radio Broadcasting of Laramie, WY Some potentially very good news coming out of Brazil for fans of shortwave broadcasting, particularly those of us who enjoy listening to Rádio Nacional da Amazônia! Empresa Brasil de Comunicação (EBC),...
+
+**[RET World Service: January 2027 Programme](https://swling.com/blog/2027/01/ret-world-service-january-2027-programme/)**
+> Many thanks to SWLing Post contributor Jim Salmon, who writes: From: RET WORLD SERVICE Our new January 2027 programme is now available !! Please visit: www.retworldservice.com Transmission schedule below & show links are also on this webpage. Happy listening !! Oh yes, can you also help with a...
 
 **[The New Tecsun PL-690 is On The Horizon](https://swling.com/blog/2026/12/the-new-tecsun-pl-690-is-on-the-horizon/)**
 > by Mei Tao Over the past month, radio enthusiasts in China have been talking about one topic: the upcoming new PL-690 radio from Tecsun. Visually, this radio bears a strong resemblance to the discontinued PL-680, differing only in color scheme. There are two variants: one with a white cabinet and...
@@ -60,12 +66,6 @@
 
 **[Carlos’ Illustrated Radio Listening Report: A “Doomsday Field Book”](https://swling.com/blog/2026/12/carlos-illustrated-radio-listening-report-a-doomsday-field-book/)**
 > Many thanks to SWLing Post contributor and noted political cartoonist Carlos Latuff, who shares the following illustrated radio listening report. Click here to view on YouTube. Click here to view on YouTube.
-
-**[Monitoring the Colombian Coast Guard](https://swling.com/blog/2026/12/monitoring-the-colombian-coast-guard/)**
-> By Don Moore More of Don’s traveling DX stories can be found in his book Tales of a Vagabond DXer [SWLing Post affiliate link]. If you’ve already read his book and enjoyed it, do Don a favor and leave a review on Amazon. Colombia is unique among the countries of South America in that it […]
-
-**[RNEI’s Festive Programming](https://swling.com/blog/2026/12/rneis-festive-programming/)**
-> Many thanks to SWLing Post contributor Roseanna, who lets us know that Radio Northern Europe International (RNEI) has just published its festive season schedule. It’s built around a special Yule Marathon and Yule Show, including a three-hour Christmas Day radio party on medium wave (1467 kHz) with...
 
 ---
 
@@ -109,6 +109,9 @@
 
 ### EtherHam
 
+**[Recipe: A Portable SIP Phone with a Travel Router](https://etherham.com/recipe-a-portable-sip-phone-with-a-travel-router/)**
+> Pair a SIP desk phone with a small travel router, and the two move as a package. Set up the phone once, then just tell the router which Wi-Fi to use wherever you go. This recipe covers a private PBX line over Tailscale, plus Hams Over IP and AmateurWire, with no ports to open. Source
+
 **[Weekly Report: December 31, 2026](https://etherham.com/weekly-report-december-31-2026/)**
 > The $45 license fee starts January 27, the space station is sending SSTV pictures, and Icom's IC-9700 update is a one-way trip. Source
 
@@ -121,9 +124,6 @@
 **[Recipe: Reach Your Hotspot From Anywhere With Tailscale](https://etherham.com/recipe-reach-your-hotspot-from-anywhere-with-tailscale/)**
 > Install Tailscale on a Raspberry Pi hotspot or node so you can reach its dashboard and command line from anywhere, with no ports open to the internet. Includes an option that covers your whole home network. Source
 
-**[What a Free 44Net Connect Block Really Means](https://etherham.com/what-a-free-44net-connect-block-really-means/)**
-> ARDC granted me sixteen static internet addresses at no charge. When the tunnel that carries them slowed down, I measured it, and came away grateful. Source
-
 ---
 
 ## 💡 Potential Episode Topics
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated: 2026-12-31 18:29 UTC*
+*Generated: 2027-01-01 18:45 UTC*

@@ -1,5 +1,5 @@
 # Amateur Radio News Summary
-## January 01, 2027
+## January 02, 2027
 
 *Auto-generated from 6 sources*
 
@@ -8,8 +8,8 @@
 ## 📻 Quick Highlights
 
 - **[New Edition of The ARRL RFI Book Now Shipping](http://www.arrl.org/news/view/new-edition-of-the-arrl-rfi-book-now-shipping)** (ARRL)
-- **[VP2MCV – Montserrat](https://forums.qrz.com/index.php?threads/vp2mcv-%E2%80%93-montserrat.965960/)** (QRZ Forums)
-- **[Brazil’s EBC Proposes New Shortwave Transmitters And Distribution Of 3.4 Million Radios](https://swling.com/blog/2027/01/brazils-ebc-proposes-new-shortwave-transmitters-and-distribution-of-3-4-million-radios/)** (SWLing Post)
+- **[New Yaesu FTM-220DR 55W/50W C4FM/FM Dual-Band Mobile Announced (Jan 2027)](https://forums.qrz.com/index.php?threads/new-yaesu-ftm-220dr-55w-50w-c4fm-fm-dual-band-mobile-announced-jan-2027.1013549/)** (QRZ Forums)
+- **[AI Slop Is Actively Targeting Our Radio Community](https://swling.com/blog/2027/01/ai-slop-is-actively-targeting-our-radio-community/)** (SWLing Post)
 - **[OnAllBands Takes a Look Back at the 2026 Ham Radio Year](https://www.onallbands.com/onallbands-takes-a-look-back-at-the-2026-ham-radio-year/)** (OnAllBands)
 - **[Top Five K0NR Blog Posts for 2026](https://www.k0nr.com/wordpress/2026/12/top-five-k0nr-blog-posts-for-2026/)** (K0NR)
 
@@ -38,19 +38,22 @@
 
 ### QRZ Forums
 
-**[VP2MCV – Montserrat](https://forums.qrz.com/index.php?threads/vp2mcv-%E2%80%93-montserrat.965960/)**
-
-**[ZS7ANF – Antarctica](https://forums.qrz.com/index.php?threads/zs7anf-%E2%80%93-antarctica.834585/)**
-
-**[Are we turning everything into a contest?](https://forums.qrz.com/index.php?threads/are-we-turning-everything-into-a-contest.1013648/)**
-
-**[The IOTA DX NEWS by FØDUW and F5PSI 01 Jan 2027](https://forums.qrz.com/index.php?threads/the-iota-dx-news-by-f%C3%98duw-and-f5psi-01-jan-2027.1013877/)**
-
 **[New Yaesu FTM-220DR 55W/50W C4FM/FM Dual-Band Mobile Announced (Jan 2027)](https://forums.qrz.com/index.php?threads/new-yaesu-ftm-220dr-55w-50w-c4fm-fm-dual-band-mobile-announced-jan-2027.1013549/)**
+
+**[During 3 months listen a maximum of DXCC entities on low bands, CW, SSB, FT4/FT8](https://forums.qrz.com/index.php?threads/during-3-months-listen-a-maximum-of-dxcc-entities-on-low-bands-cw-ssb-ft4-ft8.1013973/)**
+
+**[Please remember the WINTER SWL CONTES 2027 is start now](https://forums.qrz.com/index.php?threads/please-remember-the-winter-swl-contes-2027-is-start-now.1013972/)**
+
+**[Classic Rock and Oldies with Radio Amateurs in mind....W2PHradio.com](https://forums.qrz.com/index.php?threads/classic-rock-and-oldies-with-radio-amateurs-in-mind-w2phradio-com.1011578/)**
+
+**[Peter I Island 2027](https://forums.qrz.com/index.php?threads/peter-i-island-2027.916241/)**
 
 ---
 
 ### SWLing Post
+
+**[AI Slop Is Actively Targeting Our Radio Community](https://swling.com/blog/2027/01/ai-slop-is-actively-targeting-our-radio-community/)**
+> by Thomas (K4SWL) Yesterday, my good friend, Fred Waterer, sent me a link to a new YouTube channel called Honest Dial, along with a (typically witty!) note pointing out what he realized very quickly: the channel is AI slop. This guy in the video? Yeah. He’s not real: I hesitate to link to the...
 
 **[Brazil’s EBC Proposes New Shortwave Transmitters And Distribution Of 3.4 Million Radios](https://swling.com/blog/2027/01/brazils-ebc-proposes-new-shortwave-transmitters-and-distribution-of-3-4-million-radios/)**
 > by Paul Walker News Director/Operations Assistant, Wolf Creek Radio Broadcasting of Laramie, WY Some potentially very good news coming out of Brazil for fans of shortwave broadcasting, particularly those of us who enjoy listening to Rádio Nacional da Amazônia! Empresa Brasil de Comunicação (EBC),...
@@ -63,9 +66,6 @@
 
 **[Sony AN-LP1 and Wave Spy Active Loop Antennas: A Comparative Test](https://swling.com/blog/2026/12/sony-an-lp1-and-wave-spy-active-loop-antennas-a-comparative-test/)**
 > by Mei Tao In early December 2026, an old friend from the United Kingdom gave me a Sony AN-LP1 active loop antenna. Over the past decade, I have used many antennas including the AOR LA320, LA-400, MLA-30, K180, K480, Deshibo GA450, GA800, Youloop, Degen DE31MS, and Addwards A38LMS — but I had never...
-
-**[Carlos’ Illustrated Radio Listening Report: A “Doomsday Field Book”](https://swling.com/blog/2026/12/carlos-illustrated-radio-listening-report-a-doomsday-field-book/)**
-> Many thanks to SWLing Post contributor and noted political cartoonist Carlos Latuff, who shares the following illustrated radio listening report. Click here to view on YouTube. Click here to view on YouTube.
 
 ---
 
@@ -132,4 +132,4 @@
 
 ---
 
-*Generated: 2027-01-01 18:45 UTC*
+*Generated: 2027-01-02 17:16 UTC*
